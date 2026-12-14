@@ -1,0 +1,96 @@
+import { describe, expect, it } from 'vitest';
+import windows from '../../data/windows.json';
+import macos from '../../data/macos.json';
+import linux from '../../data/linux.json';
+import { buildCatalog } from '../data/load';
+import type { PhysicalForm, PlatformBundle } from '../model/types';
+import { CompiledLayout, describeStroke, splitChars } from './analyze';
+
+const catalog = buildCatalog([windows, macos, linux] as unknown as PlatformBundle[]);
+function compile(id: string, form?: PhysicalForm) {
+  const l = catalog.byId.get(id);
+  if (!l) throw new Error(`no layout ${id}`);
+  return new CompiledLayout(l, catalog.deadTables, form);
+}
+
+describe('splitChars', () => {
+  it('splits graphemes, normalises and dedupes', () => {
+    expect(splitChars('éé@@')).toEqual(['é', '@']);
+    expect(splitChars('a\nb', false)).toEqual(['a', 'b']);
+  });
+});
+
+describe('Windows German', () => {
+  const de = compile('windows/de');
+  it('types @ with AltGr+Q', () => {
+    const r = de.analyze('@');
+    expect(r.method).toBe('alt');
+    expect(describeStroke(r.best!.strokes[0]!, 'windows')).toBe('AltGr + Q');
+  });
+  it('types { with AltGr+7', () => {
+    expect(de.analyze('{').best!.strokes[0]).toMatchObject({ code: 'Digit7', level: 2 });
+  });
+  it('types é with the acute dead key then e', () => {
+    const r = de.analyze('é');
+    expect(r.method).toBe('dead');
+    expect(r.best!.strokes.map((s) => s.code)).toEqual(['Equal', 'KeyE']);
+  });
+  it('has z and y swapped relative to US', () => {
+    expect(de.analyze('z').best!.strokes[0]!.code).toBe('KeyY');
+  });
+  it('loses | on an ANSI board (it lives on the ISO key)', () => {
+    expect(compile('windows/de', 'iso').analyze('|').method).toBe('alt');
+    expect(compile('windows/de', 'ansi').analyze('|').method).toBe('unavailable');
+  });
+});
+
+describe('Windows US', () => {
+  const us = compile('windows/en');
+  it('cannot type é', () => {
+    expect(us.analyze('é').method).toBe('unavailable');
+  });
+  it('types ~ with Shift', () => {
+    expect(us.analyze('~').method).toBe('shift');
+  });
+  it('rates home row easier than number row', () => {
+    expect(us.analyze('f').cost).toBeLessThan(us.analyze('1').cost);
+  });
+});
+
+describe('macOS', () => {
+  it('US types é with Option+E then E', () => {
+    const r = compile('macos/en').analyze('é');
+    expect(r.method).toBe('dead');
+    expect(r.best!.strokes.map((s) => [s.code, s.level])).toEqual([
+      ['KeyE', 2],
+      ['KeyE', 0],
+    ]);
+  });
+  it('German types @ with Option+L', () => {
+    expect(compile('macos/de').analyze('@').best!.strokes[0]).toMatchObject({ code: 'KeyL', level: 2 });
+  });
+});
+
+describe('Linux', () => {
+  it('US intl prefers AltGr+e over dead key for é', () => {
+    const r = compile('linux/us-intl').analyze('é');
+    expect(r.method).toBe('alt');
+    expect(r.ways.some((w) => w.method === 'dead')).toBe(true);
+  });
+  it('French types é directly on the 2 key', () => {
+    expect(compile('linux/fr').analyze('é').best!.strokes[0]).toMatchObject({ code: 'Digit2', level: 0 });
+  });
+  it('falls back to combining sequences only when needed', () => {
+    const r = compile('linux/fr').analyze('ê');
+    expect(r.method).toBe('dead');
+  });
+});
+
+describe('summaries', () => {
+  it('counts typeable characters', () => {
+    const s = compile('windows/en').analyzeAll(splitChars('ab→'));
+    expect(s.typeable).toBe(2);
+    expect(s.byMethod.unavailable).toBe(1);
+    expect(s.hardest).toBe('direct');
+  });
+});
