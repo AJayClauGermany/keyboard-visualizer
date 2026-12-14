@@ -99,6 +99,28 @@ It is not precise to the percent. Known biases:
 - Layouts with no official-language country (Gothic, Ogham, Futhark, …) and alternative layouts of languages with few
   speakers get an estimate of zero or close to it. That's intended: this view is about people, not layouts.
 
+### Which way the errors push the results
+
+The biases don't all point the same way, and their direction depends on the characters you check.
+
+| Bias | Effect on the shares | ASCII punctuation (`{ } [ ] \| ~ ^ ``) |
+| --- | --- | --- |
+| Indian (and similar) users put on native-script layouts | native-script layouts too high, US too low | looks **harder** than it is; with paired layouts on, mostly cancelled |
+| Only default layouts counted (e.g. German programmers on US) | national layouts too high, US too low | looks **harder** (national layouts put these behind AltGr or dead keys) |
+| US Spanish speakers (CLDR: official regional language) put on Latin American | Latin American too high by ≈ 10 M | looks **harder** |
+| Taiwan left out | ≈ 10 M users of US-based layouts missing | looks slightly **harder** |
+| macOS locales without a clear default left out (Japanese, Latin American, …) | ≈ 4.6 % of users missing, mostly on non-US layouts | looks slightly **easier** |
+| Layouts missing from the data (Croatian, Tamil 99, Amharic, …) | a few million users missing | mixed, small |
+| Desktop share from page views | unknown | unknown |
+
+So for ASCII punctuation the weighted numbers are, on balance, **conservative**: a low *Hard* or *Missing* share is
+probably lower still in reality, while a high one may partly be the model's bias (check *Most users affected* to see
+which layouts drive it). Leave **paired layouts** on for these characters, or *Missing* is clearly overstated for
+Russian, Arabic, Hindi, Greek, … users.
+
+For **accented letters** (é, ü, ñ, …) the default-layout bias runs the other way: someone in Germany who switched to
+US can't easily type ü, but is still counted on German. The weighted numbers for those characters are optimistic.
+
 ## Regenerating
 
 The raw inputs are committed as compact snapshots in `scripts/usage/sources/`, so the weights can be rebuilt and
