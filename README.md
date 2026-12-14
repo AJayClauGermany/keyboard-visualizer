@@ -1,0 +1,125 @@
+# Keyboard Visualizer
+
+Where does a character live on someone else's keyboard, and how hard is it to type?
+
+Keyboard Visualizer maps **physical keys** (positions on the board) to the **logical output** each keyboard layout
+gives them, for ~950 Windows, macOS and Linux layouts in about 300 languages. Give it a list of characters (or paste
+some code) and it shows, for every layout:
+
+- which key(s) and modifiers produce each character, drawn on the keyboard,
+- how much effort that takes (key reach + modifiers + dead-key sequences),
+- which layouts cannot type it at all.
+
+The motivating question: *if my programming language uses `⟨`, `|>` or `~`, how hard is that for a programmer on a
+German, French, Brazilian or Japanese keyboard?*
+
+## Features
+
+- **Characters to check**: free text box (graphemes are split and normalised) with presets for ASCII symbols,
+  operators, math/arrows, accented Latin, currency, quotes. Each character is coloured by how hard it is on the selected
+  layout; click one to locate it.
+- **Layout browser**: filter by platform, language and name; keep only layouts where every character is reachable with
+  at most *Shift* / *AltGr* / no dead keys, etc.; sort by ease for your characters.
+- **Keyboard view**: all four levels on each keycap (base, Shift, AltGr/Option, AltGr/Option+Shift), dead keys marked,
+  the keys and modifiers needed for the focused character numbered in order. Switch the physical board between ANSI,
+  ISO, ABNT2 and JIS.
+- **Key inspector**: click a key, or press one on your own keyboard, to see what that physical key produces on every
+  layout in the filter.
+- **Portability report**: per character, the distribution of methods across all filtered layouts (overall and per
+  platform), share that need at most Shift, share that are missing, and the hardest layouts.
+- **Matrix**: layouts × characters heat map.
+- **Shareable state**: everything lives in the URL hash.
+
+## Getting started
+
+```bash
+npm install
+```
+
+```bash
+npm run dev
+```
+
+Other scripts: `npm run build`, `npm run preview`, `npm test` (Vitest), `npm run check` (svelte-check / TypeScript).
+
+## How it works
+
+### Physical keys
+
+Keys are identified by their W3C [`KeyboardEvent.code`](https://www.w3.org/TR/uievents-code/) value (`KeyQ`,
+`Digit1`, `IntlBackslash`, …). Those names describe a *position*, not a legend, so they are the physical half of the
+mapping and they let the app match a real key press. Geometry, finger assignment and per-key effort for ANSI, ISO,
+ABNT2 and JIS boards live in `src/lib/model/geometry.ts`.
+
+Apple ISO keyboards swap the codes of the key left of `1` and the key left of `Z` relative to PC keyboards; the
+geometry accounts for that on macOS.
+
+### Layout data (`src/data/*.json`, generated)
+
+| Platform | Source | Importer |
+| --- | --- | --- |
+| Windows, macOS | [Unicode CLDR](https://github.com/unicode-org/cldr) keyboard XML, release 43 (the last release that shipped hardware layouts) | `scripts/import-cldr.ts` |
+| Linux | [xkeyboard-config](https://gitlab.freedesktop.org/xkeyboard-config/xkeyboard-config) compiled through libxkbcommon; dead keys resolved via the `en_US.UTF-8` Compose table | `scripts/import-xkb.py` |
+
+Each layout stores, per key, the output at four levels (`[base, Shift, AltGr/Option, AltGr/Option+Shift]`); an
+output is a string, `{ "d": id }` for a dead key, or `null`. Dead-key tables map *dead key + base character → result*.
+Caps Lock, Ctrl and Cmd combinations are ignored because they don't type ordinary text. See
+`src/lib/model/types.ts`.
+
+Regenerating:
+
+```bash
+git clone --depth 1 --branch release-43 --filter=blob:none --sparse https://github.com/unicode-org/cldr ../cldr
+```
+
+```bash
+git -C ../cldr sparse-checkout set keyboards
+```
+
+```bash
+npm run data:cldr -- ../cldr/keyboards
+```
+
+```bash
+npm run data:linux
+```
+
+The Linux importer needs Python 3, `libxkbcommon` ≥ 1.6, `xkb-data`, `libx11-data` and `iso-codes` (all standard on
+Debian/Ubuntu).
+
+### Difficulty model (`src/lib/engine/analyze.ts`)
+
+For each character the engine finds every way to produce it:
+
+1. a single key at some level, or
+2. a dead key followed by a base key, or
+3. as a fallback, the decomposed form (base letter + combining marks) typed key by key.
+
+Cost = key effort (home row ≈ 1, number row 2–3, pinky stretches higher) + modifier cost (Shift +1, AltGr +1.5,
+Option +1.3, both ≈ +2.5) + 0.75 for a two-step sequence. The cheapest way gives the character's **method** (Direct,
+Shift, AltGr/Option, AltGr/Option+Shift, Dead key, Combining, Not on layout) and its **effort**. These numbers are
+heuristics to rank and compare, not measurements.
+
+### Out of scope (for now)
+
+- Input methods (CJK IMEs, transliteration), the Linux Compose key, Windows Alt codes and macOS Unicode Hex Input:
+  characters only reachable that way are reported as *not on layout*, with a hint.
+- Shortcuts / commands (Ctrl, Cmd combos). The data model keeps platforms separate so this can be added later.
+- Chained dead keys (dead key, dead key, letter).
+- Layout data newer than CLDR 43 for Windows/macOS.
+
+## Project layout
+
+```
+scripts/                 data importers (CLDR → Windows/macOS, XKB → Linux)
+src/data/                generated layout bundles + licence notices
+src/lib/model/           types and physical geometry
+src/lib/engine/          analysis engine (+ tests)
+src/lib/data/            lazy loading of the bundles
+src/lib/state.svelte.ts  app state (Svelte 5 runes), URL hash sync
+src/lib/components/      UI
+```
+
+## Licence
+
+Code: Boost Software License 1.0 (see `LICENSE`). Layout data: see `src/data/NOTICE.md`.

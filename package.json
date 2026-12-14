@@ -1,0 +1,31 @@
+{
+  "name": "keyboard-visualizer",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Visualize where characters live on keyboard layouts across languages and platforms, and how hard they are to type.",
+  "type": "module",
+  "license": "BSL-1.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "check": "svelte-check --tsconfig ./tsconfig.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "data:cldr": "tsx scripts/import-cldr.ts",
+    "data:linux": "python3 scripts/import-xkb.py",
+    "data": "npm run data:cldr && npm run data:linux"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "^7.3.3",
+    "@tsconfig/svelte": "^5.0.9",
+    "@types/node": "^26.6.12",
+    "fast-xml-parser": "^5.12.1",
+    "svelte": "^5.61.0",
+    "svelte-check": "^4.8.0",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.3",
+    "vitest": "^5.1.2"
+  }
+}
