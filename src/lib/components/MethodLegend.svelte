@@ -1,10 +1,11 @@
 <script lang="ts">
+  import { app } from '../state.svelte';
   import { METHOD_ORDER, methodLabel } from '../engine/analyze';
   import { METHOD_HELP, methodColor } from '../ui/methods';
 </script>
 
 <ul class="legend small" aria-label="Difficulty legend">
-  {#each METHOD_ORDER.filter((m) => m !== 'decomposed') as m}
+  {#each METHOD_ORDER.filter((m) => m !== 'decomposed' && (m !== 'switch' || app.usePairs)) as m}
     <li title={METHOD_HELP[m]}>
       <span class="sw" style:background={methodColor(m)}>{m === 'unavailable' ? '✕' : ''}</span>
       {m === 'alt' ? 'AltGr / Option' : m === 'alt-shift' ? 'AltGr/Option + Shift' : methodLabel(m, 'windows')}

@@ -30,6 +30,12 @@ German, French, Brazilian or Japanese keyboard?*
 - **Portability report**: per character, the distribution of methods across all filtered layouts (overall and per
   platform), share that need at most Shift, share that are missing, and the hardest layouts.
 - **Matrix**: layouts × characters heat map.
+- **Usage weighting** (optional): count each layout by its estimated number of users instead of once, so the
+  portability numbers read as "share of people" and you can see what share of users a difficulty filter keeps. Built
+  from World Bank, StatCounter, Unicode CLDR, Microsoft's and Debian's default-layout tables and a 168,000-person typing
+  study; see [docs/usage-weighting.md](docs/usage-weighting.md).
+- **Paired layouts** (optional): treat a character missing from a non-Latin layout (Russian, Greek, Hindi, …) as a
+  *layout switch* when the Latin layout installed with it (usually US) has it.
 - **Shareable state**: everything lives in the URL hash.
 
 ## Getting started
@@ -95,6 +101,13 @@ npm run data:linux
 The Linux importer needs Python 3, `libxkbcommon` ≥ 1.6, `xkb-data`, `libx11-data` and `iso-codes` (all standard on
 Debian/Ubuntu).
 
+### Usage estimates (`src/data/usage.json`, generated)
+
+`scripts/usage/build.ts` estimates the number of desktop/laptop users of each layout from snapshots of public data
+committed in `scripts/usage/sources/` (`npm run data:usage`; `npm run data:usage:fetch` refreshes the snapshots). The
+method, sources and limitations are in [docs/usage-weighting.md](docs/usage-weighting.md), and the resulting numbers
+in [docs/usage-report.md](docs/usage-report.md).
+
 ### Difficulty model (`src/lib/engine/analyze.ts`)
 
 For each character the engine finds every way to produce it:
@@ -104,8 +117,9 @@ For each character the engine finds every way to produce it:
 3. as a fallback, the decomposed form (base letter + combining marks) typed key by key.
 
 Cost = key effort (home row ≈ 1, number row 2–3, pinky stretches higher) + modifier cost (Shift +1, AltGr +1.5,
-Option +1.3, both ≈ +2.5) + 0.75 for a two-step sequence. The cheapest way gives the character's **method** (Direct,
-Shift, AltGr/Option, AltGr/Option+Shift, Dead key, Combining, Not on layout) and its **effort**. These numbers are
+Option +1.3, both ≈ +2.5) + 0.75 for a two-step sequence. With paired layouts on, a character only the partner layout
+has costs its effort there + 2.5 for switching (method *Layout switch*). The cheapest way gives the character's **method** (Direct,
+Shift, AltGr/Option, AltGr/Option+Shift, Dead key, Combining, Layout switch, Not on layout) and its **effort**. These numbers are
 heuristics to rank and compare, not measurements.
 
 ### Out of scope (for now)
@@ -120,6 +134,8 @@ heuristics to rank and compare, not measurements.
 
 ```
 scripts/                 data importers (CLDR → Windows/macOS, XKB → Linux)
+scripts/usage/           usage estimates: source snapshots, fetcher, builder
+docs/                    usage-weighting method and generated report
 src/data/                generated layout bundles + licence notices
 src/lib/model/           types and physical geometry
 src/lib/engine/          analysis engine (+ tests)
@@ -130,4 +146,5 @@ src/lib/components/      UI
 
 ## Licence
 
-Code: Boost Software License 1.0 (see `LICENSE`). Layout data: see `src/data/NOTICE.md`.
+Code: Boost Software License 1.0 (see `LICENSE`). Layout data: see `src/data/NOTICE.md`. Usage estimates: see the
+attribution section of `docs/usage-weighting.md`.

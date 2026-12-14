@@ -1,0 +1,4584 @@
+{
+ "source": "Microsoft Learn, \"Default input profiles (input locales) in Windows\"",
+ "url": "https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/default-input-locales-for-windows-language-packs?view=windows-11",
+ "retrieved": "2026-12-14",
+ "data": [
+  {
+   "name": "Afrikaans",
+   "primary": [
+    {
+     "tag": "af-ZA",
+     "keyboard": "US",
+     "id": "0436:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Afrikaans (Namibia)",
+   "primary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Albanian",
+   "primary": [
+    {
+     "tag": "sq-AL",
+     "keyboard": "Albanian",
+     "id": "041C:0000041C"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Albanian (Kosovo)",
+   "primary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Alsatian (France)",
+   "primary": [
+    {
+     "tag": "gsw-FR",
+     "keyboard": "French",
+     "id": "0484:0000040C"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Amharic",
+   "primary": [
+    {
+     "tag": "am-ET",
+     "keyboard": "Amharic Input Method 2",
+     "id": "045E:{7C472071-36A7-4709-88CC-859513E583A9}{9A4E8FC7-76BF-4A63-980D-FADDADF7E987}"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Arabic",
+   "primary": [
+    {
+     "tag": "ar-SA",
+     "keyboard": "Arabic (101)",
+     "id": "0401:00000401"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Arabic (Algeria)",
+   "primary": [
+    {
+     "tag": "ar-DZ",
+     "keyboard": "Arabic (102) AZERTY",
+     "id": "1401:00020401"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "fr-FR",
+     "keyboard": "French",
+     "id": "040C:0000040C"
+    }
+   ]
+  },
+  {
+   "name": "Arabic (Bahrain)",
+   "primary": [
+    {
+     "tag": "ar-BH",
+     "keyboard": "Arabic (101)",
+     "id": "3C01:00000401"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Arabic (Egypt)",
+   "primary": [
+    {
+     "tag": "ar-EG",
+     "keyboard": "Arabic (101)",
+     "id": "0C01:00000401"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Arabic (Iraq)",
+   "primary": [
+    {
+     "tag": "ar-IQ",
+     "keyboard": "Arabic (101)",
+     "id": "0801:00000401"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Arabic (Jordan)",
+   "primary": [
+    {
+     "tag": "ar-JO",
+     "keyboard": "Arabic (101)",
+     "id": "2C01:00000401"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Arabic (Kuwait)",
+   "primary": [
+    {
+     "tag": "ar-KW",
+     "keyboard": "Arabic (101)",
+     "id": "3401:00000401"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Arabic (Lebanon)",
+   "primary": [
+    {
+     "tag": "ar-LB",
+     "keyboard": "Arabic (101)",
+     "id": "3001:00000401"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Arabic (Libya)",
+   "primary": [
+    {
+     "tag": "ar-LY",
+     "keyboard": "Arabic (101)",
+     "id": "1001:00000401"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Arabic (Morocco)",
+   "primary": [
+    {
+     "tag": "ar-MA",
+     "keyboard": "Arabic (102) AZERTY",
+     "id": "1801:00020401"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "fr-FR",
+     "keyboard": "French",
+     "id": "040C:0000040C"
+    }
+   ]
+  },
+  {
+   "name": "Arabic (Oman)",
+   "primary": [
+    {
+     "tag": "ar-OM",
+     "keyboard": "Arabic (101)",
+     "id": "2001:00000401"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Arabic (Qatar)",
+   "primary": [
+    {
+     "tag": "ar-QA",
+     "keyboard": "Arabic (101)",
+     "id": "4001:00000401"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Arabic (Syria)",
+   "primary": [
+    {
+     "tag": "ar-SY",
+     "keyboard": "Arabic (101)",
+     "id": "2801:00000401"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Arabic (Tunisia)",
+   "primary": [
+    {
+     "tag": "ar-TN",
+     "keyboard": "Arabic (102) AZERTY",
+     "id": "1C01:00020401"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "fr-FR",
+     "keyboard": "French",
+     "id": "040C:0000040C"
+    }
+   ]
+  },
+  {
+   "name": "Arabic (United Arab Emirates)",
+   "primary": [
+    {
+     "tag": "ar-AE",
+     "keyboard": "Arabic (101)",
+     "id": "3801:00000401"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Arabic (World)",
+   "primary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Arabic (Yemen)",
+   "primary": [
+    {
+     "tag": "ar-YE",
+     "keyboard": "Arabic (101)",
+     "id": "2401:00000401"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Armenian",
+   "primary": [
+    {
+     "tag": "hy-AM",
+     "keyboard": "Armenian Phonetic",
+     "id": "042B:0002042B"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "hy-AM",
+     "keyboard": "Armenian Typewriter",
+     "id": "042B:0003042B"
+    },
+    {
+     "tag": "ru-RU",
+     "keyboard": "Russian",
+     "id": "0419:00000419"
+    }
+   ]
+  },
+  {
+   "name": "Assamese",
+   "primary": [
+    {
+     "tag": "as-IN",
+     "keyboard": "Assamese - INSCRIPT",
+     "id": "044D:0000044D"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Asturian",
+   "primary": [
+    {
+     "tag": "es-ES_tradnl",
+     "keyboard": "Spanish",
+     "id": "040A:0000040A"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Azerbaijani",
+   "primary": [
+    {
+     "tag": "az-Latn-AZ",
+     "keyboard": "Azerbaijani Latin",
+     "id": "042C:0000042C"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "az-Cyrl-AZ",
+     "keyboard": "Azerbaijani Cyrillic",
+     "id": "082C:0000082C"
+    },
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Azerbaijani (Cyrillic)",
+   "primary": [
+    {
+     "tag": "az-Cyrl-AZ",
+     "keyboard": "Azerbaijani Cyrillic",
+     "id": "082C:0000082C"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "az-Latn-AZ",
+     "keyboard": "Azerbaijani Latin",
+     "id": "042C:0000042C"
+    },
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Bangla",
+   "primary": [
+    {
+     "tag": "bn-BD",
+     "keyboard": "Bangla",
+     "id": "0845:00000445"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Bashkir",
+   "primary": [
+    {
+     "tag": "ba-RU",
+     "keyboard": "Bashkir",
+     "id": "046D:0000046D"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "ru-RU",
+     "keyboard": "Russian",
+     "id": "0419:00000419"
+    },
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Basque",
+   "primary": [
+    {
+     "tag": "eu-ES",
+     "keyboard": "Spanish",
+     "id": "042D:0000040A"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Belarusian",
+   "primary": [
+    {
+     "tag": "be-BY",
+     "keyboard": "Belarusian",
+     "id": "0423:00000423"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    },
+    {
+     "tag": "ru-RU",
+     "keyboard": "Russian",
+     "id": "0419:00000419"
+    }
+   ]
+  },
+  {
+   "name": "Bengali (India)",
+   "primary": [
+    {
+     "tag": "bn-IN",
+     "keyboard": "Bangla - INSCRIPT",
+     "id": "0445:00020445"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Bodo",
+   "primary": [
+    {
+     "tag": "hi-IN",
+     "keyboard": "Devanagari - INSCRIPT",
+     "id": "0439:00000439"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Bosnian",
+   "primary": [
+    {
+     "tag": "bs-Latn-BA",
+     "keyboard": "Standard",
+     "id": "141A:0000041A"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Bosnian (Cyrillic)",
+   "primary": [
+    {
+     "tag": "bs-Cyrl-BA",
+     "keyboard": "Bosnian (Cyrillic)",
+     "id": "201A:0000201A"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "bs-Latn-BA",
+     "keyboard": "Standard",
+     "id": "141A:0000041A"
+    }
+   ]
+  },
+  {
+   "name": "Breton",
+   "primary": [
+    {
+     "tag": "br-FR",
+     "keyboard": "French",
+     "id": "047E:0000040C"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Bulgarian",
+   "primary": [
+    {
+     "tag": "bg-BG",
+     "keyboard": "Bulgarian",
+     "id": "0402:00030402"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "United States-International",
+     "id": "0409:00020409"
+    }
+   ]
+  },
+  {
+   "name": "Burmese",
+   "primary": [
+    {
+     "tag": "my-MM",
+     "keyboard": "Myanmar (Visual order)",
+     "id": "0455:00130C00"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Catalan",
+   "primary": [
+    {
+     "tag": "ca-ES",
+     "keyboard": "Spanish",
+     "id": "0403:0000040A"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Catalan (Andorra)",
+   "primary": [
+    {
+     "tag": "fr-FR",
+     "keyboard": "French",
+     "id": "040C:0000040C"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Catalan (France)",
+   "primary": [
+    {
+     "tag": "fr-FR",
+     "keyboard": "French",
+     "id": "040C:0000040C"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Catalan (Italy)",
+   "primary": [
+    {
+     "tag": "it-IT",
+     "keyboard": "Italian",
+     "id": "0410:00000410"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Central Atlas Tamazight",
+   "primary": [
+    {
+     "tag": "tzm-Latn-DZ",
+     "keyboard": "Central Atlas Tamazight",
+     "id": "085F:0000085F"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Central Atlas Tamazight (Arabic)",
+   "primary": [
+    {
+     "tag": "ar-MA",
+     "keyboard": "Arabic (102) AZERTY",
+     "id": "1801:00020401"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "fr-FR",
+     "keyboard": "French",
+     "id": "040C:0000040C"
+    }
+   ]
+  },
+  {
+   "name": "Central Atlas Tamazight (Tifinagh)",
+   "primary": [
+    {
+     "tag": "tzm-Tfng-MA",
+     "keyboard": "Tifinagh (Basic)",
+     "id": "105F:0000105F"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "fr-FR",
+     "keyboard": "French",
+     "id": "040C:0000040C"
+    }
+   ]
+  },
+  {
+   "name": "Central Kurdish",
+   "primary": [
+    {
+     "tag": "ku-Arab-IQ",
+     "keyboard": "Central Kurdish",
+     "id": "0492:00000492"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Chechen",
+   "primary": [
+    {
+     "tag": "ru-RU",
+     "keyboard": "Russian",
+     "id": "0419:00000419"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Cherokee",
+   "primary": [
+    {
+     "tag": "chr-Cher-US",
+     "keyboard": "Cherokee Nation",
+     "id": "045C:0000045C"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "chr-Cher-US",
+     "keyboard": "Cherokee Phonetic",
+     "id": "045C:0001045C"
+    },
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Chinese",
+   "primary": [
+    {
+     "tag": "zh-CN",
+     "keyboard": "Microsoft Pinyin",
+     "id": "0804:{81D4E9C9-1D3B-41BC-9E6C-4B40BF79E35E}{FA550B04-5AD7-411F-A5AC-CA038EC515D7}"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Chinese (Simplified, Hong Kong SAR)",
+   "primary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Chinese (Simplified, Macao SAR)",
+   "primary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Chinese (Traditional)",
+   "primary": [
+    {
+     "tag": "zh-TW",
+     "keyboard": "Microsoft Quick",
+     "id": "0404:{531FDEBF-9B4C-4A43-A2AA-960E8FCDC732}{6024B45F-5C54-11D4-B921-0080C882687E}"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Chinese (Traditional, Taiwan)",
+   "primary": [
+    {
+     "tag": "zh-TW",
+     "keyboard": "Microsoft Bopomofo",
+     "id": "0404:{B115690A-EA02-48D5-A231-E3578D2FDF80}{B2F9C502-1742-11D4-9790-0080C882687E}"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Church Slavic",
+   "primary": [
+    {
+     "tag": "ru-RU",
+     "keyboard": "Russian",
+     "id": "0419:00000419"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Colognian",
+   "primary": [
+    {
+     "tag": "de-DE",
+     "keyboard": "German",
+     "id": "0407:00000407"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Cornish",
+   "primary": [
+    {
+     "tag": "en-GB",
+     "keyboard": "United Kingdom",
+     "id": "0809:00000809"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Corsican",
+   "primary": [
+    {
+     "tag": "co-FR",
+     "keyboard": "French",
+     "id": "0483:0000040C"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Croatian",
+   "primary": [
+    {
+     "tag": "hr-HR",
+     "keyboard": "Standard",
+     "id": "041A:0000041A"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Croatian (Bosnia & Herzegovina)",
+   "primary": [
+    {
+     "tag": "hr-BA",
+     "keyboard": "Standard",
+     "id": "101A:0000041A"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Czech",
+   "primary": [
+    {
+     "tag": "cs-CZ",
+     "keyboard": "Czech",
+     "id": "0405:00000405"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Danish",
+   "primary": [
+    {
+     "tag": "da-DK",
+     "keyboard": "Danish",
+     "id": "0406:00000406"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "Danish",
+     "id": "0409:00000406"
+    }
+   ]
+  },
+  {
+   "name": "Danish (Greenland)",
+   "primary": [
+    {
+     "tag": "da-DK",
+     "keyboard": "Danish",
+     "id": "0406:00000406"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Divehi",
+   "primary": [
+    {
+     "tag": "dv-MV",
+     "keyboard": "Divehi Phonetic",
+     "id": "0465:00000465"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Dutch",
+   "primary": [
+    {
+     "tag": "nl-NL",
+     "keyboard": "United States-International",
+     "id": "0413:00020409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Dutch (Aruba)",
+   "primary": [
+    {
+     "tag": "en-US",
+     "keyboard": "United States-International",
+     "id": "0409:00020409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Dutch (Belgium)",
+   "primary": [
+    {
+     "tag": "nl-BE",
+     "keyboard": "Belgian (Period)",
+     "id": "0813:00000813"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Dutch (Bonaire, Sint Eustatius and Saba)",
+   "primary": [
+    {
+     "tag": "en-US",
+     "keyboard": "United States-International",
+     "id": "0409:00020409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Dutch (Curaτao)",
+   "primary": [
+    {
+     "tag": "en-US",
+     "keyboard": "United States-International",
+     "id": "0409:00020409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Dutch (Sint Maarten)",
+   "primary": [
+    {
+     "tag": "en-US",
+     "keyboard": "United States-International",
+     "id": "0409:00020409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Dutch (Suriname)",
+   "primary": [
+    {
+     "tag": "en-US",
+     "keyboard": "United States-International",
+     "id": "0409:00020409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Dzongkha",
+   "primary": [
+    {
+     "tag": "dz-BT",
+     "keyboard": "Dzongkha",
+     "id": "0C51:00000C51"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "English",
+   "primary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "English (Australia)",
+   "primary": [
+    {
+     "tag": "en-AU",
+     "keyboard": "US",
+     "id": "0C09:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "English (Austria)",
+   "primary": [
+    {
+     "tag": "en-GB",
+     "keyboard": "German",
+     "id": "0809:00000407"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "English (Belgium)",
+   "primary": [
+    {
+     "tag": "fr-BE",
+     "keyboard": "Belgian French",
+     "id": "080C:0000080C"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "English (Belize)",
+   "primary": [
+    {
+     "tag": "en-BZ",
+     "keyboard": "US",
+     "id": "2809:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "English (British Virgin Islands)",
+   "primary": [
+    {
+     "tag": "en-GB",
+     "keyboard": "United Kingdom",
+     "id": "0809:00000809"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "English (Burundi)",
+   "primary": [
+    {
+     "tag": "en-GB",
+     "keyboard": "French",
+     "id": "0809:0000040C"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "English (Canada)",
+   "primary": [
+    {
+     "tag": "en-CA",
+     "keyboard": "US",
+     "id": "1009:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "English (Caribbean)",
+   "primary": [
+    {
+     "tag": "en-029",
+     "keyboard": "US",
+     "id": "2409:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "English (Denmark)",
+   "primary": [
+    {
+     "tag": "en-US",
+     "keyboard": "Danish",
+     "id": "0409:00000406"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "English (Falkland Islands)",
+   "primary": [
+    {
+     "tag": "en-GB",
+     "keyboard": "United Kingdom",
+     "id": "0809:00000809"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "English (Finland)",
+   "primary": [
+    {
+     "tag": "en-GB",
+     "keyboard": "Finnish",
+     "id": "0809:0000040B"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "English (Germany)",
+   "primary": [
+    {
+     "tag": "en-GB",
+     "keyboard": "German",
+     "id": "0809:00000407"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "English (Gibraltar)",
+   "primary": [
+    {
+     "tag": "en-GB",
+     "keyboard": "United Kingdom",
+     "id": "0809:00000809"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "English (Guernsey)",
+   "primary": [
+    {
+     "tag": "en-GB",
+     "keyboard": "United Kingdom",
+     "id": "0809:00000809"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "English (Hong Kong SAR)",
+   "primary": [
+    {
+     "tag": "en-HK",
+     "keyboard": "US",
+     "id": "3C09:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "English (India)",
+   "primary": [
+    {
+     "tag": "en-IN",
+     "keyboard": "English (India)",
+     "id": "4009:00004009"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "English (Ireland)",
+   "primary": [
+    {
+     "tag": "en-IE",
+     "keyboard": "Irish",
+     "id": "1809:00001809"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "English (Isle of Man)",
+   "primary": [
+    {
+     "tag": "en-GB",
+     "keyboard": "United Kingdom",
+     "id": "0809:00000809"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "English (Israel)",
+   "primary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "he-IL",
+     "keyboard": "Hebrew (Standard)",
+     "id": "040D:0002040D"
+    }
+   ]
+  },
+  {
+   "name": "English (Jamaica)",
+   "primary": [
+    {
+     "tag": "en-JM",
+     "keyboard": "US",
+     "id": "2009:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "English (Jersey)",
+   "primary": [
+    {
+     "tag": "en-GB",
+     "keyboard": "United Kingdom",
+     "id": "0809:00000809"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "English (Malaysia)",
+   "primary": [
+    {
+     "tag": "en-MY",
+     "keyboard": "US",
+     "id": "4409:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "English (Malta)",
+   "primary": [
+    {
+     "tag": "en-GB",
+     "keyboard": "United Kingdom",
+     "id": "0809:00000809"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "English (Netherlands)",
+   "primary": [
+    {
+     "tag": "en-GB",
+     "keyboard": "United States-International",
+     "id": "0809:00020409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "English (New Zealand)",
+   "primary": [
+    {
+     "tag": "en-NZ",
+     "keyboard": "NZ Aotearoa",
+     "id": "1409:00001409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "English (Philippines)",
+   "primary": [
+    {
+     "tag": "en-PH",
+     "keyboard": "US",
+     "id": "3409:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "English (Singapore)",
+   "primary": [
+    {
+     "tag": "en-SG",
+     "keyboard": "US",
+     "id": "4809:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "English (Slovenia)",
+   "primary": [
+    {
+     "tag": "en-GB",
+     "keyboard": "Slovenian",
+     "id": "0809:00000424"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "English (South Africa)",
+   "primary": [
+    {
+     "tag": "en-ZA",
+     "keyboard": "US",
+     "id": "1C09:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "English (Sweden)",
+   "primary": [
+    {
+     "tag": "en-GB",
+     "keyboard": "Swedish",
+     "id": "0809:0000041D"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "English (Switzerland)",
+   "primary": [
+    {
+     "tag": "en-GB",
+     "keyboard": "German",
+     "id": "0809:00000407"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "English (Trinidad & Tobago)",
+   "primary": [
+    {
+     "tag": "en-TT",
+     "keyboard": "US",
+     "id": "2C09:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "English (United Kingdom)",
+   "primary": [
+    {
+     "tag": "en-GB",
+     "keyboard": "United Kingdom",
+     "id": "0809:00000809"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "English (Zimbabwe)",
+   "primary": [
+    {
+     "tag": "en-ZW",
+     "keyboard": "US",
+     "id": "3009:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Estonian",
+   "primary": [
+    {
+     "tag": "et-EE",
+     "keyboard": "Estonian",
+     "id": "0425:00000425"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Faroese",
+   "primary": [
+    {
+     "tag": "fo-FO",
+     "keyboard": "Danish",
+     "id": "0438:00000406"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Filipino",
+   "primary": [
+    {
+     "tag": "fil-PH",
+     "keyboard": "US",
+     "id": "0464:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Finnish",
+   "primary": [
+    {
+     "tag": "fi-FI",
+     "keyboard": "Finnish",
+     "id": "040B:0000040B"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "French",
+   "primary": [
+    {
+     "tag": "fr-FR",
+     "keyboard": "French",
+     "id": "040C:0000040C"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "French (Belgium)",
+   "primary": [
+    {
+     "tag": "fr-BE",
+     "keyboard": "Belgian French",
+     "id": "080C:0000080C"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "French (Cameroon)",
+   "primary": [
+    {
+     "tag": "fr-CM",
+     "keyboard": "French",
+     "id": "2C0C:0000040C"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "French (Canada)",
+   "primary": [
+    {
+     "tag": "fr-CA",
+     "keyboard": "Canadian French",
+     "id": "0C0C:00001009"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-CA",
+     "keyboard": "Canadian French",
+     "id": "1009:00001009"
+    }
+   ]
+  },
+  {
+   "name": "French (Côte d'Ivoire)",
+   "primary": [
+    {
+     "tag": "fr-CI",
+     "keyboard": "French",
+     "id": "300C:0000040C"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "French (Haiti)",
+   "primary": [
+    {
+     "tag": "fr-HT",
+     "keyboard": "French",
+     "id": "3C0C:0000040C"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "French (Luxembourg)",
+   "primary": [
+    {
+     "tag": "fr-LU",
+     "keyboard": "Swiss French",
+     "id": "140C:0000100C"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "fr-LU",
+     "keyboard": "French",
+     "id": "140C:0000040C"
+    }
+   ]
+  },
+  {
+   "name": "French (Mali)",
+   "primary": [
+    {
+     "tag": "fr-ML",
+     "keyboard": "French",
+     "id": "340C:0000040C"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "French (Monaco)",
+   "primary": [
+    {
+     "tag": "fr-MC",
+     "keyboard": "French",
+     "id": "180C:0000040C"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "French (Morocco)",
+   "primary": [
+    {
+     "tag": "fr-MA",
+     "keyboard": "French",
+     "id": "380C:0000040C"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "French (RΘunion)",
+   "primary": [
+    {
+     "tag": "fr-RE",
+     "keyboard": "French",
+     "id": "200C:0000040C"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "French (Senegal)",
+   "primary": [
+    {
+     "tag": "fr-SN",
+     "keyboard": "French",
+     "id": "280C:0000040C"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "French (Switzerland)",
+   "primary": [
+    {
+     "tag": "fr-CH",
+     "keyboard": "Swiss French",
+     "id": "100C:0000100C"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "de-CH",
+     "keyboard": "Swiss German",
+     "id": "0807:00000807"
+    }
+   ]
+  },
+  {
+   "name": "French Congo (DRC)",
+   "primary": [
+    {
+     "tag": "fr-CD",
+     "keyboard": "French",
+     "id": "240C:0000040C"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Friulian",
+   "primary": [
+    {
+     "tag": "it-IT",
+     "keyboard": "Italian",
+     "id": "0410:00000410"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Fulah",
+   "primary": [
+    {
+     "tag": "ff-Latn-SN",
+     "keyboard": "Wolof",
+     "id": "0867:00000488"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Fulah (Adlam)",
+   "primary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Fulah (Latin, Burkina Faso)",
+   "primary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Fulah (Latin, Cameroon)",
+   "primary": [
+    {
+     "tag": "wo-SN",
+     "keyboard": "Wolof",
+     "id": "0488:00000488"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Fulah (Latin, Gambia)",
+   "primary": [
+    {
+     "tag": "wo-SN",
+     "keyboard": "Wolof",
+     "id": "0488:00000488"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Fulah (Latin, Ghana)",
+   "primary": [
+    {
+     "tag": "wo-SN",
+     "keyboard": "Wolof",
+     "id": "0488:00000488"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Fulah (Latin, Guinea)",
+   "primary": [
+    {
+     "tag": "wo-SN",
+     "keyboard": "Wolof",
+     "id": "0488:00000488"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Fulah (Latin, Guinea-Bissau)",
+   "primary": [
+    {
+     "tag": "wo-SN",
+     "keyboard": "Wolof",
+     "id": "0488:00000488"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Fulah (Latin, Liberia)",
+   "primary": [
+    {
+     "tag": "wo-SN",
+     "keyboard": "Wolof",
+     "id": "0488:00000488"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Fulah (Latin, Mauritania)",
+   "primary": [
+    {
+     "tag": "wo-SN",
+     "keyboard": "Wolof",
+     "id": "0488:00000488"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Fulah (Latin, Niger)",
+   "primary": [
+    {
+     "tag": "wo-SN",
+     "keyboard": "Wolof",
+     "id": "0488:00000488"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Fulah (Latin, Nigeria)",
+   "primary": [
+    {
+     "tag": "wo-SN",
+     "keyboard": "Wolof",
+     "id": "0488:00000488"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Fulah (Latin, Sierra Leone)",
+   "primary": [
+    {
+     "tag": "wo-SN",
+     "keyboard": "Wolof",
+     "id": "0488:00000488"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Galician",
+   "primary": [
+    {
+     "tag": "gl-ES",
+     "keyboard": "Spanish",
+     "id": "0456:0000040A"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Georgian",
+   "primary": [
+    {
+     "tag": "ka-GE",
+     "keyboard": "Georgian (QWERTY)",
+     "id": "0437:00010437"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "German",
+   "primary": [
+    {
+     "tag": "de-DE",
+     "keyboard": "German",
+     "id": "0407:00000407"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "German (Austria)",
+   "primary": [
+    {
+     "tag": "de-AT",
+     "keyboard": "German",
+     "id": "0C07:00000407"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "German (Belgium)",
+   "primary": [
+    {
+     "tag": "fr-BE",
+     "keyboard": "Belgian French",
+     "id": "080C:0000080C"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "German (Italy)",
+   "primary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "German (Liechtenstein)",
+   "primary": [
+    {
+     "tag": "de-LI",
+     "keyboard": "Swiss German",
+     "id": "1407:00000807"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "German (Luxembourg)",
+   "primary": [
+    {
+     "tag": "de-LU",
+     "keyboard": "German",
+     "id": "1007:00000407"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "German (Switzerland)",
+   "primary": [
+    {
+     "tag": "de-CH",
+     "keyboard": "Swiss German",
+     "id": "0807:00000807"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "fr-CH",
+     "keyboard": "Swiss French",
+     "id": "100C:0000100C"
+    }
+   ]
+  },
+  {
+   "name": "Greek",
+   "primary": [
+    {
+     "tag": "el-GR",
+     "keyboard": "Greek",
+     "id": "0408:00000408"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Guarani",
+   "primary": [
+    {
+     "tag": "gn-PY",
+     "keyboard": "Guarani",
+     "id": "0474:00000474"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Gujarati",
+   "primary": [
+    {
+     "tag": "gu-IN",
+     "keyboard": "Gujarati",
+     "id": "0447:00000447"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Hausa",
+   "primary": [
+    {
+     "tag": "ha-Latn-NG",
+     "keyboard": "Hausa",
+     "id": "0468:00000468"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Hawaiian",
+   "primary": [
+    {
+     "tag": "haw-US",
+     "keyboard": "Hawaiian",
+     "id": "0475:00000475"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Hebrew",
+   "primary": [
+    {
+     "tag": "he-IL",
+     "keyboard": "Hebrew (Standard)",
+     "id": "040D:0002040D"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Hindi",
+   "primary": [
+    {
+     "tag": "hi-IN",
+     "keyboard": "Hindi Traditional",
+     "id": "0439:00010439"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Hungarian",
+   "primary": [
+    {
+     "tag": "hu-HU",
+     "keyboard": "Hungarian",
+     "id": "040E:0000040E"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Icelandic",
+   "primary": [
+    {
+     "tag": "is-IS",
+     "keyboard": "Icelandic",
+     "id": "040F:0000040F"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Igbo",
+   "primary": [
+    {
+     "tag": "ig-NG",
+     "keyboard": "Igbo",
+     "id": "0470:00000470"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Indonesian",
+   "primary": [
+    {
+     "tag": "id-ID",
+     "keyboard": "US",
+     "id": "0421:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Interlingua",
+   "primary": [
+    {
+     "tag": "fr-FR",
+     "keyboard": "French",
+     "id": "040C:0000040C"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Inuktitut",
+   "primary": [
+    {
+     "tag": "iu-Latn-CA",
+     "keyboard": "Inuktitut - Latin",
+     "id": "085D:0000085D"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-CA",
+     "keyboard": "US",
+     "id": "1009:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Inuktitut (Syllabics)",
+   "primary": [
+    {
+     "tag": "iu-Cans-CA",
+     "keyboard": "Inuktitut - Naqittaut",
+     "id": "045D:0001045D"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-CA",
+     "keyboard": "US",
+     "id": "1009:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Irish",
+   "primary": [
+    {
+     "tag": "ga-IE",
+     "keyboard": "Irish",
+     "id": "083C:00001809"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Irish (United Kingdom)",
+   "primary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Italian",
+   "primary": [
+    {
+     "tag": "it-IT",
+     "keyboard": "Italian",
+     "id": "0410:00000410"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Italian (Switzerland)",
+   "primary": [
+    {
+     "tag": "it-CH",
+     "keyboard": "Swiss French",
+     "id": "0810:0000100C"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "it-CH",
+     "keyboard": "Italian",
+     "id": "0810:00000410"
+    }
+   ]
+  },
+  {
+   "name": "Italian (Vatican City)",
+   "primary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Japanese",
+   "primary": [
+    {
+     "tag": "ja-JP",
+     "keyboard": "Microsoft IME",
+     "id": "0411:{03B5835F-F03C-411B-9CE2-AA23E1171E36}{A76C93D9-5523-4E90-AAFA-4DB112F9AC76}"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Javanese",
+   "primary": [
+    {
+     "tag": "jv",
+     "keyboard": "US",
+     "id": "0C00:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Javanese (Javanese)",
+   "primary": [
+    {
+     "tag": "jv-Java",
+     "keyboard": "Javanese",
+     "id": "0C00:00110C00"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Kalaallisut",
+   "primary": [
+    {
+     "tag": "kl-GL",
+     "keyboard": "Danish",
+     "id": "046F:00000406"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Kannada",
+   "primary": [
+    {
+     "tag": "kn-IN",
+     "keyboard": "Kannada",
+     "id": "044B:0000044B"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Kashmiri",
+   "primary": [
+    {
+     "tag": "ur-PK",
+     "keyboard": "Urdu",
+     "id": "0420:00000420"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Kashmiri (Devanagari)",
+   "primary": [
+    {
+     "tag": "hi-IN",
+     "keyboard": "Hindi Traditional",
+     "id": "0439:00010439"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Kazakh",
+   "primary": [
+    {
+     "tag": "kk-KZ",
+     "keyboard": "Kazakh",
+     "id": "043F:0000043F"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Khmer",
+   "primary": [
+    {
+     "tag": "km-KH",
+     "keyboard": "Khmer",
+     "id": "0453:00000453"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Kinyarwanda",
+   "primary": [
+    {
+     "tag": "rw-RW",
+     "keyboard": "US",
+     "id": "0487:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Kiswahili",
+   "primary": [
+    {
+     "tag": "sw-KE",
+     "keyboard": "US",
+     "id": "0441:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Kiswahili (Congo DRC)",
+   "primary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Kiswahili (Tanzania)",
+   "primary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Kiswahili (Uganda)",
+   "primary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Konkani",
+   "primary": [
+    {
+     "tag": "kok-IN",
+     "keyboard": "Devanagari - INSCRIPT",
+     "id": "0457:00000439"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Korean",
+   "primary": [
+    {
+     "tag": "ko-KR",
+     "keyboard": "Microsoft IME",
+     "id": "0412:{A028AE76-01B1-46C2-99C4-ACD9858AE02F}{B5FE1F02-D5F2-4445-9C03-C568F23C99A1}"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Korean (North Korea)",
+   "primary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Kyrgyz",
+   "primary": [
+    {
+     "tag": "ky-KG",
+     "keyboard": "Kyrgyz Cyrillic",
+     "id": "0440:00000440"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "K'iche'",
+   "primary": [
+    {
+     "tag": "quc-Latn-GT",
+     "keyboard": "Latin American",
+     "id": "0486:0000080A"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Lao",
+   "primary": [
+    {
+     "tag": "lo-LA",
+     "keyboard": "Lao",
+     "id": "0454:00000454"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Latvian",
+   "primary": [
+    {
+     "tag": "lv-LV",
+     "keyboard": "Latvian (Standard)",
+     "id": "0426:00020426"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Lithuanian",
+   "primary": [
+    {
+     "tag": "lt-LT",
+     "keyboard": "Lithuanian",
+     "id": "0427:00010427"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Lower Sorbian",
+   "primary": [
+    {
+     "tag": "dsb-DE",
+     "keyboard": "Sorbian Standard",
+     "id": "082E:0002042E"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Luxembourgish",
+   "primary": [
+    {
+     "tag": "lb-LU",
+     "keyboard": "Luxembourgish",
+     "id": "046E:0000046E"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Macedonian",
+   "primary": [
+    {
+     "tag": "mk-MK",
+     "keyboard": "Macedonian - Standard",
+     "id": "042F:0001042F"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Malagasy",
+   "primary": [
+    {
+     "tag": "mg",
+     "keyboard": "French",
+     "id": "0C00:0000040C"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Malay",
+   "primary": [
+    {
+     "tag": "ms-MY",
+     "keyboard": "US",
+     "id": "043E:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Malay (Brunei)",
+   "primary": [
+    {
+     "tag": "ms-BN",
+     "keyboard": "US",
+     "id": "083E:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Malay (Indonesia)",
+   "primary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Malay (Singapore)",
+   "primary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Malayalam",
+   "primary": [
+    {
+     "tag": "ml-IN",
+     "keyboard": "Malayalam",
+     "id": "044C:0000044C"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Maltese",
+   "primary": [
+    {
+     "tag": "mt-MT",
+     "keyboard": "Maltese 47-Key",
+     "id": "043A:0000043A"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Manipuri",
+   "primary": [
+    {
+     "tag": "en-IN",
+     "keyboard": "English (India)",
+     "id": "4009:00004009"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Manx",
+   "primary": [
+    {
+     "tag": "en-GB",
+     "keyboard": "United Kingdom",
+     "id": "0809:00000809"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Maori",
+   "primary": [
+    {
+     "tag": "mi-NZ",
+     "keyboard": "Maori",
+     "id": "0481:00000481"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-NZ",
+     "keyboard": "Maori",
+     "id": "1409:00000481"
+    }
+   ]
+  },
+  {
+   "name": "Mapuche",
+   "primary": [
+    {
+     "tag": "arn-CL",
+     "keyboard": "Latin American",
+     "id": "047A:0000080A"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Marathi",
+   "primary": [
+    {
+     "tag": "mr-IN",
+     "keyboard": "Marathi",
+     "id": "044E:0000044E"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Mazanderani",
+   "primary": [
+    {
+     "tag": "fa-IR",
+     "keyboard": "Persian",
+     "id": "0429:00000429"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "fa-IR",
+     "keyboard": "Persian (Standard)",
+     "id": "0429:00050429"
+    },
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Mohawk",
+   "primary": [
+    {
+     "tag": "moh-CA",
+     "keyboard": "US",
+     "id": "047C:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Mongolian",
+   "primary": [
+    {
+     "tag": "mn-MN",
+     "keyboard": "Mongolian Cyrillic",
+     "id": "0450:00000450"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Mongolian (Traditional Mongolian)",
+   "primary": [
+    {
+     "tag": "mn-Mong-CN",
+     "keyboard": "Traditional Mongolian (Standard)",
+     "id": "0850:00010850"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Mongolian (Traditional Mongolian, Mongolia)",
+   "primary": [
+    {
+     "tag": "mn-Mong-MN",
+     "keyboard": "Traditional Mongolian (Standard)",
+     "id": "0C50:00010850"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "N'ko",
+   "primary": [
+    {
+     "tag": "nqo",
+     "keyboard": "N'Ko",
+     "id": "0C00:00090C00"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Nepali",
+   "primary": [
+    {
+     "tag": "ne-NP",
+     "keyboard": "Nepali",
+     "id": "0461:00000461"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Nepali (India)",
+   "primary": [
+    {
+     "tag": "ne-IN",
+     "keyboard": "Nepali",
+     "id": "0861:00000461"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Northern Luri",
+   "primary": [
+    {
+     "tag": "ar-IQ",
+     "keyboard": "Arabic (101)",
+     "id": "0801:00000401"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Northern Sami",
+   "primary": [
+    {
+     "tag": "se-NO",
+     "keyboard": "Norwegian with Sami",
+     "id": "043B:0000043B"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Norwegian",
+   "primary": [
+    {
+     "tag": "nb-NO",
+     "keyboard": "Norwegian",
+     "id": "0414:00000414"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Norwegian Nynorsk",
+   "primary": [
+    {
+     "tag": "nn-NO",
+     "keyboard": "Norwegian",
+     "id": "0814:00000414"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Occitan",
+   "primary": [
+    {
+     "tag": "oc-FR",
+     "keyboard": "French",
+     "id": "0482:0000040C"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Odia",
+   "primary": [
+    {
+     "tag": "or-IN",
+     "keyboard": "Odia",
+     "id": "0448:00000448"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Oromo",
+   "primary": [
+    {
+     "tag": "om-ET",
+     "keyboard": "US",
+     "id": "0472:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Oromo (Kenya)",
+   "primary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Ossetic",
+   "primary": [
+    {
+     "tag": "ru-RU",
+     "keyboard": "Russian",
+     "id": "0419:00000419"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Papiamento",
+   "primary": [
+    {
+     "tag": "pap-029",
+     "keyboard": "US",
+     "id": "0479:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Pashto",
+   "primary": [
+    {
+     "tag": "ps-AF",
+     "keyboard": "Pashto (Afghanistan)",
+     "id": "0463:00000463"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Pashto (Pakistan)",
+   "primary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Persian",
+   "primary": [
+    {
+     "tag": "fa-IR",
+     "keyboard": "Persian",
+     "id": "0429:00000429"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "fa-IR",
+     "keyboard": "Persian (Standard)",
+     "id": "0429:00050429"
+    },
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Persian (Afghanistan)",
+   "primary": [
+    {
+     "tag": "fa-AF",
+     "keyboard": "Persian (Standard)",
+     "id": "048C:00050429"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Polish",
+   "primary": [
+    {
+     "tag": "pl-PL",
+     "keyboard": "Polish (Programmers)",
+     "id": "0415:00000415"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Portuguese",
+   "primary": [
+    {
+     "tag": "pt-BR",
+     "keyboard": "Portuguese (Brazil ABNT)",
+     "id": "0416:00000416"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Portuguese (Angola)",
+   "primary": [
+    {
+     "tag": "pt-PT",
+     "keyboard": "Portuguese",
+     "id": "0816:00000816"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Portuguese (Cabo Verde)",
+   "primary": [
+    {
+     "tag": "pt-PT",
+     "keyboard": "Portuguese",
+     "id": "0816:00000816"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Portuguese (Equatorial Guinea)",
+   "primary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Portuguese (Guinea-Bissau)",
+   "primary": [
+    {
+     "tag": "pt-PT",
+     "keyboard": "Portuguese",
+     "id": "0816:00000816"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Portuguese (Luxembourg)",
+   "primary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Portuguese (Macao SAR)",
+   "primary": [
+    {
+     "tag": "pt-PT",
+     "keyboard": "Portuguese",
+     "id": "0816:00000816"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Portuguese (Mozambique)",
+   "primary": [
+    {
+     "tag": "pt-PT",
+     "keyboard": "Portuguese",
+     "id": "0816:00000816"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Portuguese (Portugal)",
+   "primary": [
+    {
+     "tag": "pt-PT",
+     "keyboard": "Portuguese",
+     "id": "0816:00000816"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Portuguese (Switzerland)",
+   "primary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Portuguese (Sπo TomΘ & Prφncipe)",
+   "primary": [
+    {
+     "tag": "pt-PT",
+     "keyboard": "Portuguese",
+     "id": "0816:00000816"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Portuguese (Timor-Leste)",
+   "primary": [
+    {
+     "tag": "pt-PT",
+     "keyboard": "Portuguese",
+     "id": "0816:00000816"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Prussian",
+   "primary": [
+    {
+     "tag": "de-DE",
+     "keyboard": "German",
+     "id": "0407:00000407"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Punjabi",
+   "primary": [
+    {
+     "tag": "pa-IN",
+     "keyboard": "Punjabi",
+     "id": "0446:00000446"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Punjabi",
+   "primary": [
+    {
+     "tag": "pa-Arab-PK",
+     "keyboard": "Urdu",
+     "id": "0846:00000420"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Quechua",
+   "primary": [
+    {
+     "tag": "quz-BO",
+     "keyboard": "Latin American",
+     "id": "046B:0000080A"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Quechua (Ecuador)",
+   "primary": [
+    {
+     "tag": "quz-EC",
+     "keyboard": "Latin American",
+     "id": "086B:0000080A"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Quechua (Peru)",
+   "primary": [
+    {
+     "tag": "quz-PE",
+     "keyboard": "Latin American",
+     "id": "0C6B:0000080A"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Romanian",
+   "primary": [
+    {
+     "tag": "ro-RO",
+     "keyboard": "Romanian (Standard)",
+     "id": "0418:00010418"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Romanian (Moldova)",
+   "primary": [
+    {
+     "tag": "ro-MD",
+     "keyboard": "Romanian (Standard)",
+     "id": "0818:00010418"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Romansh",
+   "primary": [
+    {
+     "tag": "rm-CH",
+     "keyboard": "Swiss German",
+     "id": "0417:00000807"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Russian",
+   "primary": [
+    {
+     "tag": "ru-RU",
+     "keyboard": "Russian",
+     "id": "0419:00000419"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Russian (Moldova)",
+   "primary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Sakha",
+   "primary": [
+    {
+     "tag": "sah-RU",
+     "keyboard": "Sakha",
+     "id": "0485:00000485"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "ru-RU",
+     "keyboard": "Russian",
+     "id": "0419:00000419"
+    },
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Sami (Inari)",
+   "primary": [
+    {
+     "tag": "smn-FI",
+     "keyboard": "Finnish with Sami",
+     "id": "243B:0001083B"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Sami (Lule)",
+   "primary": [
+    {
+     "tag": "smj-SE",
+     "keyboard": "Swedish with Sami",
+     "id": "143B:0000083B"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Sami (Skolt)",
+   "primary": [
+    {
+     "tag": "sms-FI",
+     "keyboard": "Finnish with Sami",
+     "id": "203B:0001083B"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Sami (Southern)",
+   "primary": [
+    {
+     "tag": "sma-SE",
+     "keyboard": "Swedish with Sami",
+     "id": "1C3B:0000083B"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Sami, Lule (Norway)",
+   "primary": [
+    {
+     "tag": "smj-NO",
+     "keyboard": "Norwegian with Sami",
+     "id": "103B:0000043B"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Sami, Northern (Finland)",
+   "primary": [
+    {
+     "tag": "se-FI",
+     "keyboard": "Finnish with Sami",
+     "id": "0C3B:0001083B"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Sami, Northern (Sweden)",
+   "primary": [
+    {
+     "tag": "se-SE",
+     "keyboard": "Swedish with Sami",
+     "id": "083B:0000083B"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Sami, Southern (Norway)",
+   "primary": [
+    {
+     "tag": "sma-NO",
+     "keyboard": "Norwegian with Sami",
+     "id": "183B:0000043B"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Sanskrit",
+   "primary": [
+    {
+     "tag": "sa-IN",
+     "keyboard": "Devanagari - INSCRIPT",
+     "id": "044F:00000439"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Scottish Gaelic",
+   "primary": [
+    {
+     "tag": "gd-GB",
+     "keyboard": "Scottish Gaelic",
+     "id": "0491:00011809"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Serbian",
+   "primary": [
+    {
+     "tag": "sr-Latn-RS",
+     "keyboard": "Serbian (Latin)",
+     "id": "241A:0000081A"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Serbian (Cyrillic)",
+   "primary": [
+    {
+     "tag": "sr-Cyrl-RS",
+     "keyboard": "Serbian (Cyrillic)",
+     "id": "281A:00000C1A"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "United States-International",
+     "id": "0409:00020409"
+    }
+   ]
+  },
+  {
+   "name": "Serbian (Cyrillic, Bosnia and Herzegovina)",
+   "primary": [
+    {
+     "tag": "sr-Cyrl-BA",
+     "keyboard": "Serbian (Cyrillic)",
+     "id": "1C1A:00000C1A"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Serbian (Cyrillic, Kosovo)",
+   "primary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Serbian (Cyrillic, Montenegro)",
+   "primary": [
+    {
+     "tag": "sr-Cyrl-ME",
+     "keyboard": "Serbian (Cyrillic)",
+     "id": "301A:00000C1A"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "United States-International",
+     "id": "0409:00020409"
+    }
+   ]
+  },
+  {
+   "name": "Serbian (Latin, Bosnia & Herzegovina)",
+   "primary": [
+    {
+     "tag": "sr-Latn-BA",
+     "keyboard": "Serbian (Latin)",
+     "id": "181A:0000081A"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Serbian (Latin, Kosovo)",
+   "primary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Serbian (Latin, Montenegro)",
+   "primary": [
+    {
+     "tag": "sr-Latn-ME",
+     "keyboard": "Serbian (Latin)",
+     "id": "2C1A:0000081A"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Sesotho",
+   "primary": [
+    {
+     "tag": "st-ZA",
+     "keyboard": "US",
+     "id": "0430:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Sesotho (Lesotho)",
+   "primary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Sesotho sa Leboa",
+   "primary": [
+    {
+     "tag": "nso-ZA",
+     "keyboard": "Sesotho sa Leboa",
+     "id": "046C:0000046C"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Setswana",
+   "primary": [
+    {
+     "tag": "tn-ZA",
+     "keyboard": "Setswana",
+     "id": "0432:00000432"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Setswana (Botswana)",
+   "primary": [
+    {
+     "tag": "tn-BW",
+     "keyboard": "Setswana",
+     "id": "0832:00000432"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Shona",
+   "primary": [
+    {
+     "tag": "jv",
+     "keyboard": "US",
+     "id": "0C00:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Sindhi",
+   "primary": [
+    {
+     "tag": "sd-Arab-PK",
+     "keyboard": "Urdu",
+     "id": "0859:00000420"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Sindhi (Devanagari)",
+   "primary": [
+    {
+     "tag": "hi-IN",
+     "keyboard": "Hindi Traditional",
+     "id": "0439:00010439"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-IN",
+     "keyboard": "English (India)",
+     "id": "4009:00004009"
+    }
+   ]
+  },
+  {
+   "name": "Sinhala",
+   "primary": [
+    {
+     "tag": "si-LK",
+     "keyboard": "Sinhala",
+     "id": "045B:0000045B"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Slovak",
+   "primary": [
+    {
+     "tag": "sk-SK",
+     "keyboard": "Slovak",
+     "id": "041B:0000041B"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Slovenian",
+   "primary": [
+    {
+     "tag": "sl-SI",
+     "keyboard": "Slovenian",
+     "id": "0424:00000424"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Somali",
+   "primary": [
+    {
+     "tag": "so-SO",
+     "keyboard": "US",
+     "id": "0477:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Somali (Djibouti)",
+   "primary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Somali (Ethiopia)",
+   "primary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Somali (Kenya)",
+   "primary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Spanish",
+   "primary": [
+    {
+     "tag": "es-ES",
+     "keyboard": "Spanish",
+     "id": "0C0A:0000040A"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Spanish (Argentina)",
+   "primary": [
+    {
+     "tag": "es-AR",
+     "keyboard": "Latin American",
+     "id": "2C0A:0000080A"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Spanish (Belize)",
+   "primary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Spanish (Bolivia)",
+   "primary": [
+    {
+     "tag": "es-BO",
+     "keyboard": "Latin American",
+     "id": "400A:0000080A"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Spanish (Brazil)",
+   "primary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Spanish (Chile)",
+   "primary": [
+    {
+     "tag": "es-CL",
+     "keyboard": "Latin American",
+     "id": "340A:0000080A"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Spanish (Colombia)",
+   "primary": [
+    {
+     "tag": "es-CO",
+     "keyboard": "Latin American",
+     "id": "240A:0000080A"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Spanish (Costa Rica)",
+   "primary": [
+    {
+     "tag": "es-CR",
+     "keyboard": "Latin American",
+     "id": "140A:0000080A"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Spanish (Cuba)",
+   "primary": [
+    {
+     "tag": "es-MX",
+     "keyboard": "Latin American",
+     "id": "080A:0000080A"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Spanish (Dominican Republic)",
+   "primary": [
+    {
+     "tag": "es-DO",
+     "keyboard": "Latin American",
+     "id": "1C0A:0000080A"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Spanish (Ecuador)",
+   "primary": [
+    {
+     "tag": "es-EC",
+     "keyboard": "Latin American",
+     "id": "300A:0000080A"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Spanish (El Salvador)",
+   "primary": [
+    {
+     "tag": "es-SV",
+     "keyboard": "Latin American",
+     "id": "440A:0000080A"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Spanish (Equatorial Guinea)",
+   "primary": [
+    {
+     "tag": "es-MX",
+     "keyboard": "Latin American",
+     "id": "080A:0000080A"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Spanish (Guatemala)",
+   "primary": [
+    {
+     "tag": "es-GT",
+     "keyboard": "Latin American",
+     "id": "100A:0000080A"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Spanish (Honduras)",
+   "primary": [
+    {
+     "tag": "es-HN",
+     "keyboard": "Latin American",
+     "id": "480A:0000080A"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Spanish (Latin America)",
+   "primary": [
+    {
+     "tag": "es-419",
+     "keyboard": "Latin American",
+     "id": "580A:0000080A"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Spanish (Mexico)",
+   "primary": [
+    {
+     "tag": "es-MX",
+     "keyboard": "Latin American",
+     "id": "080A:0000080A"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Spanish (Nicaragua)",
+   "primary": [
+    {
+     "tag": "es-NI",
+     "keyboard": "Latin American",
+     "id": "4C0A:0000080A"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Spanish (Panama)",
+   "primary": [
+    {
+     "tag": "es-PA",
+     "keyboard": "Latin American",
+     "id": "180A:0000080A"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Spanish (Paraguay)",
+   "primary": [
+    {
+     "tag": "es-PY",
+     "keyboard": "Latin American",
+     "id": "3C0A:0000080A"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Spanish (Peru)",
+   "primary": [
+    {
+     "tag": "es-PE",
+     "keyboard": "Latin American",
+     "id": "280A:0000080A"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Spanish (Philippines)",
+   "primary": [
+    {
+     "tag": "es-MX",
+     "keyboard": "Latin American",
+     "id": "080A:0000080A"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Spanish (Puerto Rico)",
+   "primary": [
+    {
+     "tag": "es-PR",
+     "keyboard": "Latin American",
+     "id": "500A:0000080A"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Spanish (United States)",
+   "primary": [
+    {
+     "tag": "es-US",
+     "keyboard": "Latin American",
+     "id": "540A:0000080A"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Spanish (Uruguay)",
+   "primary": [
+    {
+     "tag": "es-UY",
+     "keyboard": "Latin American",
+     "id": "380A:0000080A"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Spanish (Venezuela)",
+   "primary": [
+    {
+     "tag": "es-VE",
+     "keyboard": "Latin American",
+     "id": "200A:0000080A"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Standard Moroccan Tamazight",
+   "primary": [
+    {
+     "tag": "zgh",
+     "keyboard": "Tifinagh (Basic)",
+     "id": "0C00:0000105F"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "fr-FR",
+     "keyboard": "French",
+     "id": "040C:0000040C"
+    }
+   ]
+  },
+  {
+   "name": "Swedish",
+   "primary": [
+    {
+     "tag": "sv-SE",
+     "keyboard": "Swedish",
+     "id": "041D:0000041D"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Swedish (Finland)",
+   "primary": [
+    {
+     "tag": "sv-FI",
+     "keyboard": "Swedish",
+     "id": "081D:0000041D"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Swiss German",
+   "primary": [
+    {
+     "tag": "de-CH",
+     "keyboard": "Swiss German",
+     "id": "0807:00000807"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Syriac",
+   "primary": [
+    {
+     "tag": "syr-SY",
+     "keyboard": "Syriac",
+     "id": "045A:0000045A"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Tachelhit",
+   "primary": [
+    {
+     "tag": "tzm-Tfng-MA",
+     "keyboard": "Tifinagh (Basic)",
+     "id": "105F:0000105F"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Tachelhit (Latin)",
+   "primary": [
+    {
+     "tag": "tzm-Latn-DZ",
+     "keyboard": "Central Atlas Tamazight",
+     "id": "085F:0000085F"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Tajik",
+   "primary": [
+    {
+     "tag": "tg-Cyrl-TJ",
+     "keyboard": "Tajik",
+     "id": "0428:00000428"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Tamil",
+   "primary": [
+    {
+     "tag": "ta-IN",
+     "keyboard": "Tamil 99",
+     "id": "0449:00020449"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-IN",
+     "keyboard": "English (India)",
+     "id": "4009:00004009"
+    }
+   ]
+  },
+  {
+   "name": "Tamil (Malaysia)",
+   "primary": [
+    {
+     "tag": "ta-IN",
+     "keyboard": "Tamil 99",
+     "id": "0449:00020449"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "ms-MY",
+     "keyboard": "US",
+     "id": "043E:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Tamil (Singapore)",
+   "primary": [
+    {
+     "tag": "ta-IN",
+     "keyboard": "Tamil 99",
+     "id": "0449:00020449"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-SG",
+     "keyboard": "US",
+     "id": "4809:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Tamil (Sri Lanka)",
+   "primary": [
+    {
+     "tag": "ta-LK",
+     "keyboard": "Tamil 99",
+     "id": "0849:00020449"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Tatar",
+   "primary": [
+    {
+     "tag": "tt-RU",
+     "keyboard": "Tatar",
+     "id": "0444:00010444"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    },
+    {
+     "tag": "ru-RU",
+     "keyboard": "Russian",
+     "id": "0419:00000419"
+    }
+   ]
+  },
+  {
+   "name": "Telugu",
+   "primary": [
+    {
+     "tag": "te-IN",
+     "keyboard": "Telugu",
+     "id": "044A:0000044A"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Thai",
+   "primary": [
+    {
+     "tag": "th-TH",
+     "keyboard": "Thai Kedmanee",
+     "id": "041E:0000041E"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Tibetan",
+   "primary": [
+    {
+     "tag": "bo-CN",
+     "keyboard": "Tibetan (PRC) - Updated",
+     "id": "0451:00010451"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Tibetan (India)",
+   "primary": [
+    {
+     "tag": "bo-CN",
+     "keyboard": "Tibetan (PRC)",
+     "id": "0451:00000451"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Tigrinya",
+   "primary": [
+    {
+     "tag": "ti-ET",
+     "keyboard": "Tigrinya Input Method",
+     "id": "0473:{E429B25A-E5D3-4D1F-9BE3-0C608477E3A1}{3CAB88B7-CC3E-46A6-9765-B772AD7761FF}"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Turkish",
+   "primary": [
+    {
+     "tag": "tr-TR",
+     "keyboard": "Turkish Q",
+     "id": "041F:0000041F"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Turkmen",
+   "primary": [
+    {
+     "tag": "tk-TM",
+     "keyboard": "Turkmen",
+     "id": "0442:00000442"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Ukrainian",
+   "primary": [
+    {
+     "tag": "uk-UA",
+     "keyboard": "Ukrainian (Enhanced)",
+     "id": "0422:00020422"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Upper Sorbian",
+   "primary": [
+    {
+     "tag": "hsb-DE",
+     "keyboard": "Sorbian Standard",
+     "id": "042E:0002042E"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Urdu",
+   "primary": [
+    {
+     "tag": "ur-PK",
+     "keyboard": "Urdu",
+     "id": "0420:00000420"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Urdu (India)",
+   "primary": [
+    {
+     "tag": "ur-IN",
+     "keyboard": "Urdu",
+     "id": "0820:00000420"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Uyghur",
+   "primary": [
+    {
+     "tag": "ug-CN",
+     "keyboard": "Uyghur",
+     "id": "0480:00010480"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Uzbek",
+   "primary": [
+    {
+     "tag": "uz-Latn-UZ",
+     "keyboard": "US",
+     "id": "0443:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Uzbek (Arabic)",
+   "primary": [
+    {
+     "tag": "ps-AF",
+     "keyboard": "Pashto (Afghanistan)",
+     "id": "0463:00000463"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Uzbek (Cyrillic)",
+   "primary": [
+    {
+     "tag": "uz-Cyrl-UZ",
+     "keyboard": "Uzbek Cyrillic",
+     "id": "0843:00000843"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "uz-Latn-UZ",
+     "keyboard": "US",
+     "id": "0443:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Valencian (Spain)",
+   "primary": [
+    {
+     "tag": "ca-ES-valencia",
+     "keyboard": "Spanish",
+     "id": "0803:0000040A"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Vietnamese",
+   "primary": [
+    {
+     "tag": "vi-VN",
+     "keyboard": "Vietnamese Telex",
+     "id": "042A:{C2CB2CF0-AF47-413E-9780-8BC3A3C16068}{5FB02EC5-0A77-4684-B4FA-DEF8A2195628}"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "vi-VN",
+     "keyboard": "Vietnamese Number Key-Based",
+     "id": "042A:{C2CB2CF0-AF47-413E-9780-8BC3A3C16068}{591AE943-56BE-48F6-8966-06B43915CC5A}"
+    },
+    {
+     "tag": "vi-VN",
+     "keyboard": "Vietnamese",
+     "id": "042A:0000042A"
+    },
+    {
+     "tag": "en-US",
+     "keyboard": "US",
+     "id": "0409:00000409"
+    }
+   ]
+  },
+  {
+   "name": "Walser",
+   "primary": [
+    {
+     "tag": "de-CH",
+     "keyboard": "Swiss German",
+     "id": "0807:00000807"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Welsh",
+   "primary": [
+    {
+     "tag": "cy-GB",
+     "keyboard": "United Kingdom Extended",
+     "id": "0452:00000452"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "en-GB",
+     "keyboard": "United Kingdom",
+     "id": "0809:00000809"
+    }
+   ]
+  },
+  {
+   "name": "Western Frisian",
+   "primary": [
+    {
+     "tag": "fy-NL",
+     "keyboard": "United States-International",
+     "id": "0462:00020409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Wolof",
+   "primary": [
+    {
+     "tag": "wo-SN",
+     "keyboard": "Wolof",
+     "id": "0488:00000488"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Xitsonga",
+   "primary": [
+    {
+     "tag": "ts-ZA",
+     "keyboard": "US",
+     "id": "0431:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "Yi",
+   "primary": [
+    {
+     "tag": "ii-CN",
+     "keyboard": "Yi Input Method",
+     "id": "0478:{E429B25A-E5D3-4D1F-9BE3-0C608477E3A1}{409C8376-007B-4357-AE8E-26316EE3FB0D}"
+    }
+   ],
+   "secondary": [
+    {
+     "tag": "zh-CN",
+     "keyboard": "Microsoft Pinyin",
+     "id": "0804:{81D4E9C9-1D3B-41BC-9E6C-4B40BF79E35E}{FA550B04-5AD7-411F-A5AC-CA038EC515D7}"
+    }
+   ]
+  },
+  {
+   "name": "Yoruba",
+   "primary": [
+    {
+     "tag": "yo-NG",
+     "keyboard": "Yoruba",
+     "id": "046A:0000046A"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "isiXhosa",
+   "primary": [
+    {
+     "tag": "xh-ZA",
+     "keyboard": "US",
+     "id": "0434:00000409"
+    }
+   ],
+   "secondary": []
+  },
+  {
+   "name": "isiZulu",
+   "primary": [
+    {
+     "tag": "zu-ZA",
+     "keyboard": "US",
+     "id": "0435:00000409"
+    }
+   ],
+   "secondary": []
+  }
+ ]
+}

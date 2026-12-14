@@ -1,0 +1,8622 @@
+{
+ "source": "https://raw.githubusercontent.com/unicode-org/cldr/release-49/common/supplemental/supplementalData.xml",
+ "retrieved": "2026-12-14",
+ "data": {
+  "AC": {
+   "population": 940,
+   "literacyPercent": 99,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 99
+    }
+   ]
+  },
+  "AD": {
+   "population": 85370,
+   "literacyPercent": 100,
+   "languages": [
+    {
+     "tag": "ca",
+     "populationPercent": 51,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "es",
+     "populationPercent": 43
+    },
+    {
+     "tag": "fr",
+     "populationPercent": 6.8
+    }
+   ]
+  },
+  "AE": {
+   "population": 10032200,
+   "literacyPercent": 90,
+   "languages": [
+    {
+     "tag": "ar",
+     "populationPercent": 78,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 50
+    },
+    {
+     "tag": "ml",
+     "populationPercent": 7
+    },
+    {
+     "tag": "ps",
+     "populationPercent": 2.9
+    },
+    {
+     "tag": "bal",
+     "populationPercent": 2.3
+    },
+    {
+     "tag": "fa",
+     "populationPercent": 1.9
+    }
+   ]
+  },
+  "AF": {
+   "population": 40121600,
+   "literacyPercent": 28.1,
+   "languages": [
+    {
+     "tag": "fa",
+     "populationPercent": 50,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "ps",
+     "populationPercent": 43,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "haz",
+     "populationPercent": 5.9
+    },
+    {
+     "tag": "uz-Arab",
+     "populationPercent": 4.7,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "tk",
+     "populationPercent": 1.7,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "prd",
+     "populationPercent": 1.2
+    },
+    {
+     "tag": "bgn",
+     "populationPercent": 0.63,
+     "writingPercent": 5
+    },
+    {
+     "tag": "kaa",
+     "populationPercent": 0.0084
+    },
+    {
+     "tag": "ug",
+     "populationPercent": 0.0075
+    },
+    {
+     "tag": "kk-Arab",
+     "populationPercent": 0.005
+    }
+   ]
+  },
+  "AG": {
+   "population": 102634,
+   "literacyPercent": 99,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 86,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "pt",
+     "populationPercent": 1.6
+    }
+   ]
+  },
+  "AI": {
+   "population": 19416,
+   "literacyPercent": 95,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 95,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "AL": {
+   "population": 3107100,
+   "literacyPercent": 96.8,
+   "languages": [
+    {
+     "tag": "sq",
+     "populationPercent": 100,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "el",
+     "populationPercent": 1.9
+    },
+    {
+     "tag": "mk",
+     "populationPercent": 0.47
+    }
+   ]
+  },
+  "AM": {
+   "population": 2976770,
+   "literacyPercent": 99.6,
+   "languages": [
+    {
+     "tag": "hy",
+     "populationPercent": 99,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "ru",
+     "populationPercent": 65
+    },
+    {
+     "tag": "ku",
+     "populationPercent": 3.3,
+     "writingPercent": 5
+    },
+    {
+     "tag": "ku-Cyrl",
+     "populationPercent": 3.3
+    },
+    {
+     "tag": "az",
+     "populationPercent": 0
+    }
+   ]
+  },
+  "AO": {
+   "population": 37202100,
+   "literacyPercent": 70.4,
+   "languages": [
+    {
+     "tag": "pt",
+     "populationPercent": 67,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "umb",
+     "populationPercent": 29
+    },
+    {
+     "tag": "kmb",
+     "populationPercent": 25
+    },
+    {
+     "tag": "ln",
+     "populationPercent": 0.67
+    }
+   ]
+  },
+  "AQ": {
+   "population": 300,
+   "literacyPercent": 99,
+   "languages": [
+    {
+     "tag": "und",
+     "populationPercent": 100
+    }
+   ]
+  },
+  "AR": {
+   "population": 46994400,
+   "literacyPercent": 97.9,
+   "languages": [
+    {
+     "tag": "es",
+     "populationPercent": 100,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 7
+    },
+    {
+     "tag": "cy",
+     "populationPercent": 0.066
+    },
+    {
+     "tag": "gn",
+     "populationPercent": 0.047
+    }
+   ]
+  },
+  "AS": {
+   "population": 43895,
+   "literacyPercent": 97,
+   "languages": [
+    {
+     "tag": "sm",
+     "populationPercent": 99,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 97,
+     "officialStatus": "de_facto_official"
+    }
+   ]
+  },
+  "AT": {
+   "population": 8967980,
+   "literacyPercent": 98,
+   "languages": [
+    {
+     "tag": "de",
+     "populationPercent": 97,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "bar",
+     "populationPercent": 95
+    },
+    {
+     "tag": "en",
+     "populationPercent": 73
+    },
+    {
+     "tag": "fr",
+     "populationPercent": 13
+    },
+    {
+     "tag": "it",
+     "populationPercent": 9
+    },
+    {
+     "tag": "hr",
+     "populationPercent": 1.2,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "sl",
+     "populationPercent": 0.37,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "hu",
+     "populationPercent": 0.26,
+     "officialStatus": "official_regional"
+    }
+   ]
+  },
+  "AU": {
+   "population": 26768600,
+   "literacyPercent": 99,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 96,
+     "officialStatus": "de_facto_official"
+    },
+    {
+     "tag": "zh-Hant",
+     "populationPercent": 2.1
+    },
+    {
+     "tag": "it",
+     "populationPercent": 1.9
+    },
+    {
+     "tag": "wbp",
+     "populationPercent": 0.0093
+    },
+    {
+     "tag": "hnj",
+     "populationPercent": 0.0082
+    }
+   ]
+  },
+  "AW": {
+   "population": 125063,
+   "literacyPercent": 96.8,
+   "languages": [
+    {
+     "tag": "nl",
+     "populationPercent": 97,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "pap",
+     "populationPercent": 61,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 2.4
+    }
+   ]
+  },
+  "AX": {
+   "population": 26200,
+   "literacyPercent": 100,
+   "languages": [
+    {
+     "tag": "sv",
+     "populationPercent": 99,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "AZ": {
+   "population": 10650200,
+   "literacyPercent": 99.8,
+   "languages": [
+    {
+     "tag": "az",
+     "populationPercent": 89,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "az-Cyrl",
+     "populationPercent": 9.9,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "tly",
+     "populationPercent": 9.8
+    },
+    {
+     "tag": "ku",
+     "populationPercent": 0.24,
+     "writingPercent": 5
+    },
+    {
+     "tag": "ku-Cyrl",
+     "populationPercent": 0.24
+    },
+    {
+     "tag": "ttt",
+     "populationPercent": 0.22
+    },
+    {
+     "tag": "tkr",
+     "populationPercent": 0.16
+    }
+   ]
+  },
+  "BA": {
+   "population": 3798670,
+   "literacyPercent": 98,
+   "languages": [
+    {
+     "tag": "bs",
+     "populationPercent": 99,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "bs-Cyrl",
+     "populationPercent": 99,
+     "writingPercent": 5,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 45
+    },
+    {
+     "tag": "hr",
+     "populationPercent": 12,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "sr",
+     "populationPercent": 10,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "sr-Latn",
+     "populationPercent": 10,
+     "writingPercent": 5,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "BB": {
+   "population": 304139,
+   "literacyPercent": 99.7,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 100,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "BD": {
+   "population": 168697000,
+   "literacyPercent": 57.7,
+   "languages": [
+    {
+     "tag": "bn",
+     "populationPercent": 98,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 18
+    },
+    {
+     "tag": "rkt",
+     "populationPercent": 6.5
+    },
+    {
+     "tag": "syl",
+     "populationPercent": 5
+    },
+    {
+     "tag": "rhg",
+     "populationPercent": 0.53
+    },
+    {
+     "tag": "ccp",
+     "populationPercent": 0.22
+    },
+    {
+     "tag": "my",
+     "populationPercent": 0.21
+    },
+    {
+     "tag": "grt",
+     "populationPercent": 0.073
+    },
+    {
+     "tag": "mro",
+     "populationPercent": 0.018
+    },
+    {
+     "tag": "mni",
+     "populationPercent": 0.011
+    }
+   ]
+  },
+  "BE": {
+   "population": 11977600,
+   "literacyPercent": 99,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 59
+    },
+    {
+     "tag": "nl",
+     "populationPercent": 55,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "fr",
+     "populationPercent": 38,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "de",
+     "populationPercent": 22,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "vls",
+     "populationPercent": 10
+    },
+    {
+     "tag": "wa",
+     "populationPercent": 5.8,
+     "writingPercent": 5
+    }
+   ]
+  },
+  "BF": {
+   "population": 23042200,
+   "literacyPercent": 28.7,
+   "languages": [
+    {
+     "tag": "mos",
+     "populationPercent": 40
+    },
+    {
+     "tag": "dyu",
+     "populationPercent": 32
+    },
+    {
+     "tag": "fr",
+     "populationPercent": 25,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "ff",
+     "populationPercent": 0
+    },
+    {
+     "tag": "ff-Adlm",
+     "populationPercent": 0
+    }
+   ]
+  },
+  "BG": {
+   "population": 6782660,
+   "literacyPercent": 98.4,
+   "languages": [
+    {
+     "tag": "bg",
+     "populationPercent": 100,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 25
+    },
+    {
+     "tag": "ru",
+     "populationPercent": 23
+    },
+    {
+     "tag": "tr",
+     "populationPercent": 11
+    },
+    {
+     "tag": "de",
+     "populationPercent": 8
+    }
+   ]
+  },
+  "BH": {
+   "population": 1566890,
+   "literacyPercent": 94.6,
+   "languages": [
+    {
+     "tag": "ar",
+     "populationPercent": 87,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "ml",
+     "populationPercent": 3.3
+    }
+   ]
+  },
+  "BI": {
+   "population": 13590100,
+   "literacyPercent": 67.2,
+   "languages": [
+    {
+     "tag": "rn",
+     "populationPercent": 63,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "fr",
+     "populationPercent": 59,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "sw",
+     "populationPercent": 0.047
+    },
+    {
+     "tag": "en",
+     "populationPercent": 0.046,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "BJ": {
+   "population": 14697100,
+   "literacyPercent": 42.4,
+   "languages": [
+    {
+     "tag": "fr",
+     "populationPercent": 34,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "fon",
+     "populationPercent": 25
+    },
+    {
+     "tag": "yo",
+     "populationPercent": 6.7
+    },
+    {
+     "tag": "blo",
+     "populationPercent": 0.3
+    }
+   ]
+  },
+  "BL": {
+   "population": 7086,
+   "literacyPercent": 99,
+   "languages": [
+    {
+     "tag": "fr",
+     "populationPercent": 85,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "BM": {
+   "population": 72800,
+   "literacyPercent": 98,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 92,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "BN": {
+   "population": 491900,
+   "literacyPercent": 95.4,
+   "languages": [
+    {
+     "tag": "ms",
+     "populationPercent": 93,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "zh-Hant",
+     "populationPercent": 11
+    },
+    {
+     "tag": "ms-Arab",
+     "populationPercent": 5,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 1.6
+    }
+   ]
+  },
+  "BO": {
+   "population": 12312000,
+   "literacyPercent": 91.2,
+   "languages": [
+    {
+     "tag": "es",
+     "populationPercent": 61,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "qu",
+     "populationPercent": 32,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "ay",
+     "populationPercent": 20,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "gn",
+     "populationPercent": 0.45
+    },
+    {
+     "tag": "aro",
+     "populationPercent": 0.0009
+    }
+   ]
+  },
+  "BQ": {
+   "population": 20000,
+   "literacyPercent": 99,
+   "languages": [
+    {
+     "tag": "pap",
+     "populationPercent": 81
+    },
+    {
+     "tag": "nl",
+     "populationPercent": 8,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "BR": {
+   "population": 220052000,
+   "literacyPercent": 90.4,
+   "languages": [
+    {
+     "tag": "pt",
+     "populationPercent": 91,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 8
+    },
+    {
+     "tag": "de",
+     "populationPercent": 0.84
+    },
+    {
+     "tag": "hrx",
+     "populationPercent": 0.59
+    },
+    {
+     "tag": "it",
+     "populationPercent": 0.28
+    },
+    {
+     "tag": "vec",
+     "populationPercent": 0.24,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "ja",
+     "populationPercent": 0.21
+    },
+    {
+     "tag": "es",
+     "populationPercent": 0.036
+    },
+    {
+     "tag": "kgp",
+     "populationPercent": 0.024
+    },
+    {
+     "tag": "ko",
+     "populationPercent": 0.021
+    },
+    {
+     "tag": "yrl",
+     "populationPercent": 0.01
+    },
+    {
+     "tag": "gub",
+     "populationPercent": 0.0084
+    },
+    {
+     "tag": "xav",
+     "populationPercent": 0.0045
+    }
+   ]
+  },
+  "BS": {
+   "population": 410862,
+   "literacyPercent": 95.6,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 100,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "BT": {
+   "population": 884546,
+   "literacyPercent": 52.8,
+   "languages": [
+    {
+     "tag": "dz",
+     "populationPercent": 47,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "ne",
+     "populationPercent": 17
+    },
+    {
+     "tag": "tsj",
+     "populationPercent": 15
+    },
+    {
+     "tag": "en",
+     "populationPercent": 11
+    },
+    {
+     "tag": "lep",
+     "populationPercent": 3.9
+    }
+   ]
+  },
+  "BV": {
+   "population": 1,
+   "literacyPercent": 99,
+   "languages": [
+    {
+     "tag": "no",
+     "populationPercent": 100
+    }
+   ]
+  },
+  "BW": {
+   "population": 2450670,
+   "literacyPercent": 85.1,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 81,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "tn",
+     "populationPercent": 62,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "af",
+     "populationPercent": 0.24
+    }
+   ]
+  },
+  "BY": {
+   "population": 9501450,
+   "literacyPercent": 99.6,
+   "languages": [
+    {
+     "tag": "ru",
+     "populationPercent": 71,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "be",
+     "populationPercent": 26,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "BZ": {
+   "population": 415789,
+   "literacyPercent": 76.9,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 77,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "es",
+     "populationPercent": 55
+    },
+    {
+     "tag": "bzj",
+     "populationPercent": 50
+    },
+    {
+     "tag": "kek",
+     "populationPercent": 6.5
+    },
+    {
+     "tag": "mop",
+     "populationPercent": 4
+    },
+    {
+     "tag": "cab",
+     "populationPercent": 1.9
+    }
+   ]
+  },
+  "CA": {
+   "population": 38794800,
+   "literacyPercent": 99,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 87,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "fr",
+     "populationPercent": 29,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "es",
+     "populationPercent": 3.2
+    },
+    {
+     "tag": "zh",
+     "populationPercent": 2.7
+    },
+    {
+     "tag": "pa",
+     "populationPercent": 2.6
+    },
+    {
+     "tag": "ar",
+     "populationPercent": 2.3
+    },
+    {
+     "tag": "hi",
+     "populationPercent": 2.1
+    },
+    {
+     "tag": "fil",
+     "populationPercent": 2
+    },
+    {
+     "tag": "yue",
+     "populationPercent": 2
+    },
+    {
+     "tag": "it",
+     "populationPercent": 1.5
+    },
+    {
+     "tag": "de",
+     "populationPercent": 1.2
+    },
+    {
+     "tag": "ur",
+     "populationPercent": 1.1
+    },
+    {
+     "tag": "pt",
+     "populationPercent": 0.93
+    },
+    {
+     "tag": "ru",
+     "populationPercent": 0.85
+    },
+    {
+     "tag": "ta",
+     "populationPercent": 0.65
+    },
+    {
+     "tag": "vi",
+     "populationPercent": 0.64
+    },
+    {
+     "tag": "fa",
+     "populationPercent": 0.61
+    },
+    {
+     "tag": "gu",
+     "populationPercent": 0.58
+    },
+    {
+     "tag": "pl",
+     "populationPercent": 0.56
+    },
+    {
+     "tag": "ko",
+     "populationPercent": 0.56
+    },
+    {
+     "tag": "el",
+     "populationPercent": 0.4
+    },
+    {
+     "tag": "uk",
+     "populationPercent": 0.36
+    },
+    {
+     "tag": "bn",
+     "populationPercent": 0.33
+    },
+    {
+     "tag": "ro",
+     "populationPercent": 0.32
+    },
+    {
+     "tag": "nl",
+     "populationPercent": 0.3
+    },
+    {
+     "tag": "ja",
+     "populationPercent": 0.27
+    },
+    {
+     "tag": "sr",
+     "populationPercent": 0.23
+    },
+    {
+     "tag": "tr",
+     "populationPercent": 0.22
+    },
+    {
+     "tag": "hr",
+     "populationPercent": 0.2
+    },
+    {
+     "tag": "hu",
+     "populationPercent": 0.18
+    },
+    {
+     "tag": "so",
+     "populationPercent": 0.16
+    },
+    {
+     "tag": "iu",
+     "populationPercent": 0.11,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "iu-Latn",
+     "populationPercent": 0.11,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "pdt",
+     "populationPercent": 0.11
+    },
+    {
+     "tag": "oj",
+     "populationPercent": 0.072
+    },
+    {
+     "tag": "ojs",
+     "populationPercent": 0.042
+    },
+    {
+     "tag": "crk",
+     "populationPercent": 0.033,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "chp",
+     "populationPercent": 0.032,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "moe",
+     "populationPercent": 0.03
+    },
+    {
+     "tag": "mic",
+     "populationPercent": 0.024
+    },
+    {
+     "tag": "atj",
+     "populationPercent": 0.018
+    },
+    {
+     "tag": "bla",
+     "populationPercent": 0.017
+    },
+    {
+     "tag": "cr",
+     "populationPercent": 0.013
+    },
+    {
+     "tag": "crl",
+     "populationPercent": 0.013
+    },
+    {
+     "tag": "csw",
+     "populationPercent": 0.012
+    },
+    {
+     "tag": "war",
+     "populationPercent": 0.012
+    },
+    {
+     "tag": "ojw",
+     "populationPercent": 0.0094
+    },
+    {
+     "tag": "den",
+     "populationPercent": 0.006,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "dgr",
+     "populationPercent": 0.0055,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "crg",
+     "populationPercent": 0.0049
+    },
+    {
+     "tag": "moh",
+     "populationPercent": 0.0041
+    },
+    {
+     "tag": "dak",
+     "populationPercent": 0.0039
+    },
+    {
+     "tag": "hur",
+     "populationPercent": 0.0036
+    },
+    {
+     "tag": "nsk",
+     "populationPercent": 0.0027
+    },
+    {
+     "tag": "clc",
+     "populationPercent": 0.0022
+    },
+    {
+     "tag": "kwk",
+     "populationPercent": 0.0021
+    },
+    {
+     "tag": "pqm",
+     "populationPercent": 0.0021
+    },
+    {
+     "tag": "oka",
+     "populationPercent": 0.0018
+    },
+    {
+     "tag": "lil",
+     "populationPercent": 0.0015
+    },
+    {
+     "tag": "gwi",
+     "populationPercent": 0.0008,
+     "officialStatus": "official_regional"
+    }
+   ]
+  },
+  "CC": {
+   "population": 593,
+   "literacyPercent": 99,
+   "languages": [
+    {
+     "tag": "ms-Arab",
+     "populationPercent": 84
+    },
+    {
+     "tag": "en",
+     "populationPercent": 17,
+     "officialStatus": "de_facto_official"
+    }
+   ]
+  },
+  "CD": {
+   "population": 115403000,
+   "literacyPercent": 66.8,
+   "languages": [
+    {
+     "tag": "fr",
+     "populationPercent": 51,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "sw",
+     "populationPercent": 50,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "lua",
+     "populationPercent": 9.6,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "ln",
+     "populationPercent": 3.1,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "lu",
+     "populationPercent": 2.3
+    },
+    {
+     "tag": "kg",
+     "populationPercent": 1.5,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "lol",
+     "populationPercent": 0.61
+    },
+    {
+     "tag": "rw",
+     "populationPercent": 0.38
+    }
+   ]
+  },
+  "CF": {
+   "population": 5650960,
+   "literacyPercent": 56.6,
+   "languages": [
+    {
+     "tag": "sg",
+     "populationPercent": 49,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "fr",
+     "populationPercent": 29,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "ln",
+     "populationPercent": 0.24
+    }
+   ]
+  },
+  "CG": {
+   "population": 6097670,
+   "literacyPercent": 83.8,
+   "languages": [
+    {
+     "tag": "fr",
+     "populationPercent": 61,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "ln",
+     "populationPercent": 2.4
+    }
+   ]
+  },
+  "CH": {
+   "population": 8860570,
+   "literacyPercent": 99,
+   "languages": [
+    {
+     "tag": "de",
+     "populationPercent": 76,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "gsw",
+     "populationPercent": 66,
+     "writingPercent": 5,
+     "officialStatus": "de_facto_official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 45
+    },
+    {
+     "tag": "fr",
+     "populationPercent": 39,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "it",
+     "populationPercent": 15,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "lmo",
+     "populationPercent": 4.1,
+     "writingPercent": 5
+    },
+    {
+     "tag": "pt",
+     "populationPercent": 3.4
+    },
+    {
+     "tag": "rm",
+     "populationPercent": 0.5,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "rmo",
+     "populationPercent": 0.29
+    },
+    {
+     "tag": "wae",
+     "populationPercent": 0.11
+    }
+   ]
+  },
+  "CI": {
+   "population": 29981800,
+   "literacyPercent": 56.9,
+   "languages": [
+    {
+     "tag": "fr",
+     "populationPercent": 34,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "bci",
+     "populationPercent": 11
+    },
+    {
+     "tag": "sef",
+     "populationPercent": 4.3,
+     "writingPercent": 5
+    },
+    {
+     "tag": "dnj",
+     "populationPercent": 4
+    },
+    {
+     "tag": "kfo",
+     "populationPercent": 0.23
+    }
+   ]
+  },
+  "CK": {
+   "population": 7761,
+   "literacyPercent": 95,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 100,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "CL": {
+   "population": 18664700,
+   "literacyPercent": 98.6,
+   "languages": [
+    {
+     "tag": "es",
+     "populationPercent": 98,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 9.5
+    },
+    {
+     "tag": "arn",
+     "populationPercent": 1.5
+    }
+   ]
+  },
+  "CM": {
+   "population": 30966100,
+   "literacyPercent": 71.3,
+   "languages": [
+    {
+     "tag": "fr",
+     "populationPercent": 68,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 38,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "bum",
+     "populationPercent": 4.6
+    },
+    {
+     "tag": "ff",
+     "populationPercent": 3.6
+    },
+    {
+     "tag": "ewo",
+     "populationPercent": 3.1
+    },
+    {
+     "tag": "ybb",
+     "populationPercent": 1.6
+    },
+    {
+     "tag": "bbj",
+     "populationPercent": 1.4
+    },
+    {
+     "tag": "nnh",
+     "populationPercent": 1.4
+    },
+    {
+     "tag": "bkm",
+     "populationPercent": 1.3,
+     "writingPercent": 5
+    },
+    {
+     "tag": "bas",
+     "populationPercent": 1.2
+    },
+    {
+     "tag": "bax",
+     "populationPercent": 1.2
+    },
+    {
+     "tag": "byv",
+     "populationPercent": 1.1
+    },
+    {
+     "tag": "mua",
+     "populationPercent": 1
+    },
+    {
+     "tag": "maf",
+     "populationPercent": 0.74
+    },
+    {
+     "tag": "bfd",
+     "populationPercent": 0.57
+    },
+    {
+     "tag": "bss",
+     "populationPercent": 0.54
+    },
+    {
+     "tag": "kkj",
+     "populationPercent": 0.54
+    },
+    {
+     "tag": "dua",
+     "populationPercent": 0.48
+    },
+    {
+     "tag": "mgo",
+     "populationPercent": 0.47,
+     "writingPercent": 5
+    },
+    {
+     "tag": "ar",
+     "populationPercent": 0.39
+    },
+    {
+     "tag": "jgo",
+     "populationPercent": 0.34
+    },
+    {
+     "tag": "ksf",
+     "populationPercent": 0.32
+    },
+    {
+     "tag": "ken",
+     "populationPercent": 0.25
+    },
+    {
+     "tag": "agq",
+     "populationPercent": 0.14
+    },
+    {
+     "tag": "ha-Arab",
+     "populationPercent": 0.14
+    },
+    {
+     "tag": "nmg",
+     "populationPercent": 0.029
+    },
+    {
+     "tag": "yav",
+     "populationPercent": 0.0074
+    },
+    {
+     "tag": "ff-Adlm",
+     "populationPercent": 0
+    }
+   ]
+  },
+  "CN": {
+   "population": 1416040000,
+   "literacyPercent": 95.1,
+   "languages": [
+    {
+     "tag": "zh",
+     "populationPercent": 90,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "wuu",
+     "populationPercent": 6
+    },
+    {
+     "tag": "yue",
+     "populationPercent": 5.2,
+     "writingPercent": 5
+    },
+    {
+     "tag": "yue-Hans",
+     "populationPercent": 5.2,
+     "writingPercent": 5
+    },
+    {
+     "tag": "hsn",
+     "populationPercent": 2.9
+    },
+    {
+     "tag": "hak",
+     "populationPercent": 2.3
+    },
+    {
+     "tag": "nan",
+     "populationPercent": 1.9
+    },
+    {
+     "tag": "gan",
+     "populationPercent": 1.7
+    },
+    {
+     "tag": "ii",
+     "populationPercent": 0.6
+    },
+    {
+     "tag": "ug",
+     "populationPercent": 0.55,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "za",
+     "populationPercent": 0.31,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "mn-Mong",
+     "populationPercent": 0.26,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "bo",
+     "populationPercent": 0.2,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "ko",
+     "populationPercent": 0.15,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "kk-Arab",
+     "populationPercent": 0.085
+    },
+    {
+     "tag": "lis",
+     "populationPercent": 0.045
+    },
+    {
+     "tag": "ky-Arab",
+     "populationPercent": 0.034
+    },
+    {
+     "tag": "nxq",
+     "populationPercent": 0.024
+    },
+    {
+     "tag": "khb",
+     "populationPercent": 0.019
+    },
+    {
+     "tag": "tdd",
+     "populationPercent": 0.019
+    },
+    {
+     "tag": "mww",
+     "populationPercent": 0.017
+    },
+    {
+     "tag": "lcp",
+     "populationPercent": 0.0058
+    },
+    {
+     "tag": "en",
+     "populationPercent": 0.0045
+    },
+    {
+     "tag": "hnj",
+     "populationPercent": 0.004
+    },
+    {
+     "tag": "ru",
+     "populationPercent": 0.001
+    },
+    {
+     "tag": "vi",
+     "populationPercent": 0.0005
+    },
+    {
+     "tag": "uz-Cyrl",
+     "populationPercent": 0.0004
+    },
+    {
+     "tag": "stu-Tale",
+     "populationPercent": 0
+    },
+    {
+     "tag": "lzh",
+     "populationPercent": 0
+    }
+   ]
+  },
+  "CO": {
+   "population": 49588400,
+   "literacyPercent": 93.6,
+   "languages": [
+    {
+     "tag": "es",
+     "populationPercent": 93,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "guc",
+     "populationPercent": 0.27
+    },
+    {
+     "tag": "yrl",
+     "populationPercent": 0.006
+    }
+   ]
+  },
+  "CP": {
+   "population": 1,
+   "literacyPercent": 99,
+   "languages": [
+    {
+     "tag": "und",
+     "populationPercent": 100
+    }
+   ]
+  },
+  "CQ": {
+   "population": 492,
+   "literacyPercent": 99,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 98,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "CR": {
+   "population": 5265580,
+   "literacyPercent": 96.3,
+   "languages": [
+    {
+     "tag": "es",
+     "populationPercent": 95,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "CU": {
+   "population": 10966000,
+   "literacyPercent": 99.8,
+   "languages": [
+    {
+     "tag": "es",
+     "populationPercent": 100,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "CV": {
+   "population": 611014,
+   "literacyPercent": 84.9,
+   "languages": [
+    {
+     "tag": "kea",
+     "populationPercent": 91
+    },
+    {
+     "tag": "pt",
+     "populationPercent": 76,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "CW": {
+   "population": 153289,
+   "literacyPercent": 99,
+   "languages": [
+    {
+     "tag": "pap",
+     "populationPercent": 81,
+     "officialStatus": "de_facto_official"
+    },
+    {
+     "tag": "nl",
+     "populationPercent": 8,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "es",
+     "populationPercent": 3.7
+    }
+   ]
+  },
+  "CX": {
+   "population": 1692,
+   "literacyPercent": 99,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 83,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "CY": {
+   "population": 1320530,
+   "literacyPercent": 98.7,
+   "languages": [
+    {
+     "tag": "el",
+     "populationPercent": 95,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 73
+    },
+    {
+     "tag": "tr",
+     "populationPercent": 23,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "fr",
+     "populationPercent": 6.6
+    },
+    {
+     "tag": "hy",
+     "populationPercent": 0.21
+    },
+    {
+     "tag": "ar",
+     "populationPercent": 0.098
+    },
+    {
+     "tag": "ecy",
+     "populationPercent": 0.0001
+    }
+   ]
+  },
+  "CZ": {
+   "population": 10837900,
+   "literacyPercent": 99,
+   "languages": [
+    {
+     "tag": "cs",
+     "populationPercent": 98,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 27
+    },
+    {
+     "tag": "sk",
+     "populationPercent": 16
+    },
+    {
+     "tag": "de",
+     "populationPercent": 15
+    },
+    {
+     "tag": "pl",
+     "populationPercent": 0.49
+    }
+   ]
+  },
+  "DE": {
+   "population": 84119100,
+   "literacyPercent": 99,
+   "languages": [
+    {
+     "tag": "de",
+     "populationPercent": 91,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 64
+    },
+    {
+     "tag": "fr",
+     "populationPercent": 18
+    },
+    {
+     "tag": "bar",
+     "populationPercent": 17,
+     "writingPercent": 5
+    },
+    {
+     "tag": "nds",
+     "populationPercent": 12,
+     "writingPercent": 5
+    },
+    {
+     "tag": "nl",
+     "populationPercent": 9
+    },
+    {
+     "tag": "it",
+     "populationPercent": 7
+    },
+    {
+     "tag": "es",
+     "populationPercent": 6
+    },
+    {
+     "tag": "ru",
+     "populationPercent": 6
+    },
+    {
+     "tag": "vmf",
+     "populationPercent": 6
+    },
+    {
+     "tag": "tr",
+     "populationPercent": 2.5
+    },
+    {
+     "tag": "gsw",
+     "populationPercent": 2.3,
+     "writingPercent": 5
+    },
+    {
+     "tag": "da",
+     "populationPercent": 2
+    },
+    {
+     "tag": "swg",
+     "populationPercent": 1,
+     "writingPercent": 5
+    },
+    {
+     "tag": "hr",
+     "populationPercent": 0.79
+    },
+    {
+     "tag": "ku",
+     "populationPercent": 0.66
+    },
+    {
+     "tag": "el",
+     "populationPercent": 0.38
+    },
+    {
+     "tag": "ksh",
+     "populationPercent": 0.3
+    },
+    {
+     "tag": "pl",
+     "populationPercent": 0.29
+    },
+    {
+     "tag": "hsb",
+     "populationPercent": 0.016,
+     "writingPercent": 5
+    },
+    {
+     "tag": "frr",
+     "populationPercent": 0.012,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "dsb",
+     "populationPercent": 0.0083,
+     "writingPercent": 5
+    },
+    {
+     "tag": "frs",
+     "populationPercent": 0.0024
+    },
+    {
+     "tag": "stq",
+     "populationPercent": 0.0012
+    },
+    {
+     "tag": "pfl",
+     "populationPercent": 0
+    }
+   ]
+  },
+  "DG": {
+   "population": 500,
+   "literacyPercent": 99,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 99,
+     "officialStatus": "de_facto_official"
+    }
+   ]
+  },
+  "DJ": {
+   "population": 994974,
+   "literacyPercent": 67.9,
+   "languages": [
+    {
+     "tag": "fr",
+     "populationPercent": 50,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "aa",
+     "populationPercent": 42
+    },
+    {
+     "tag": "so",
+     "populationPercent": 41
+    },
+    {
+     "tag": "ar",
+     "populationPercent": 7.3,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "DK": {
+   "population": 5973140,
+   "literacyPercent": 99,
+   "languages": [
+    {
+     "tag": "da",
+     "populationPercent": 93,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 86
+    },
+    {
+     "tag": "de",
+     "populationPercent": 47,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "sv",
+     "populationPercent": 13
+    },
+    {
+     "tag": "fo",
+     "populationPercent": 0.38
+    },
+    {
+     "tag": "kl",
+     "populationPercent": 0.12,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "jut",
+     "populationPercent": 0
+    }
+   ]
+  },
+  "DM": {
+   "population": 74661,
+   "literacyPercent": 94,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 94,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "DO": {
+   "population": 10815900,
+   "literacyPercent": 90.1,
+   "languages": [
+    {
+     "tag": "es",
+     "populationPercent": 78,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 0.074
+    }
+   ]
+  },
+  "DZ": {
+   "population": 47022500,
+   "literacyPercent": 72.6,
+   "languages": [
+    {
+     "tag": "arq",
+     "populationPercent": 83
+    },
+    {
+     "tag": "ar",
+     "populationPercent": 74,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "fr",
+     "populationPercent": 33,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "mey",
+     "populationPercent": 11
+    },
+    {
+     "tag": "kab",
+     "populationPercent": 7.8
+    },
+    {
+     "tag": "en",
+     "populationPercent": 7
+    },
+    {
+     "tag": "mzb",
+     "populationPercent": 0.36
+    },
+    {
+     "tag": "grr",
+     "populationPercent": 0.026
+    }
+   ]
+  },
+  "EA": {
+   "population": 150000,
+   "literacyPercent": 97.7,
+   "languages": [
+    {
+     "tag": "es",
+     "populationPercent": 98,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "EC": {
+   "population": 18310000,
+   "literacyPercent": 91.6,
+   "languages": [
+    {
+     "tag": "es",
+     "populationPercent": 96,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "qu",
+     "populationPercent": 17,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "qug",
+     "populationPercent": 5.7
+    }
+   ]
+  },
+  "EE": {
+   "population": 1193790,
+   "literacyPercent": 99.8,
+   "languages": [
+    {
+     "tag": "et",
+     "populationPercent": 71,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "ru",
+     "populationPercent": 56
+    },
+    {
+     "tag": "en",
+     "populationPercent": 50
+    },
+    {
+     "tag": "fi",
+     "populationPercent": 21
+    },
+    {
+     "tag": "vro",
+     "populationPercent": 5.7
+    },
+    {
+     "tag": "ie",
+     "populationPercent": 0.0001
+    }
+   ]
+  },
+  "EG": {
+   "population": 111247000,
+   "literacyPercent": 73.9,
+   "languages": [
+    {
+     "tag": "ar",
+     "populationPercent": 94,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "arz",
+     "populationPercent": 64
+    },
+    {
+     "tag": "en",
+     "populationPercent": 35
+    },
+    {
+     "tag": "cop",
+     "populationPercent": 6
+    },
+    {
+     "tag": "el",
+     "populationPercent": 0.061
+    }
+   ]
+  },
+  "EH": {
+   "population": 652271,
+   "literacyPercent": 50,
+   "languages": [
+    {
+     "tag": "ar",
+     "populationPercent": 100,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "mey",
+     "populationPercent": 0.0002
+    }
+   ]
+  },
+  "ER": {
+   "population": 6343960,
+   "literacyPercent": 68.9,
+   "languages": [
+    {
+     "tag": "ti",
+     "populationPercent": 60,
+     "officialStatus": "de_facto_official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 59,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "tig",
+     "populationPercent": 18
+    },
+    {
+     "tag": "ar",
+     "populationPercent": 4.9,
+     "writingPercent": 5,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "aa",
+     "populationPercent": 3.6
+    },
+    {
+     "tag": "ssy",
+     "populationPercent": 3.6
+    },
+    {
+     "tag": "byn",
+     "populationPercent": 1.3
+    }
+   ]
+  },
+  "ES": {
+   "population": 47280400,
+   "literacyPercent": 97.7,
+   "languages": [
+    {
+     "tag": "es",
+     "populationPercent": 99,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 24
+    },
+    {
+     "tag": "ca",
+     "populationPercent": 17,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "gl",
+     "populationPercent": 7,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "eu",
+     "populationPercent": 2,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "ast",
+     "populationPercent": 1.3,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "ext",
+     "populationPercent": 0.49
+    },
+    {
+     "tag": "an",
+     "populationPercent": 0.052
+    },
+    {
+     "tag": "oc",
+     "populationPercent": 0.01,
+     "officialStatus": "official_regional"
+    }
+   ]
+  },
+  "ET": {
+   "population": 118550000,
+   "literacyPercent": 39,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 43
+    },
+    {
+     "tag": "am",
+     "populationPercent": 33,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "om",
+     "populationPercent": 32
+    },
+    {
+     "tag": "so",
+     "populationPercent": 6
+    },
+    {
+     "tag": "ti",
+     "populationPercent": 6
+    },
+    {
+     "tag": "sid",
+     "populationPercent": 3.5
+    },
+    {
+     "tag": "wal",
+     "populationPercent": 1.8
+    },
+    {
+     "tag": "aa",
+     "populationPercent": 1.4
+    },
+    {
+     "tag": "gez",
+     "populationPercent": 0
+    }
+   ]
+  },
+  "FI": {
+   "population": 5626410,
+   "literacyPercent": 100,
+   "languages": [
+    {
+     "tag": "fi",
+     "populationPercent": 94,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 70
+    },
+    {
+     "tag": "sv",
+     "populationPercent": 44,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "de",
+     "populationPercent": 18
+    },
+    {
+     "tag": "ru",
+     "populationPercent": 0.81
+    },
+    {
+     "tag": "et",
+     "populationPercent": 0.11
+    },
+    {
+     "tag": "rmf",
+     "populationPercent": 0.089
+    },
+    {
+     "tag": "se",
+     "populationPercent": 0.036
+    },
+    {
+     "tag": "smn",
+     "populationPercent": 0.011
+    },
+    {
+     "tag": "sms",
+     "populationPercent": 0.011,
+     "officialStatus": "official_regional"
+    }
+   ]
+  },
+  "FJ": {
+   "population": 951611,
+   "literacyPercent": 93.7,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 94,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "hi",
+     "populationPercent": 44
+    },
+    {
+     "tag": "hif",
+     "populationPercent": 41,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "fj",
+     "populationPercent": 39,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "rtm",
+     "populationPercent": 0.26
+    }
+   ]
+  },
+  "FK": {
+   "population": 3662,
+   "literacyPercent": 99,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 77,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "FM": {
+   "population": 99603,
+   "literacyPercent": 89,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 57,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "chk",
+     "populationPercent": 30
+    },
+    {
+     "tag": "pon",
+     "populationPercent": 23
+    },
+    {
+     "tag": "kos",
+     "populationPercent": 8
+    },
+    {
+     "tag": "yap",
+     "populationPercent": 6.6
+    },
+    {
+     "tag": "uli",
+     "populationPercent": 3
+    }
+   ]
+  },
+  "FO": {
+   "population": 52933,
+   "literacyPercent": 99,
+   "languages": [
+    {
+     "tag": "fo",
+     "populationPercent": 95,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "FR": {
+   "population": 68374600,
+   "literacyPercent": 99,
+   "languages": [
+    {
+     "tag": "fr",
+     "populationPercent": 97,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 39
+    },
+    {
+     "tag": "es",
+     "populationPercent": 13
+    },
+    {
+     "tag": "de",
+     "populationPercent": 5
+    },
+    {
+     "tag": "oc",
+     "populationPercent": 3,
+     "writingPercent": 5
+    },
+    {
+     "tag": "it",
+     "populationPercent": 1.7
+    },
+    {
+     "tag": "pt",
+     "populationPercent": 1.3
+    },
+    {
+     "tag": "pcd",
+     "populationPercent": 1.1
+    },
+    {
+     "tag": "gsw",
+     "populationPercent": 0.91,
+     "writingPercent": 5
+    },
+    {
+     "tag": "br",
+     "populationPercent": 0.83
+    },
+    {
+     "tag": "co",
+     "populationPercent": 0.24,
+     "writingPercent": 5
+    },
+    {
+     "tag": "hnj",
+     "populationPercent": 0.19
+    },
+    {
+     "tag": "ca",
+     "populationPercent": 0.17
+    },
+    {
+     "tag": "nl",
+     "populationPercent": 0.13
+    },
+    {
+     "tag": "eu",
+     "populationPercent": 0.13
+    },
+    {
+     "tag": "frp",
+     "populationPercent": 0.094
+    },
+    {
+     "tag": "mww",
+     "populationPercent": 0.015
+    },
+    {
+     "tag": "ia",
+     "populationPercent": 0.0002
+    }
+   ]
+  },
+  "GA": {
+   "population": 2455110,
+   "literacyPercent": 89,
+   "languages": [
+    {
+     "tag": "fr",
+     "populationPercent": 63,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "puu",
+     "populationPercent": 9
+    }
+   ]
+  },
+  "GB": {
+   "population": 68459100,
+   "literacyPercent": 99,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 98,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "fr",
+     "populationPercent": 17
+    },
+    {
+     "tag": "de",
+     "populationPercent": 9
+    },
+    {
+     "tag": "es",
+     "populationPercent": 8
+    },
+    {
+     "tag": "pl",
+     "populationPercent": 4
+    },
+    {
+     "tag": "pa",
+     "populationPercent": 3.6
+    },
+    {
+     "tag": "ur",
+     "populationPercent": 3.5
+    },
+    {
+     "tag": "ta",
+     "populationPercent": 3.2
+    },
+    {
+     "tag": "gu",
+     "populationPercent": 2.9
+    },
+    {
+     "tag": "sco",
+     "populationPercent": 2.5,
+     "writingPercent": 5
+    },
+    {
+     "tag": "cy",
+     "populationPercent": 1.3,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "ro",
+     "populationPercent": 0.8
+    },
+    {
+     "tag": "bn",
+     "populationPercent": 0.4
+    },
+    {
+     "tag": "ar",
+     "populationPercent": 0.3
+    },
+    {
+     "tag": "zh-Hant",
+     "populationPercent": 0.3
+    },
+    {
+     "tag": "it",
+     "populationPercent": 0.2
+    },
+    {
+     "tag": "lt",
+     "populationPercent": 0.2
+    },
+    {
+     "tag": "pt",
+     "populationPercent": 0.2
+    },
+    {
+     "tag": "so",
+     "populationPercent": 0.2
+    },
+    {
+     "tag": "tr",
+     "populationPercent": 0.2
+    },
+    {
+     "tag": "ga",
+     "populationPercent": 0.15,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "gd",
+     "populationPercent": 0.11,
+     "writingPercent": 5,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "kw",
+     "populationPercent": 0.0029
+    },
+    {
+     "tag": "pi",
+     "populationPercent": 0.0002
+    },
+    {
+     "tag": "en-Shaw",
+     "populationPercent": 0
+    }
+   ]
+  },
+  "GD": {
+   "population": 114621,
+   "literacyPercent": 96,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 96,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "GE": {
+   "population": 4900960,
+   "literacyPercent": 99.7,
+   "languages": [
+    {
+     "tag": "ka",
+     "populationPercent": 86,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "xmf",
+     "populationPercent": 11
+    },
+    {
+     "tag": "ru",
+     "populationPercent": 9
+    },
+    {
+     "tag": "hy",
+     "populationPercent": 7
+    },
+    {
+     "tag": "ab",
+     "populationPercent": 2.2,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "os",
+     "populationPercent": 2.2,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "ku-Cyrl",
+     "populationPercent": 0.89
+    },
+    {
+     "tag": "lzz-Geor",
+     "populationPercent": 0.002
+    }
+   ]
+  },
+  "GF": {
+   "population": 199509,
+   "literacyPercent": 83,
+   "languages": [
+    {
+     "tag": "fr",
+     "populationPercent": 62,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "gcr",
+     "populationPercent": 26
+    },
+    {
+     "tag": "zh-Hant",
+     "populationPercent": 2.5
+    },
+    {
+     "tag": "hnj",
+     "populationPercent": 2.4
+    }
+   ]
+  },
+  "GG": {
+   "population": 67787,
+   "literacyPercent": 100,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 100,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "GH": {
+   "population": 34589100,
+   "literacyPercent": 71.5,
+   "languages": [
+    {
+     "tag": "ak",
+     "populationPercent": 39,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 21,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "ee",
+     "populationPercent": 11,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "abr",
+     "populationPercent": 5
+    },
+    {
+     "tag": "gur",
+     "populationPercent": 3.5
+    },
+    {
+     "tag": "ada",
+     "populationPercent": 3
+    },
+    {
+     "tag": "gaa",
+     "populationPercent": 2.8,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "nzi",
+     "populationPercent": 1
+    },
+    {
+     "tag": "ha",
+     "populationPercent": 0.86
+    },
+    {
+     "tag": "saf",
+     "populationPercent": 0.012
+    },
+    {
+     "tag": "ff",
+     "populationPercent": 0
+    },
+    {
+     "tag": "ff-Adlm",
+     "populationPercent": 0
+    }
+   ]
+  },
+  "GI": {
+   "population": 29683,
+   "literacyPercent": 80,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 80,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "es",
+     "populationPercent": 50
+    }
+   ]
+  },
+  "GL": {
+   "population": 57751,
+   "literacyPercent": 100,
+   "languages": [
+    {
+     "tag": "kl",
+     "populationPercent": 84,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "da",
+     "populationPercent": 14
+    }
+   ]
+  },
+  "GM": {
+   "population": 2523330,
+   "literacyPercent": 51.1,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 40,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "man",
+     "populationPercent": 29
+    },
+    {
+     "tag": "man-Nkoo",
+     "populationPercent": 29,
+     "writingPercent": 5
+    },
+    {
+     "tag": "ff",
+     "populationPercent": 0
+    },
+    {
+     "tag": "ff-Adlm",
+     "populationPercent": 0
+    }
+   ]
+  },
+  "GN": {
+   "population": 13986200,
+   "literacyPercent": 41,
+   "languages": [
+    {
+     "tag": "fr",
+     "populationPercent": 27,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "ff",
+     "populationPercent": 26
+    },
+    {
+     "tag": "sus",
+     "populationPercent": 24
+    },
+    {
+     "tag": "man",
+     "populationPercent": 23
+    },
+    {
+     "tag": "man-Nkoo",
+     "populationPercent": 23
+    },
+    {
+     "tag": "nqo",
+     "populationPercent": 5
+    },
+    {
+     "tag": "kpe",
+     "populationPercent": 3.8
+    },
+    {
+     "tag": "ff-Adlm",
+     "populationPercent": 0
+    }
+   ]
+  },
+  "GP": {
+   "population": 452776,
+   "literacyPercent": 90,
+   "languages": [
+    {
+     "tag": "fr",
+     "populationPercent": 84,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "GQ": {
+   "population": 1795830,
+   "literacyPercent": 94.2,
+   "languages": [
+    {
+     "tag": "es",
+     "populationPercent": 87,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "fan",
+     "populationPercent": 51
+    },
+    {
+     "tag": "fr",
+     "populationPercent": 29,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "bvb",
+     "populationPercent": 7.9
+    },
+    {
+     "tag": "pt",
+     "populationPercent": 0.0001,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "GR": {
+   "population": 10461100,
+   "literacyPercent": 97.3,
+   "languages": [
+    {
+     "tag": "el",
+     "populationPercent": 99,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 51
+    },
+    {
+     "tag": "fr",
+     "populationPercent": 7.3
+    },
+    {
+     "tag": "de",
+     "populationPercent": 5
+    },
+    {
+     "tag": "pnt",
+     "populationPercent": 3.7
+    },
+    {
+     "tag": "mk",
+     "populationPercent": 1.6
+    },
+    {
+     "tag": "tr",
+     "populationPercent": 1.2
+    },
+    {
+     "tag": "bg",
+     "populationPercent": 0.27
+    },
+    {
+     "tag": "sq",
+     "populationPercent": 0.096
+    },
+    {
+     "tag": "tsd",
+     "populationPercent": 0.0019
+    },
+    {
+     "tag": "gmy",
+     "populationPercent": 0
+    },
+    {
+     "tag": "grc",
+     "populationPercent": 0
+    }
+   ]
+  },
+  "GS": {
+   "population": 20,
+   "literacyPercent": 99,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 100,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "GT": {
+   "population": 18255200,
+   "literacyPercent": 75.9,
+   "languages": [
+    {
+     "tag": "es",
+     "populationPercent": 88,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "cak",
+     "populationPercent": 8.8,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "kek",
+     "populationPercent": 8.8
+    },
+    {
+     "tag": "quc",
+     "populationPercent": 8.6,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "mam",
+     "populationPercent": 4.6
+    },
+    {
+     "tag": "en",
+     "populationPercent": 3.1
+    },
+    {
+     "tag": "kjb",
+     "populationPercent": 1.2
+    },
+    {
+     "tag": "poh",
+     "populationPercent": 1.2
+    },
+    {
+     "tag": "acr",
+     "populationPercent": 1.1
+    },
+    {
+     "tag": "ixl",
+     "populationPercent": 0.89,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "tzj",
+     "populationPercent": 0.61
+    },
+    {
+     "tag": "knj",
+     "populationPercent": 0.58
+    },
+    {
+     "tag": "cac",
+     "populationPercent": 0.43
+    },
+    {
+     "tag": "jac",
+     "populationPercent": 0.31
+    },
+    {
+     "tag": "agu",
+     "populationPercent": 0.26
+    },
+    {
+     "tag": "caa",
+     "populationPercent": 0.13,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "poc",
+     "populationPercent": 0.09
+    },
+    {
+     "tag": "quv",
+     "populationPercent": 0.054,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "usp",
+     "populationPercent": 0.045,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "qum",
+     "populationPercent": 0.036
+    },
+    {
+     "tag": "cab",
+     "populationPercent": 0.027
+    },
+    {
+     "tag": "ttc",
+     "populationPercent": 0.027
+    },
+    {
+     "tag": "xin",
+     "populationPercent": 0.027,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "ckz",
+     "populationPercent": 0.018
+    },
+    {
+     "tag": "mop",
+     "populationPercent": 0.018
+    },
+    {
+     "tag": "itz",
+     "populationPercent": 0.0091
+    }
+   ]
+  },
+  "GU": {
+   "population": 169532,
+   "literacyPercent": 99,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 91,
+     "officialStatus": "de_facto_official"
+    },
+    {
+     "tag": "ch",
+     "populationPercent": 22,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "GW": {
+   "population": 2132330,
+   "literacyPercent": 55.3,
+   "languages": [
+    {
+     "tag": "pt",
+     "populationPercent": 100,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "fr",
+     "populationPercent": 15
+    },
+    {
+     "tag": "knf",
+     "populationPercent": 2.6
+    },
+    {
+     "tag": "ff",
+     "populationPercent": 0
+    },
+    {
+     "tag": "ff-Adlm",
+     "populationPercent": 0
+    }
+   ]
+  },
+  "GY": {
+   "population": 794099,
+   "literacyPercent": 91.8,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 100,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "HK": {
+   "population": 7297820,
+   "literacyPercent": 93.5,
+   "languages": [
+    {
+     "tag": "zh-Hant",
+     "populationPercent": 95,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "yue",
+     "populationPercent": 90
+    },
+    {
+     "tag": "en",
+     "populationPercent": 51,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "zh",
+     "populationPercent": 5
+    }
+   ]
+  },
+  "HM": {
+   "population": 1,
+   "literacyPercent": 99,
+   "languages": [
+    {
+     "tag": "und",
+     "populationPercent": 100
+    }
+   ]
+  },
+  "HN": {
+   "population": 9529190,
+   "literacyPercent": 85.1,
+   "languages": [
+    {
+     "tag": "es",
+     "populationPercent": 91,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "cab",
+     "populationPercent": 0.47
+    },
+    {
+     "tag": "en",
+     "populationPercent": 0.44
+    }
+   ]
+  },
+  "HR": {
+   "population": 4150120,
+   "literacyPercent": 98.9,
+   "languages": [
+    {
+     "tag": "hr",
+     "populationPercent": 99,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 49
+    },
+    {
+     "tag": "it",
+     "populationPercent": 1.6,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "vec",
+     "populationPercent": 0.7,
+     "officialStatus": "official_regional"
+    }
+   ]
+  },
+  "HT": {
+   "population": 11753900,
+   "literacyPercent": 48.7,
+   "languages": [
+    {
+     "tag": "ht",
+     "populationPercent": 81,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "fr",
+     "populationPercent": 42,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "HU": {
+   "population": 9855750,
+   "literacyPercent": 99,
+   "languages": [
+    {
+     "tag": "hu",
+     "populationPercent": 100,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 20
+    },
+    {
+     "tag": "de",
+     "populationPercent": 18
+    },
+    {
+     "tag": "fr",
+     "populationPercent": 1.2
+    },
+    {
+     "tag": "ro",
+     "populationPercent": 0.99
+    },
+    {
+     "tag": "hr",
+     "populationPercent": 0.32
+    },
+    {
+     "tag": "sk",
+     "populationPercent": 0.12
+    },
+    {
+     "tag": "sl",
+     "populationPercent": 0.051
+    }
+   ]
+  },
+  "IC": {
+   "population": 2098590,
+   "literacyPercent": 97.7,
+   "languages": [
+    {
+     "tag": "es",
+     "populationPercent": 98,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "ID": {
+   "population": 281562000,
+   "literacyPercent": 92.8,
+   "languages": [
+    {
+     "tag": "id",
+     "populationPercent": 64,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "jv",
+     "populationPercent": 34
+    },
+    {
+     "tag": "su",
+     "populationPercent": 12
+    },
+    {
+     "tag": "mad",
+     "populationPercent": 6.3
+    },
+    {
+     "tag": "ms",
+     "populationPercent": 3.4
+    },
+    {
+     "tag": "min",
+     "populationPercent": 3
+    },
+    {
+     "tag": "bew",
+     "populationPercent": 2.1
+    },
+    {
+     "tag": "ban",
+     "populationPercent": 1.8
+    },
+    {
+     "tag": "bug",
+     "populationPercent": 1.6
+    },
+    {
+     "tag": "bjn",
+     "populationPercent": 1.5
+    },
+    {
+     "tag": "ace",
+     "populationPercent": 1.4
+    },
+    {
+     "tag": "ms-Arab",
+     "populationPercent": 1.2
+    },
+    {
+     "tag": "sas",
+     "populationPercent": 0.97
+    },
+    {
+     "tag": "bbc",
+     "populationPercent": 0.92
+    },
+    {
+     "tag": "zh-Hant",
+     "populationPercent": 0.92
+    },
+    {
+     "tag": "mak",
+     "populationPercent": 0.73
+    },
+    {
+     "tag": "ljp",
+     "populationPercent": 0.69
+    },
+    {
+     "tag": "rej",
+     "populationPercent": 0.46
+    },
+    {
+     "tag": "gor",
+     "populationPercent": 0.41
+    },
+    {
+     "tag": "nij",
+     "populationPercent": 0.37
+    },
+    {
+     "tag": "kge",
+     "populationPercent": 0.32
+    },
+    {
+     "tag": "aoz",
+     "populationPercent": 0.27
+    },
+    {
+     "tag": "kvr",
+     "populationPercent": 0.14
+    },
+    {
+     "tag": "lbw",
+     "populationPercent": 0.13
+    },
+    {
+     "tag": "gay",
+     "populationPercent": 0.12
+    },
+    {
+     "tag": "rob",
+     "populationPercent": 0.11
+    },
+    {
+     "tag": "mdr",
+     "populationPercent": 0.092
+    },
+    {
+     "tag": "sxn",
+     "populationPercent": 0.092
+    },
+    {
+     "tag": "sly",
+     "populationPercent": 0.054
+    },
+    {
+     "tag": "mwv",
+     "populationPercent": 0.024
+    },
+    {
+     "tag": "ban-Bali",
+     "populationPercent": 0
+    },
+    {
+     "tag": "kaw",
+     "populationPercent": 0
+    }
+   ]
+  },
+  "IE": {
+   "population": 5233460,
+   "literacyPercent": 99,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 98,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "ga",
+     "populationPercent": 22,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "fr",
+     "populationPercent": 13
+    }
+   ]
+  },
+  "IL": {
+   "population": 9402620,
+   "literacyPercent": 97.1,
+   "languages": [
+    {
+     "tag": "he",
+     "populationPercent": 100,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 85
+    },
+    {
+     "tag": "ar",
+     "populationPercent": 20,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "apc",
+     "populationPercent": 17
+    },
+    {
+     "tag": "ru",
+     "populationPercent": 11
+    },
+    {
+     "tag": "ro",
+     "populationPercent": 3.7
+    },
+    {
+     "tag": "yi",
+     "populationPercent": 3
+    },
+    {
+     "tag": "pl",
+     "populationPercent": 1.5
+    },
+    {
+     "tag": "lad",
+     "populationPercent": 1.3
+    },
+    {
+     "tag": "hu",
+     "populationPercent": 1
+    },
+    {
+     "tag": "am",
+     "populationPercent": 0.59
+    },
+    {
+     "tag": "ti",
+     "populationPercent": 0.11
+    },
+    {
+     "tag": "ml",
+     "populationPercent": 0.085
+    }
+   ]
+  },
+  "IM": {
+   "population": 92269,
+   "literacyPercent": 99,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 100,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "gv",
+     "populationPercent": 1.8,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "IN": {
+   "population": 1409130000,
+   "literacyPercent": 62.8,
+   "languages": [
+    {
+     "tag": "hi",
+     "populationPercent": 41,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 19,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "bn",
+     "populationPercent": 8.1,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "te",
+     "populationPercent": 7.2,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "mr",
+     "populationPercent": 7,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "ta",
+     "populationPercent": 5.9,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "ur",
+     "populationPercent": 5,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "gu",
+     "populationPercent": 4.5,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "kn",
+     "populationPercent": 3.7,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "ml",
+     "populationPercent": 3.2,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "or",
+     "populationPercent": 3.2,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "pa",
+     "populationPercent": 2.8,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "bho",
+     "populationPercent": 2.3
+    },
+    {
+     "tag": "awa",
+     "populationPercent": 1.9,
+     "writingPercent": 5
+    },
+    {
+     "tag": "as",
+     "populationPercent": 1.3,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "bgc",
+     "populationPercent": 1.2
+    },
+    {
+     "tag": "mag",
+     "populationPercent": 1.2
+    },
+    {
+     "tag": "mwr",
+     "populationPercent": 1.2
+    },
+    {
+     "tag": "mai",
+     "populationPercent": 1.2,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "hne",
+     "populationPercent": 1.1
+    },
+    {
+     "tag": "dcc",
+     "populationPercent": 0.99
+    },
+    {
+     "tag": "bjj",
+     "populationPercent": 0.56
+    },
+    {
+     "tag": "ne",
+     "populationPercent": 0.56,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "sat",
+     "populationPercent": 0.55,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "wtm",
+     "populationPercent": 0.46
+    },
+    {
+     "tag": "rkt",
+     "populationPercent": 0.43
+    },
+    {
+     "tag": "ks",
+     "populationPercent": 0.41,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "knn",
+     "populationPercent": 0.37
+    },
+    {
+     "tag": "kok",
+     "populationPercent": 0.32,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "swv",
+     "populationPercent": 0.28
+    },
+    {
+     "tag": "gbm",
+     "populationPercent": 0.27
+    },
+    {
+     "tag": "lmn",
+     "populationPercent": 0.27
+    },
+    {
+     "tag": "sd",
+     "populationPercent": 0.26,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "gon",
+     "populationPercent": 0.24
+    },
+    {
+     "tag": "kfy",
+     "populationPercent": 0.22
+    },
+    {
+     "tag": "doi",
+     "populationPercent": 0.2
+    },
+    {
+     "tag": "kru",
+     "populationPercent": 0.19
+    },
+    {
+     "tag": "sck",
+     "populationPercent": 0.18
+    },
+    {
+     "tag": "wbq",
+     "populationPercent": 0.18
+    },
+    {
+     "tag": "xnr",
+     "populationPercent": 0.16
+    },
+    {
+     "tag": "tcy",
+     "populationPercent": 0.15
+    },
+    {
+     "tag": "wbr",
+     "populationPercent": 0.15
+    },
+    {
+     "tag": "khn",
+     "populationPercent": 0.15
+    },
+    {
+     "tag": "sd-Deva",
+     "populationPercent": 0.14,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "brx",
+     "populationPercent": 0.14
+    },
+    {
+     "tag": "noe",
+     "populationPercent": 0.13
+    },
+    {
+     "tag": "bhb",
+     "populationPercent": 0.12
+    },
+    {
+     "tag": "mni",
+     "populationPercent": 0.11
+    },
+    {
+     "tag": "raj",
+     "populationPercent": 0.1
+    },
+    {
+     "tag": "hi-Latn",
+     "populationPercent": 0.1
+    },
+    {
+     "tag": "hoc",
+     "populationPercent": 0.099
+    },
+    {
+     "tag": "mtr",
+     "populationPercent": 0.097
+    },
+    {
+     "tag": "unr",
+     "populationPercent": 0.094
+    },
+    {
+     "tag": "bhi",
+     "populationPercent": 0.092
+    },
+    {
+     "tag": "hoj",
+     "populationPercent": 0.082
+    },
+    {
+     "tag": "kha",
+     "populationPercent": 0.08,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "kfr",
+     "populationPercent": 0.075
+    },
+    {
+     "tag": "grt",
+     "populationPercent": 0.053
+    },
+    {
+     "tag": "unx",
+     "populationPercent": 0.048
+    },
+    {
+     "tag": "bfy",
+     "populationPercent": 0.037
+    },
+    {
+     "tag": "srx",
+     "populationPercent": 0.035
+    },
+    {
+     "tag": "saz",
+     "populationPercent": 0.029
+    },
+    {
+     "tag": "ccp",
+     "populationPercent": 0.028
+    },
+    {
+     "tag": "bfq",
+     "populationPercent": 0.023
+    },
+    {
+     "tag": "njo",
+     "populationPercent": 0.023
+    },
+    {
+     "tag": "wsg",
+     "populationPercent": 0.021
+    },
+    {
+     "tag": "ria",
+     "populationPercent": 0.013
+    },
+    {
+     "tag": "bo",
+     "populationPercent": 0.011
+    },
+    {
+     "tag": "bpy",
+     "populationPercent": 0.0068
+    },
+    {
+     "tag": "bft",
+     "populationPercent": 0.0062
+    },
+    {
+     "tag": "bra",
+     "populationPercent": 0.0041
+    },
+    {
+     "tag": "lep",
+     "populationPercent": 0.0035
+    },
+    {
+     "tag": "mrh",
+     "populationPercent": 0.0034
+    },
+    {
+     "tag": "kxv",
+     "populationPercent": 0.0029
+    },
+    {
+     "tag": "btv",
+     "populationPercent": 0.0026
+    },
+    {
+     "tag": "lif",
+     "populationPercent": 0.0026
+    },
+    {
+     "tag": "lah",
+     "populationPercent": 0.0025
+    },
+    {
+     "tag": "sa",
+     "populationPercent": 0.0012,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "kht",
+     "populationPercent": 0.0006
+    },
+    {
+     "tag": "dv",
+     "populationPercent": 0.0003
+    },
+    {
+     "tag": "dz",
+     "populationPercent": 0.0002
+    },
+    {
+     "tag": "pi-Deva",
+     "populationPercent": 0
+    }
+   ]
+  },
+  "IO": {
+   "population": 3500,
+   "literacyPercent": 99,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 100,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "IQ": {
+   "population": 42083400,
+   "literacyPercent": 78.5,
+   "languages": [
+    {
+     "tag": "ar",
+     "populationPercent": 68,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 35
+    },
+    {
+     "tag": "ckb",
+     "populationPercent": 12,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "ku-Arab",
+     "populationPercent": 10
+    },
+    {
+     "tag": "az-Arab",
+     "populationPercent": 1.8,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "fa",
+     "populationPercent": 0.87
+    },
+    {
+     "tag": "lrc",
+     "populationPercent": 0.61
+    },
+    {
+     "tag": "syr",
+     "populationPercent": 0.5
+    }
+   ]
+  },
+  "IR": {
+   "population": 88386900,
+   "literacyPercent": 85,
+   "languages": [
+    {
+     "tag": "fa",
+     "populationPercent": 75,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "az-Arab",
+     "populationPercent": 24
+    },
+    {
+     "tag": "mzn",
+     "populationPercent": 5
+    },
+    {
+     "tag": "glk",
+     "populationPercent": 4.6
+    },
+    {
+     "tag": "sdh",
+     "populationPercent": 4.5
+    },
+    {
+     "tag": "tk",
+     "populationPercent": 2.8
+    },
+    {
+     "tag": "lrc",
+     "populationPercent": 2.1
+    },
+    {
+     "tag": "ar",
+     "populationPercent": 2
+    },
+    {
+     "tag": "bal",
+     "populationPercent": 2
+    },
+    {
+     "tag": "rmt",
+     "populationPercent": 1.9
+    },
+    {
+     "tag": "bqi",
+     "populationPercent": 1.4
+    },
+    {
+     "tag": "luz",
+     "populationPercent": 1.2
+    },
+    {
+     "tag": "lki",
+     "populationPercent": 0.76
+    },
+    {
+     "tag": "kaa",
+     "populationPercent": 0.67
+    },
+    {
+     "tag": "ckb",
+     "populationPercent": 0.63
+    },
+    {
+     "tag": "ku-Arab",
+     "populationPercent": 0.56
+    },
+    {
+     "tag": "bgn",
+     "populationPercent": 0.56,
+     "writingPercent": 5
+    },
+    {
+     "tag": "prd",
+     "populationPercent": 0.5
+    },
+    {
+     "tag": "hy",
+     "populationPercent": 0.24
+    },
+    {
+     "tag": "ps",
+     "populationPercent": 0.16
+    },
+    {
+     "tag": "ka",
+     "populationPercent": 0.071
+    },
+    {
+     "tag": "gbz",
+     "populationPercent": 0.0091
+    },
+    {
+     "tag": "kk-Arab",
+     "populationPercent": 0.0034
+    }
+   ]
+  },
+  "IS": {
+   "population": 364036,
+   "literacyPercent": 99,
+   "languages": [
+    {
+     "tag": "is",
+     "populationPercent": 100,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "da",
+     "populationPercent": 0.62
+    }
+   ]
+  },
+  "IT": {
+   "population": 60964900,
+   "literacyPercent": 99,
+   "languages": [
+    {
+     "tag": "it",
+     "populationPercent": 95,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 34
+    },
+    {
+     "tag": "fr",
+     "populationPercent": 20,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "lmo",
+     "populationPercent": 5.7
+    },
+    {
+     "tag": "sc",
+     "populationPercent": 1.7
+    },
+    {
+     "tag": "de",
+     "populationPercent": 1.6
+    },
+    {
+     "tag": "vec",
+     "populationPercent": 1.3,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "pms",
+     "populationPercent": 1.1
+    },
+    {
+     "tag": "nap",
+     "populationPercent": 0.97,
+     "writingPercent": 5
+    },
+    {
+     "tag": "lij",
+     "populationPercent": 0.86
+    },
+    {
+     "tag": "scn",
+     "populationPercent": 0.82,
+     "writingPercent": 5
+    },
+    {
+     "tag": "sl",
+     "populationPercent": 0.17
+    },
+    {
+     "tag": "sdc",
+     "populationPercent": 0.17
+    },
+    {
+     "tag": "fur",
+     "populationPercent": 0.06,
+     "writingPercent": 5
+    },
+    {
+     "tag": "egl",
+     "populationPercent": 0.05
+    },
+    {
+     "tag": "lld",
+     "populationPercent": 0.048
+    },
+    {
+     "tag": "ca",
+     "populationPercent": 0.035
+    },
+    {
+     "tag": "el",
+     "populationPercent": 0.035
+    },
+    {
+     "tag": "hr",
+     "populationPercent": 0.0057
+    },
+    {
+     "tag": "mhn",
+     "populationPercent": 0.0023
+    },
+    {
+     "tag": "rgn",
+     "populationPercent": 0
+    }
+   ]
+  },
+  "JE": {
+   "population": 103387,
+   "literacyPercent": 99,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 95,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "JM": {
+   "population": 2823710,
+   "literacyPercent": 87,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 98,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "jam",
+     "populationPercent": 95
+    }
+   ]
+  },
+  "JO": {
+   "population": 11174000,
+   "literacyPercent": 95.9,
+   "languages": [
+    {
+     "tag": "ar",
+     "populationPercent": 100,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "apc",
+     "populationPercent": 66
+    },
+    {
+     "tag": "en",
+     "populationPercent": 45
+    },
+    {
+     "tag": "ady",
+     "populationPercent": 1
+    }
+   ]
+  },
+  "JP": {
+   "population": 123202000,
+   "literacyPercent": 99,
+   "languages": [
+    {
+     "tag": "ja",
+     "populationPercent": 95,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "ryu",
+     "populationPercent": 0.77,
+     "writingPercent": 5
+    },
+    {
+     "tag": "ko",
+     "populationPercent": 0.52
+    }
+   ]
+  },
+  "KE": {
+   "population": 58246400,
+   "literacyPercent": 87.4,
+   "languages": [
+    {
+     "tag": "sw",
+     "populationPercent": 66,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 19,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "ki",
+     "populationPercent": 17
+    },
+    {
+     "tag": "luy",
+     "populationPercent": 11
+    },
+    {
+     "tag": "luo",
+     "populationPercent": 9.8
+    },
+    {
+     "tag": "kam",
+     "populationPercent": 7.6
+    },
+    {
+     "tag": "kln",
+     "populationPercent": 7.6
+    },
+    {
+     "tag": "guz",
+     "populationPercent": 4.9
+    },
+    {
+     "tag": "mer",
+     "populationPercent": 4
+    },
+    {
+     "tag": "mas",
+     "populationPercent": 1.6
+    },
+    {
+     "tag": "ebu",
+     "populationPercent": 1.5
+    },
+    {
+     "tag": "so",
+     "populationPercent": 1.3
+    },
+    {
+     "tag": "dav",
+     "populationPercent": 0.82,
+     "writingPercent": 5
+    },
+    {
+     "tag": "teo",
+     "populationPercent": 0.74
+    },
+    {
+     "tag": "pko",
+     "populationPercent": 0.69
+    },
+    {
+     "tag": "om",
+     "populationPercent": 0.47
+    },
+    {
+     "tag": "saq",
+     "populationPercent": 0.46
+    },
+    {
+     "tag": "ar",
+     "populationPercent": 0.046
+    },
+    {
+     "tag": "pa",
+     "populationPercent": 0.017
+    },
+    {
+     "tag": "gu",
+     "populationPercent": 0.0086
+    }
+   ]
+  },
+  "KG": {
+   "population": 6172100,
+   "literacyPercent": 99.2,
+   "languages": [
+    {
+     "tag": "ky",
+     "populationPercent": 48,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "ru",
+     "populationPercent": 36,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "kaa",
+     "populationPercent": 0.019
+    }
+   ]
+  },
+  "KH": {
+   "population": 17063700,
+   "literacyPercent": 73.9,
+   "languages": [
+    {
+     "tag": "km",
+     "populationPercent": 89,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "cja",
+     "populationPercent": 1.6
+    },
+    {
+     "tag": "kdt",
+     "populationPercent": 0.11
+    }
+   ]
+  },
+  "KI": {
+   "population": 116545,
+   "literacyPercent": 96.8,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 100,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "gil",
+     "populationPercent": 60,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "KM": {
+   "population": 900141,
+   "literacyPercent": 75.5,
+   "languages": [
+    {
+     "tag": "ar",
+     "populationPercent": 66,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "zdj",
+     "populationPercent": 37,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "wni",
+     "populationPercent": 34,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "fr",
+     "populationPercent": 26,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "KN": {
+   "population": 55133,
+   "literacyPercent": 97.8,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 98,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "KP": {
+   "population": 26298700,
+   "literacyPercent": 100,
+   "languages": [
+    {
+     "tag": "ko",
+     "populationPercent": 88,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "KR": {
+   "population": 52081800,
+   "literacyPercent": 97.9,
+   "languages": [
+    {
+     "tag": "ko",
+     "populationPercent": 100,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "KW": {
+   "population": 3138360,
+   "literacyPercent": 93.9,
+   "languages": [
+    {
+     "tag": "ar",
+     "populationPercent": 100,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "KY": {
+   "population": 66653,
+   "literacyPercent": 98.9,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 98,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "KZ": {
+   "population": 20260000,
+   "literacyPercent": 99.7,
+   "languages": [
+    {
+     "tag": "ru",
+     "populationPercent": 72,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "kk",
+     "populationPercent": 64,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 15
+    },
+    {
+     "tag": "de",
+     "populationPercent": 6.4
+    },
+    {
+     "tag": "ug-Cyrl",
+     "populationPercent": 2
+    },
+    {
+     "tag": "kaa",
+     "populationPercent": 0.018
+    }
+   ]
+  },
+  "LA": {
+   "population": 7953560,
+   "literacyPercent": 72.7,
+   "languages": [
+    {
+     "tag": "lo",
+     "populationPercent": 69,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "kjg",
+     "populationPercent": 5.8
+    },
+    {
+     "tag": "hnj",
+     "populationPercent": 3
+    },
+    {
+     "tag": "mww",
+     "populationPercent": 2.3
+    },
+    {
+     "tag": "kdt",
+     "populationPercent": 0.96
+    }
+   ]
+  },
+  "LB": {
+   "population": 5364480,
+   "literacyPercent": 89.6,
+   "languages": [
+    {
+     "tag": "apc",
+     "populationPercent": 100
+    },
+    {
+     "tag": "ar",
+     "populationPercent": 86,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 40
+    },
+    {
+     "tag": "fr",
+     "populationPercent": 38
+    },
+    {
+     "tag": "hy",
+     "populationPercent": 5.2
+    },
+    {
+     "tag": "ku-Arab",
+     "populationPercent": 1.7
+    }
+   ]
+  },
+  "LC": {
+   "population": 168038,
+   "literacyPercent": 90.1,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 90,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "LI": {
+   "population": 40272,
+   "literacyPercent": 100,
+   "languages": [
+    {
+     "tag": "de",
+     "populationPercent": 100,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "gsw",
+     "populationPercent": 85,
+     "writingPercent": 5,
+     "officialStatus": "de_facto_official"
+    },
+    {
+     "tag": "wae",
+     "populationPercent": 3.2
+    }
+   ]
+  },
+  "LK": {
+   "population": 21982600,
+   "literacyPercent": 91.2,
+   "languages": [
+    {
+     "tag": "si",
+     "populationPercent": 68,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "ta",
+     "populationPercent": 15,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 10
+    },
+    {
+     "tag": "pi-Sinh",
+     "populationPercent": 0
+    }
+   ]
+  },
+  "LR": {
+   "population": 5437250,
+   "literacyPercent": 60.8,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 83,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "lir",
+     "populationPercent": 74
+    },
+    {
+     "tag": "kpe",
+     "populationPercent": 20
+    },
+    {
+     "tag": "bsq",
+     "populationPercent": 14
+    },
+    {
+     "tag": "kro",
+     "populationPercent": 10
+    },
+    {
+     "tag": "grb",
+     "populationPercent": 9.9
+    },
+    {
+     "tag": "dnj",
+     "populationPercent": 7.9
+    },
+    {
+     "tag": "mev",
+     "populationPercent": 7.2
+    },
+    {
+     "tag": "kss",
+     "populationPercent": 4.3
+    },
+    {
+     "tag": "vai",
+     "populationPercent": 3.8
+    },
+    {
+     "tag": "bza",
+     "populationPercent": 2.9
+    },
+    {
+     "tag": "men",
+     "populationPercent": 1.7
+    },
+    {
+     "tag": "ff",
+     "populationPercent": 0
+    },
+    {
+     "tag": "ff-Adlm",
+     "populationPercent": 0
+    },
+    {
+     "tag": "vai-Latn",
+     "populationPercent": 0
+    }
+   ]
+  },
+  "LS": {
+   "population": 2227550,
+   "literacyPercent": 89.6,
+   "languages": [
+    {
+     "tag": "st",
+     "populationPercent": 98,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 27,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "zu",
+     "populationPercent": 14
+    },
+    {
+     "tag": "ss",
+     "populationPercent": 2.4
+    },
+    {
+     "tag": "xh",
+     "populationPercent": 0.99
+    }
+   ]
+  },
+  "LT": {
+   "population": 2628190,
+   "literacyPercent": 99.7,
+   "languages": [
+    {
+     "tag": "lt",
+     "populationPercent": 86,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "ru",
+     "populationPercent": 80
+    },
+    {
+     "tag": "en",
+     "populationPercent": 38
+    },
+    {
+     "tag": "de",
+     "populationPercent": 14
+    },
+    {
+     "tag": "sgs",
+     "populationPercent": 0
+    }
+   ]
+  },
+  "LU": {
+   "population": 671254,
+   "literacyPercent": 100,
+   "languages": [
+    {
+     "tag": "fr",
+     "populationPercent": 92,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "lb",
+     "populationPercent": 67,
+     "writingPercent": 5,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "de",
+     "populationPercent": 63,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 56
+    },
+    {
+     "tag": "pt",
+     "populationPercent": 16
+    }
+   ]
+  },
+  "LV": {
+   "population": 1801250,
+   "literacyPercent": 99.8,
+   "languages": [
+    {
+     "tag": "lv",
+     "populationPercent": 61,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 46
+    },
+    {
+     "tag": "ru",
+     "populationPercent": 38
+    },
+    {
+     "tag": "ltg",
+     "populationPercent": 8.9
+    }
+   ]
+  },
+  "LY": {
+   "population": 7361260,
+   "literacyPercent": 89.5,
+   "languages": [
+    {
+     "tag": "ar",
+     "populationPercent": 74,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "MA": {
+   "population": 37387600,
+   "literacyPercent": 67.1,
+   "languages": [
+    {
+     "tag": "ary",
+     "populationPercent": 87
+    },
+    {
+     "tag": "ar",
+     "populationPercent": 62,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "fr",
+     "populationPercent": 36,
+     "officialStatus": "de_facto_official"
+    },
+    {
+     "tag": "zgh",
+     "populationPercent": 22
+    },
+    {
+     "tag": "en",
+     "populationPercent": 14
+    },
+    {
+     "tag": "tzm",
+     "populationPercent": 9.8,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "shi",
+     "populationPercent": 8.7
+    },
+    {
+     "tag": "shi-Latn",
+     "populationPercent": 8.7,
+     "writingPercent": 5
+    },
+    {
+     "tag": "rif",
+     "populationPercent": 4.9,
+     "writingPercent": 5
+    },
+    {
+     "tag": "rif-Tfng",
+     "populationPercent": 4.9,
+     "writingPercent": 5
+    },
+    {
+     "tag": "mey",
+     "populationPercent": 0.82
+    },
+    {
+     "tag": "es",
+     "populationPercent": 0.065
+    }
+   ]
+  },
+  "MC": {
+   "population": 31813,
+   "literacyPercent": 99,
+   "languages": [
+    {
+     "tag": "fr",
+     "populationPercent": 97,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "MD": {
+   "population": 3599530,
+   "literacyPercent": 99,
+   "languages": [
+    {
+     "tag": "ro",
+     "populationPercent": 63,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "uk",
+     "populationPercent": 14
+    },
+    {
+     "tag": "bg",
+     "populationPercent": 9.4
+    },
+    {
+     "tag": "gag",
+     "populationPercent": 3.3
+    },
+    {
+     "tag": "ru",
+     "populationPercent": 3
+    }
+   ]
+  },
+  "ME": {
+   "population": 599849,
+   "literacyPercent": 98.5,
+   "languages": [
+    {
+     "tag": "sr-Latn",
+     "populationPercent": 100,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "sq",
+     "populationPercent": 7.9
+    },
+    {
+     "tag": "sr",
+     "populationPercent": 5
+    }
+   ]
+  },
+  "MF": {
+   "population": 32996,
+   "literacyPercent": 99,
+   "languages": [
+    {
+     "tag": "fr",
+     "populationPercent": 84,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "MG": {
+   "population": 29452700,
+   "literacyPercent": 64.5,
+   "languages": [
+    {
+     "tag": "mg",
+     "populationPercent": 90,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "fr",
+     "populationPercent": 27,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 18,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "MH": {
+   "population": 82011,
+   "literacyPercent": 93.7,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 93,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "mh",
+     "populationPercent": 73,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "MK": {
+   "population": 2135620,
+   "literacyPercent": 97.4,
+   "languages": [
+    {
+     "tag": "mk",
+     "populationPercent": 67,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "sq",
+     "populationPercent": 25,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "tr",
+     "populationPercent": 3.5
+    }
+   ]
+  },
+  "ML": {
+   "population": 21990600,
+   "literacyPercent": 33.4,
+   "languages": [
+    {
+     "tag": "bm",
+     "populationPercent": 46
+    },
+    {
+     "tag": "fr",
+     "populationPercent": 17,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "ffm",
+     "populationPercent": 7.7
+    },
+    {
+     "tag": "snk",
+     "populationPercent": 5.9
+    },
+    {
+     "tag": "mwk",
+     "populationPercent": 5
+    },
+    {
+     "tag": "ses",
+     "populationPercent": 3.4
+    },
+    {
+     "tag": "tmh",
+     "populationPercent": 2.1
+    },
+    {
+     "tag": "bm-Nkoo",
+     "populationPercent": 2
+    },
+    {
+     "tag": "khq",
+     "populationPercent": 1.7
+    },
+    {
+     "tag": "dtm",
+     "populationPercent": 1.1
+    },
+    {
+     "tag": "kao",
+     "populationPercent": 1
+    },
+    {
+     "tag": "ar",
+     "populationPercent": 0.9
+    },
+    {
+     "tag": "bmq",
+     "populationPercent": 0.86
+    },
+    {
+     "tag": "bze",
+     "populationPercent": 0.85
+    }
+   ]
+  },
+  "MM": {
+   "population": 57527100,
+   "literacyPercent": 92.7,
+   "languages": [
+    {
+     "tag": "my",
+     "populationPercent": 64,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "shn",
+     "populationPercent": 6.4
+    },
+    {
+     "tag": "kac",
+     "populationPercent": 1.7
+    },
+    {
+     "tag": "rhg",
+     "populationPercent": 1.7
+    },
+    {
+     "tag": "mnw",
+     "populationPercent": 1.5
+    },
+    {
+     "tag": "mrh",
+     "populationPercent": 0.036
+    },
+    {
+     "tag": "hnj",
+     "populationPercent": 0.022
+    },
+    {
+     "tag": "stu",
+     "populationPercent": 0.017
+    },
+    {
+     "tag": "kht",
+     "populationPercent": 0.0074
+    },
+    {
+     "tag": "pi-Mymr",
+     "populationPercent": 0
+    }
+   ]
+  },
+  "MN": {
+   "population": 3281680,
+   "literacyPercent": 97.4,
+   "languages": [
+    {
+     "tag": "mn",
+     "populationPercent": 93,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "kk-Arab",
+     "populationPercent": 7.2
+    },
+    {
+     "tag": "zh",
+     "populationPercent": 1.4
+    },
+    {
+     "tag": "ru",
+     "populationPercent": 0.12
+    },
+    {
+     "tag": "ug-Cyrl",
+     "populationPercent": 0.03
+    }
+   ]
+  },
+  "MO": {
+   "population": 644426,
+   "literacyPercent": 95.6,
+   "languages": [
+    {
+     "tag": "zh-Hant",
+     "populationPercent": 98,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "yue",
+     "populationPercent": 86,
+     "officialStatus": "de_facto_official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 23
+    },
+    {
+     "tag": "zh",
+     "populationPercent": 5
+    },
+    {
+     "tag": "nan-Hant",
+     "populationPercent": 3.7
+    },
+    {
+     "tag": "fil",
+     "populationPercent": 3.1
+    },
+    {
+     "tag": "pt",
+     "populationPercent": 2.3,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "MP": {
+   "population": 51118,
+   "literacyPercent": 97,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 97,
+     "officialStatus": "de_facto_official"
+    },
+    {
+     "tag": "ch",
+     "populationPercent": 18
+    }
+   ]
+  },
+  "MQ": {
+   "population": 436131,
+   "literacyPercent": 98,
+   "languages": [
+    {
+     "tag": "fr",
+     "populationPercent": 81,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "MR": {
+   "population": 4328040,
+   "literacyPercent": 58.6,
+   "languages": [
+    {
+     "tag": "mey",
+     "populationPercent": 87
+    },
+    {
+     "tag": "ar",
+     "populationPercent": 85,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "fr",
+     "populationPercent": 13
+    },
+    {
+     "tag": "ff",
+     "populationPercent": 5.7
+    },
+    {
+     "tag": "wo",
+     "populationPercent": 0.23
+    },
+    {
+     "tag": "ff-Adlm",
+     "populationPercent": 0
+    }
+   ]
+  },
+  "MS": {
+   "population": 5468,
+   "literacyPercent": 97,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 64,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "MT": {
+   "population": 469730,
+   "literacyPercent": 92.4,
+   "languages": [
+    {
+     "tag": "mt",
+     "populationPercent": 100,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 88,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "it",
+     "populationPercent": 56
+    },
+    {
+     "tag": "fr",
+     "populationPercent": 13
+    }
+   ]
+  },
+  "MU": {
+   "population": 1310500,
+   "literacyPercent": 88.8,
+   "languages": [
+    {
+     "tag": "mfe",
+     "populationPercent": 90
+    },
+    {
+     "tag": "fr",
+     "populationPercent": 73,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 72,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "bho",
+     "populationPercent": 8.6
+    },
+    {
+     "tag": "ur",
+     "populationPercent": 5.2
+    },
+    {
+     "tag": "ta",
+     "populationPercent": 2.5
+    }
+   ]
+  },
+  "MV": {
+   "population": 388858,
+   "literacyPercent": 98.4,
+   "languages": [
+    {
+     "tag": "dv",
+     "populationPercent": 98,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 75
+    }
+   ]
+  },
+  "MW": {
+   "population": 21763300,
+   "literacyPercent": 74.8,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 63,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "ny",
+     "populationPercent": 63,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "tum",
+     "populationPercent": 8.4
+    },
+    {
+     "tag": "tog",
+     "populationPercent": 0.98
+    },
+    {
+     "tag": "zu",
+     "populationPercent": 0.33
+    }
+   ]
+  },
+  "MX": {
+   "population": 130740000,
+   "literacyPercent": 93.5,
+   "languages": [
+    {
+     "tag": "es",
+     "populationPercent": 83,
+     "officialStatus": "de_facto_official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 13
+    },
+    {
+     "tag": "yua",
+     "populationPercent": 0.67
+    },
+    {
+     "tag": "nhe",
+     "populationPercent": 0.39
+    },
+    {
+     "tag": "nhw",
+     "populationPercent": 0.39
+    },
+    {
+     "tag": "maz",
+     "populationPercent": 0.34
+    },
+    {
+     "tag": "nch",
+     "populationPercent": 0.19
+    },
+    {
+     "tag": "vec",
+     "populationPercent": 0.0019
+    },
+    {
+     "tag": "sei",
+     "populationPercent": 0.0007
+    }
+   ]
+  },
+  "MY": {
+   "population": 34564800,
+   "literacyPercent": 93.1,
+   "languages": [
+    {
+     "tag": "ms",
+     "populationPercent": 75,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 21
+    },
+    {
+     "tag": "zh",
+     "populationPercent": 17
+    },
+    {
+     "tag": "ta",
+     "populationPercent": 4.2
+    },
+    {
+     "tag": "iba",
+     "populationPercent": 2.5
+    },
+    {
+     "tag": "jv",
+     "populationPercent": 1.2
+    },
+    {
+     "tag": "zmi",
+     "populationPercent": 1.2
+    },
+    {
+     "tag": "dtp",
+     "populationPercent": 0.56
+    },
+    {
+     "tag": "ml",
+     "populationPercent": 0.15
+    },
+    {
+     "tag": "bug",
+     "populationPercent": 0.079
+    },
+    {
+     "tag": "bjn",
+     "populationPercent": 0.014
+    }
+   ]
+  },
+  "MZ": {
+   "population": 33351000,
+   "literacyPercent": 56.1,
+   "languages": [
+    {
+     "tag": "pt",
+     "populationPercent": 27,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "vmw",
+     "populationPercent": 13
+    },
+    {
+     "tag": "ndc",
+     "populationPercent": 9.9
+    },
+    {
+     "tag": "ts",
+     "populationPercent": 7.9
+    },
+    {
+     "tag": "ngl",
+     "populationPercent": 6.8
+    },
+    {
+     "tag": "seh",
+     "populationPercent": 4.6
+    },
+    {
+     "tag": "mgh",
+     "populationPercent": 4.5
+    },
+    {
+     "tag": "rng",
+     "populationPercent": 3.4
+    },
+    {
+     "tag": "ny",
+     "populationPercent": 2.6
+    },
+    {
+     "tag": "yao",
+     "populationPercent": 2.4
+    },
+    {
+     "tag": "sw",
+     "populationPercent": 0.028
+    },
+    {
+     "tag": "zu",
+     "populationPercent": 0.0054
+    }
+   ]
+  },
+  "NA": {
+   "population": 2803660,
+   "literacyPercent": 88.8,
+   "languages": [
+    {
+     "tag": "af",
+     "populationPercent": 75
+    },
+    {
+     "tag": "kj",
+     "populationPercent": 35
+    },
+    {
+     "tag": "ng",
+     "populationPercent": 21
+    },
+    {
+     "tag": "naq",
+     "populationPercent": 11
+    },
+    {
+     "tag": "hz",
+     "populationPercent": 9.1
+    },
+    {
+     "tag": "en",
+     "populationPercent": 7,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "de",
+     "populationPercent": 0.9
+    },
+    {
+     "tag": "tn",
+     "populationPercent": 0.56
+    }
+   ]
+  },
+  "NC": {
+   "population": 304167,
+   "literacyPercent": 96.2,
+   "languages": [
+    {
+     "tag": "fr",
+     "populationPercent": 99,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "NE": {
+   "population": 26342800,
+   "literacyPercent": 28.7,
+   "languages": [
+    {
+     "tag": "ha",
+     "populationPercent": 41
+    },
+    {
+     "tag": "dje",
+     "populationPercent": 17
+    },
+    {
+     "tag": "fr",
+     "populationPercent": 13,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "fuq",
+     "populationPercent": 7
+    },
+    {
+     "tag": "tmh",
+     "populationPercent": 6
+    },
+    {
+     "tag": "ar",
+     "populationPercent": 0.21
+    },
+    {
+     "tag": "twq",
+     "populationPercent": 0.03
+    },
+    {
+     "tag": "ff",
+     "populationPercent": 0
+    },
+    {
+     "tag": "ff-Adlm",
+     "populationPercent": 0
+    }
+   ]
+  },
+  "NF": {
+   "population": 1748,
+   "literacyPercent": 99,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 96,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "NG": {
+   "population": 236747000,
+   "literacyPercent": 61.3,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 53,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "pcm",
+     "populationPercent": 21
+    },
+    {
+     "tag": "ha",
+     "populationPercent": 13
+    },
+    {
+     "tag": "ig",
+     "populationPercent": 13
+    },
+    {
+     "tag": "yo",
+     "populationPercent": 13,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "fuv",
+     "populationPercent": 6.7
+    },
+    {
+     "tag": "tiv",
+     "populationPercent": 1.6
+    },
+    {
+     "tag": "efi",
+     "populationPercent": 1.4
+    },
+    {
+     "tag": "ibb",
+     "populationPercent": 1.4
+    },
+    {
+     "tag": "ha-Arab",
+     "populationPercent": 1
+    },
+    {
+     "tag": "bin",
+     "populationPercent": 0.71
+    },
+    {
+     "tag": "kaj",
+     "populationPercent": 0.21
+    },
+    {
+     "tag": "kcg",
+     "populationPercent": 0.093
+    },
+    {
+     "tag": "ar",
+     "populationPercent": 0.071
+    },
+    {
+     "tag": "cch",
+     "populationPercent": 0.021
+    },
+    {
+     "tag": "amo",
+     "populationPercent": 0.0087
+    },
+    {
+     "tag": "ff",
+     "populationPercent": 0
+    },
+    {
+     "tag": "ff-Adlm",
+     "populationPercent": 0
+    },
+    {
+     "tag": "ann",
+     "populationPercent": 0
+    }
+   ]
+  },
+  "NI": {
+   "population": 6676950,
+   "literacyPercent": 78,
+   "languages": [
+    {
+     "tag": "es",
+     "populationPercent": 78,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "NL": {
+   "population": 17772400,
+   "literacyPercent": 99,
+   "languages": [
+    {
+     "tag": "nl",
+     "populationPercent": 100,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 90
+    },
+    {
+     "tag": "de",
+     "populationPercent": 71,
+     "writingPercent": 5
+    },
+    {
+     "tag": "fr",
+     "populationPercent": 19
+    },
+    {
+     "tag": "nds",
+     "populationPercent": 11,
+     "writingPercent": 5
+    },
+    {
+     "tag": "li",
+     "populationPercent": 5.5,
+     "writingPercent": 5
+    },
+    {
+     "tag": "fy",
+     "populationPercent": 4.3,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "gos",
+     "populationPercent": 3.6,
+     "writingPercent": 5
+    },
+    {
+     "tag": "id",
+     "populationPercent": 1.8
+    },
+    {
+     "tag": "zea",
+     "populationPercent": 1.4
+    },
+    {
+     "tag": "rif",
+     "populationPercent": 1.2
+    },
+    {
+     "tag": "tr",
+     "populationPercent": 1.2
+    }
+   ]
+  },
+  "NO": {
+   "population": 5509730,
+   "literacyPercent": 100,
+   "languages": [
+    {
+     "tag": "nb",
+     "populationPercent": 100,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "no",
+     "populationPercent": 100,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "nn",
+     "populationPercent": 25,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "se",
+     "populationPercent": 0.29,
+     "officialStatus": "official_regional"
+    }
+   ]
+  },
+  "NP": {
+   "population": 31122400,
+   "literacyPercent": 57.4,
+   "languages": [
+    {
+     "tag": "ne",
+     "populationPercent": 44,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "mai",
+     "populationPercent": 11
+    },
+    {
+     "tag": "bho",
+     "populationPercent": 6.8
+    },
+    {
+     "tag": "new",
+     "populationPercent": 3.3
+    },
+    {
+     "tag": "jml",
+     "populationPercent": 3.2
+    },
+    {
+     "tag": "en",
+     "populationPercent": 3
+    },
+    {
+     "tag": "dty",
+     "populationPercent": 2.5
+    },
+    {
+     "tag": "awa",
+     "populationPercent": 2.2
+    },
+    {
+     "tag": "thl",
+     "populationPercent": 2
+    },
+    {
+     "tag": "bap",
+     "populationPercent": 1.5
+    },
+    {
+     "tag": "tdg",
+     "populationPercent": 1.3
+    },
+    {
+     "tag": "thr",
+     "populationPercent": 1.2
+    },
+    {
+     "tag": "mgp",
+     "populationPercent": 1.1
+    },
+    {
+     "tag": "lif",
+     "populationPercent": 1.1
+    },
+    {
+     "tag": "thq",
+     "populationPercent": 1
+    },
+    {
+     "tag": "bfy",
+     "populationPercent": 0.54
+    },
+    {
+     "tag": "xsr",
+     "populationPercent": 0.52
+    },
+    {
+     "tag": "rjs",
+     "populationPercent": 0.44
+    },
+    {
+     "tag": "taj",
+     "populationPercent": 0.43
+    },
+    {
+     "tag": "hi",
+     "populationPercent": 0.42
+    },
+    {
+     "tag": "gvr",
+     "populationPercent": 0.29
+    },
+    {
+     "tag": "bo",
+     "populationPercent": 0.24
+    },
+    {
+     "tag": "tkt",
+     "populationPercent": 0.24
+    },
+    {
+     "tag": "suz",
+     "populationPercent": 0.13
+    },
+    {
+     "tag": "tdh",
+     "populationPercent": 0.12
+    },
+    {
+     "tag": "bn",
+     "populationPercent": 0.094
+    },
+    {
+     "tag": "unr-Deva",
+     "populationPercent": 0.018
+    },
+    {
+     "tag": "lep",
+     "populationPercent": 0.0091
+    }
+   ]
+  },
+  "NR": {
+   "population": 9892,
+   "literacyPercent": 99,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 95,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "na",
+     "populationPercent": 70,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "NU": {
+   "population": 2000,
+   "literacyPercent": 95,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 56,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "niu",
+     "populationPercent": 56,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "NZ": {
+   "population": 5161210,
+   "literacyPercent": 99,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 98,
+     "officialStatus": "de_facto_official"
+    },
+    {
+     "tag": "mi",
+     "populationPercent": 2.8,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "OM": {
+   "population": 3901990,
+   "literacyPercent": 86.9,
+   "languages": [
+    {
+     "tag": "ar",
+     "populationPercent": 81,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "bal",
+     "populationPercent": 4.9
+    },
+    {
+     "tag": "fa",
+     "populationPercent": 0.94
+    }
+   ]
+  },
+  "PA": {
+   "population": 4470240,
+   "literacyPercent": 94.1,
+   "languages": [
+    {
+     "tag": "es",
+     "populationPercent": 69,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 14
+    },
+    {
+     "tag": "zh-Hant",
+     "populationPercent": 0.13
+    }
+   ]
+  },
+  "PE": {
+   "population": 32600200,
+   "literacyPercent": 89.6,
+   "languages": [
+    {
+     "tag": "es",
+     "populationPercent": 73,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "qu",
+     "populationPercent": 15,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "ay",
+     "populationPercent": 1.6
+    }
+   ]
+  },
+  "PF": {
+   "population": 303540,
+   "literacyPercent": 98,
+   "languages": [
+    {
+     "tag": "fr",
+     "populationPercent": 98,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "ty",
+     "populationPercent": 31,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "zh-Hant",
+     "populationPercent": 7.8
+    }
+   ]
+  },
+  "PG": {
+   "population": 10046200,
+   "literacyPercent": 62.4,
+   "languages": [
+    {
+     "tag": "tpi",
+     "populationPercent": 71,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 50,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "ho",
+     "populationPercent": 2.1,
+     "writingPercent": 5,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "PH": {
+   "population": 118277000,
+   "literacyPercent": 95.4,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 64,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "fil",
+     "populationPercent": 60,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "es",
+     "populationPercent": 31
+    },
+    {
+     "tag": "ceb",
+     "populationPercent": 24,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "ilo",
+     "populationPercent": 9.6,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "hil",
+     "populationPercent": 8.4,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "bik",
+     "populationPercent": 3
+    },
+    {
+     "tag": "war",
+     "populationPercent": 2.9,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "fbl",
+     "populationPercent": 2.3
+    },
+    {
+     "tag": "pam",
+     "populationPercent": 2.3
+    },
+    {
+     "tag": "pag",
+     "populationPercent": 1.4,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "mdh",
+     "populationPercent": 1.2,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "tsg",
+     "populationPercent": 1.1,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "zh-Hant",
+     "populationPercent": 0.73
+    },
+    {
+     "tag": "cps",
+     "populationPercent": 0.66
+    },
+    {
+     "tag": "krj",
+     "populationPercent": 0.39
+    },
+    {
+     "tag": "bto",
+     "populationPercent": 0.28
+    },
+    {
+     "tag": "hnn",
+     "populationPercent": 0.016
+    },
+    {
+     "tag": "tbw",
+     "populationPercent": 0.0085
+    },
+    {
+     "tag": "bku",
+     "populationPercent": 0.0068
+    }
+   ]
+  },
+  "PK": {
+   "population": 252364000,
+   "literacyPercent": 54.9,
+   "languages": [
+    {
+     "tag": "ur",
+     "populationPercent": 95,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "pa-Arab",
+     "populationPercent": 70
+    },
+    {
+     "tag": "en",
+     "populationPercent": 50,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "lah",
+     "populationPercent": 40
+    },
+    {
+     "tag": "ps",
+     "populationPercent": 16
+    },
+    {
+     "tag": "sd",
+     "populationPercent": 15
+    },
+    {
+     "tag": "skr",
+     "populationPercent": 12
+    },
+    {
+     "tag": "bal",
+     "populationPercent": 2.6
+    },
+    {
+     "tag": "hno",
+     "populationPercent": 1.7
+    },
+    {
+     "tag": "brh",
+     "populationPercent": 1.2
+    },
+    {
+     "tag": "fa",
+     "populationPercent": 0.66
+    },
+    {
+     "tag": "bgn",
+     "populationPercent": 0.57,
+     "writingPercent": 5
+    },
+    {
+     "tag": "hnd",
+     "populationPercent": 0.41
+    },
+    {
+     "tag": "tg-Arab",
+     "populationPercent": 0.33
+    },
+    {
+     "tag": "gju",
+     "populationPercent": 0.2
+    },
+    {
+     "tag": "bft",
+     "populationPercent": 0.18
+    },
+    {
+     "tag": "kvx",
+     "populationPercent": 0.16
+    },
+    {
+     "tag": "khw",
+     "populationPercent": 0.15
+    },
+    {
+     "tag": "mvy",
+     "populationPercent": 0.14
+    },
+    {
+     "tag": "kxp",
+     "populationPercent": 0.11
+    },
+    {
+     "tag": "gjk",
+     "populationPercent": 0.11
+    },
+    {
+     "tag": "ks",
+     "populationPercent": 0.069
+    },
+    {
+     "tag": "trw",
+     "populationPercent": 0.053
+    },
+    {
+     "tag": "btv",
+     "populationPercent": 0.019
+    }
+   ]
+  },
+  "PL": {
+   "population": 38746300,
+   "literacyPercent": 99.7,
+   "languages": [
+    {
+     "tag": "pl",
+     "populationPercent": 96,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 33
+    },
+    {
+     "tag": "de",
+     "populationPercent": 19,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "ru",
+     "populationPercent": 18
+    },
+    {
+     "tag": "szl",
+     "populationPercent": 1.3
+    },
+    {
+     "tag": "be",
+     "populationPercent": 0.58
+    },
+    {
+     "tag": "uk",
+     "populationPercent": 0.39
+    },
+    {
+     "tag": "csb",
+     "populationPercent": 0.13,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "sli",
+     "populationPercent": 0.031
+    },
+    {
+     "tag": "lt",
+     "populationPercent": 0.021,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "prg",
+     "populationPercent": 0.0001
+    }
+   ]
+  },
+  "PM": {
+   "population": 5132,
+   "literacyPercent": 99,
+   "languages": [
+    {
+     "tag": "fr",
+     "populationPercent": 100,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 3.7
+    }
+   ]
+  },
+  "PN": {
+   "population": 50,
+   "literacyPercent": 99,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 92,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "PR": {
+   "population": 3019450,
+   "literacyPercent": 90.3,
+   "languages": [
+    {
+     "tag": "es",
+     "populationPercent": 87,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 49,
+     "officialStatus": "de_facto_official"
+    }
+   ]
+  },
+  "PS": {
+   "population": 5385010,
+   "literacyPercent": 95.3,
+   "languages": [
+    {
+     "tag": "ar",
+     "populationPercent": 100,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "apc",
+     "populationPercent": 87
+    }
+   ]
+  },
+  "PT": {
+   "population": 10207200,
+   "literacyPercent": 95.4,
+   "languages": [
+    {
+     "tag": "pt",
+     "populationPercent": 96,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 27
+    },
+    {
+     "tag": "fr",
+     "populationPercent": 15
+    },
+    {
+     "tag": "es",
+     "populationPercent": 10
+    },
+    {
+     "tag": "gl",
+     "populationPercent": 0.14
+    }
+   ]
+  },
+  "PW": {
+   "population": 21864,
+   "literacyPercent": 92,
+   "languages": [
+    {
+     "tag": "pau",
+     "populationPercent": 74,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 8.6,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "PY": {
+   "population": 7522550,
+   "literacyPercent": 93.9,
+   "languages": [
+    {
+     "tag": "gn",
+     "populationPercent": 69,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "es",
+     "populationPercent": 67,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "de",
+     "populationPercent": 2.9
+    },
+    {
+     "tag": "cag",
+     "populationPercent": 0.23
+    },
+    {
+     "tag": "gun",
+     "populationPercent": 0.16
+    },
+    {
+     "tag": "pta",
+     "populationPercent": 0.13
+    },
+    {
+     "tag": "enl",
+     "populationPercent": 0.13
+    },
+    {
+     "tag": "enx",
+     "populationPercent": 0.075
+    },
+    {
+     "tag": "ayo",
+     "populationPercent": 0.036
+    },
+    {
+     "tag": "ceg",
+     "populationPercent": 0.03
+    },
+    {
+     "tag": "mca",
+     "populationPercent": 0.027
+    },
+    {
+     "tag": "tmf",
+     "populationPercent": 0.027
+    },
+    {
+     "tag": "spn",
+     "populationPercent": 0.025
+    },
+    {
+     "tag": "guq",
+     "populationPercent": 0.024
+    },
+    {
+     "tag": "aqt",
+     "populationPercent": 0.017
+    },
+    {
+     "tag": "nhd",
+     "populationPercent": 0.016
+    },
+    {
+     "tag": "gva",
+     "populationPercent": 0.0003
+    }
+   ]
+  },
+  "QA": {
+   "population": 2552090,
+   "literacyPercent": 96.3,
+   "languages": [
+    {
+     "tag": "ar",
+     "populationPercent": 89,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "fa",
+     "populationPercent": 11
+    },
+    {
+     "tag": "ml",
+     "populationPercent": 0.25
+    }
+   ]
+  },
+  "RE": {
+   "population": 787584,
+   "literacyPercent": 88,
+   "languages": [
+    {
+     "tag": "fr",
+     "populationPercent": 89,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "rcf",
+     "populationPercent": 71
+    },
+    {
+     "tag": "ta",
+     "populationPercent": 15
+    }
+   ]
+  },
+  "RO": {
+   "population": 18148200,
+   "literacyPercent": 97.7,
+   "languages": [
+    {
+     "tag": "ro",
+     "populationPercent": 90,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 31
+    },
+    {
+     "tag": "fr",
+     "populationPercent": 12
+    },
+    {
+     "tag": "es",
+     "populationPercent": 10
+    },
+    {
+     "tag": "hu",
+     "populationPercent": 6.6
+    },
+    {
+     "tag": "de",
+     "populationPercent": 0.21
+    },
+    {
+     "tag": "tr",
+     "populationPercent": 0.13
+    },
+    {
+     "tag": "sr-Latn",
+     "populationPercent": 0.12
+    },
+    {
+     "tag": "bg",
+     "populationPercent": 0.037
+    },
+    {
+     "tag": "el",
+     "populationPercent": 0.023
+    },
+    {
+     "tag": "pl",
+     "populationPercent": 0.015
+    }
+   ]
+  },
+  "RS": {
+   "population": 6652210,
+   "literacyPercent": 98,
+   "languages": [
+    {
+     "tag": "sr",
+     "populationPercent": 99,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "sr-Latn",
+     "populationPercent": 99,
+     "writingPercent": 5,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "sq",
+     "populationPercent": 19
+    },
+    {
+     "tag": "hu",
+     "populationPercent": 4.8,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "ro",
+     "populationPercent": 2.1,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "hr",
+     "populationPercent": 0.93,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "sk",
+     "populationPercent": 0.85,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "uk",
+     "populationPercent": 0,
+     "officialStatus": "official_regional"
+    }
+   ]
+  },
+  "RU": {
+   "population": 140821000,
+   "literacyPercent": 99.7,
+   "languages": [
+    {
+     "tag": "ru",
+     "populationPercent": 99,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 3.8
+    },
+    {
+     "tag": "tt",
+     "populationPercent": 2.4,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "cv",
+     "populationPercent": 1.3
+    },
+    {
+     "tag": "ce",
+     "populationPercent": 1.1,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "hy",
+     "populationPercent": 0.84
+    },
+    {
+     "tag": "ba",
+     "populationPercent": 0.8,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "de",
+     "populationPercent": 0.79
+    },
+    {
+     "tag": "av",
+     "populationPercent": 0.48,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "uk",
+     "populationPercent": 0.46
+    },
+    {
+     "tag": "kbd",
+     "populationPercent": 0.34,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "myv",
+     "populationPercent": 0.31,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "kum",
+     "populationPercent": 0.3,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "sah",
+     "populationPercent": 0.28,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "dar",
+     "populationPercent": 0.27
+    },
+    {
+     "tag": "os",
+     "populationPercent": 0.26
+    },
+    {
+     "tag": "inh",
+     "populationPercent": 0.25,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "bua",
+     "populationPercent": 0.23,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "az-Cyrl",
+     "populationPercent": 0.22,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "lez",
+     "populationPercent": 0.21,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "mdf",
+     "populationPercent": 0.21,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "kk",
+     "populationPercent": 0.2
+    },
+    {
+     "tag": "krc",
+     "populationPercent": 0.2,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "chm",
+     "populationPercent": 0.19
+    },
+    {
+     "tag": "tyv",
+     "populationPercent": 0.19,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "udm",
+     "populationPercent": 0.19,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "uz",
+     "populationPercent": 0.17
+    },
+    {
+     "tag": "tg",
+     "populationPercent": 0.16
+    },
+    {
+     "tag": "kv",
+     "populationPercent": 0.081,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "ady",
+     "populationPercent": 0.081,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "xal",
+     "populationPercent": 0.08
+    },
+    {
+     "tag": "lbe",
+     "populationPercent": 0.065,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "ka",
+     "populationPercent": 0.06
+    },
+    {
+     "tag": "alt",
+     "populationPercent": 0.047
+    },
+    {
+     "tag": "be",
+     "populationPercent": 0.045
+    },
+    {
+     "tag": "pnt-Cyrl",
+     "populationPercent": 0.04
+    },
+    {
+     "tag": "koi",
+     "populationPercent": 0.031,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "abq",
+     "populationPercent": 0.021
+    },
+    {
+     "tag": "xdq",
+     "populationPercent": 0.015
+    },
+    {
+     "tag": "mrj",
+     "populationPercent": 0.011
+    },
+    {
+     "tag": "fi",
+     "populationPercent": 0.01
+    },
+    {
+     "tag": "krl",
+     "populationPercent": 0.01
+    },
+    {
+     "tag": "sr",
+     "populationPercent": 0.0042
+    },
+    {
+     "tag": "mn",
+     "populationPercent": 0.0033
+    },
+    {
+     "tag": "vep",
+     "populationPercent": 0.0016
+    },
+    {
+     "tag": "cu",
+     "populationPercent": 0.001
+    },
+    {
+     "tag": "kaa",
+     "populationPercent": 0.0003
+    },
+    {
+     "tag": "izh",
+     "populationPercent": 0
+    },
+    {
+     "tag": "vot",
+     "populationPercent": 0
+    }
+   ]
+  },
+  "RW": {
+   "population": 13623300,
+   "literacyPercent": 71.1,
+   "languages": [
+    {
+     "tag": "rw",
+     "populationPercent": 77,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 15,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "fr",
+     "populationPercent": 5.8,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "SA": {
+   "population": 36544400,
+   "literacyPercent": 87.2,
+   "languages": [
+    {
+     "tag": "ar",
+     "populationPercent": 100,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "ars",
+     "populationPercent": 3,
+     "writingPercent": 5
+    }
+   ]
+  },
+  "SB": {
+   "population": 726799,
+   "literacyPercent": 84.1,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 100,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "pis",
+     "populationPercent": 82
+    },
+    {
+     "tag": "rug",
+     "populationPercent": 1.4
+    }
+   ]
+  },
+  "SC": {
+   "population": 98187,
+   "literacyPercent": 91.8,
+   "languages": [
+    {
+     "tag": "crs",
+     "populationPercent": 98
+    },
+    {
+     "tag": "fr",
+     "populationPercent": 53,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 38,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "SD": {
+   "population": 50467300,
+   "literacyPercent": 71.9,
+   "languages": [
+    {
+     "tag": "apd",
+     "populationPercent": 61
+    },
+    {
+     "tag": "ar",
+     "populationPercent": 61,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 61,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "bej",
+     "populationPercent": 5.4
+    },
+    {
+     "tag": "fvr",
+     "populationPercent": 2.7
+    },
+    {
+     "tag": "ha-Arab",
+     "populationPercent": 1.8
+    },
+    {
+     "tag": "mls",
+     "populationPercent": 0.99
+    },
+    {
+     "tag": "fia",
+     "populationPercent": 0.83
+    },
+    {
+     "tag": "zag",
+     "populationPercent": 0.51
+    }
+   ]
+  },
+  "SE": {
+   "population": 10589800,
+   "literacyPercent": 99,
+   "languages": [
+    {
+     "tag": "sv",
+     "populationPercent": 95,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 86
+    },
+    {
+     "tag": "fi",
+     "populationPercent": 2.2,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "fit",
+     "populationPercent": 0.55
+    },
+    {
+     "tag": "se",
+     "populationPercent": 0.33
+    },
+    {
+     "tag": "rmu",
+     "populationPercent": 0.09
+    },
+    {
+     "tag": "yi",
+     "populationPercent": 0.028
+    },
+    {
+     "tag": "smj",
+     "populationPercent": 0.014
+    },
+    {
+     "tag": "sma",
+     "populationPercent": 0.0028
+    },
+    {
+     "tag": "ia",
+     "populationPercent": 0
+    }
+   ]
+  },
+  "SG": {
+   "population": 6028460,
+   "literacyPercent": 95.9,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 80,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "zh",
+     "populationPercent": 62,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "ms",
+     "populationPercent": 19,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "nan",
+     "populationPercent": 5.8
+    },
+    {
+     "tag": "ta",
+     "populationPercent": 4.9,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "hak",
+     "populationPercent": 4.3
+    },
+    {
+     "tag": "fil",
+     "populationPercent": 2.6
+    },
+    {
+     "tag": "yue",
+     "populationPercent": 2.1
+    },
+    {
+     "tag": "id",
+     "populationPercent": 2
+    },
+    {
+     "tag": "jv",
+     "populationPercent": 1.5
+    },
+    {
+     "tag": "bn",
+     "populationPercent": 1.3
+    },
+    {
+     "tag": "cdo",
+     "populationPercent": 0.9
+    },
+    {
+     "tag": "th",
+     "populationPercent": 0.7
+    },
+    {
+     "tag": "ja",
+     "populationPercent": 0.6
+    },
+    {
+     "tag": "cpx",
+     "populationPercent": 0.4
+    },
+    {
+     "tag": "mad",
+     "populationPercent": 0.4
+    },
+    {
+     "tag": "ml",
+     "populationPercent": 0.4
+    },
+    {
+     "tag": "pa",
+     "populationPercent": 0.4
+    },
+    {
+     "tag": "mnp",
+     "populationPercent": 0.3
+    }
+   ]
+  },
+  "SH": {
+   "population": 7943,
+   "literacyPercent": 97,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 68,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "SI": {
+   "population": 2097890,
+   "literacyPercent": 99.7,
+   "languages": [
+    {
+     "tag": "sl",
+     "populationPercent": 87,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "hr",
+     "populationPercent": 61
+    },
+    {
+     "tag": "en",
+     "populationPercent": 59
+    },
+    {
+     "tag": "de",
+     "populationPercent": 42
+    },
+    {
+     "tag": "vec",
+     "populationPercent": 1.4,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "hu",
+     "populationPercent": 0.44
+    },
+    {
+     "tag": "it",
+     "populationPercent": 0.19
+    }
+   ]
+  },
+  "SJ": {
+   "population": 2926,
+   "literacyPercent": 100,
+   "languages": [
+    {
+     "tag": "nb",
+     "populationPercent": 51,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "ru",
+     "populationPercent": 41
+    }
+   ]
+  },
+  "SK": {
+   "population": 5563650,
+   "literacyPercent": 99.6,
+   "languages": [
+    {
+     "tag": "sk",
+     "populationPercent": 90,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "cs",
+     "populationPercent": 47
+    },
+    {
+     "tag": "en",
+     "populationPercent": 26
+    },
+    {
+     "tag": "de",
+     "populationPercent": 22
+    },
+    {
+     "tag": "hu",
+     "populationPercent": 11
+    },
+    {
+     "tag": "uk",
+     "populationPercent": 1.9
+    },
+    {
+     "tag": "pl",
+     "populationPercent": 0.93
+    }
+   ]
+  },
+  "SL": {
+   "population": 9121050,
+   "literacyPercent": 43.3,
+   "languages": [
+    {
+     "tag": "kri",
+     "populationPercent": 95
+    },
+    {
+     "tag": "en",
+     "populationPercent": 35,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "men",
+     "populationPercent": 27
+    },
+    {
+     "tag": "tem",
+     "populationPercent": 26
+    },
+    {
+     "tag": "sus",
+     "populationPercent": 3
+    },
+    {
+     "tag": "ff",
+     "populationPercent": 0
+    },
+    {
+     "tag": "ff-Adlm",
+     "populationPercent": 0
+    }
+   ]
+  },
+  "SM": {
+   "population": 35095,
+   "literacyPercent": 96,
+   "languages": [
+    {
+     "tag": "it",
+     "populationPercent": 89,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "eo",
+     "populationPercent": 0.85
+    }
+   ]
+  },
+  "SN": {
+   "population": 18847500,
+   "literacyPercent": 49.7,
+   "languages": [
+    {
+     "tag": "wo",
+     "populationPercent": 70,
+     "officialStatus": "de_facto_official"
+    },
+    {
+     "tag": "fr",
+     "populationPercent": 26,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "ff",
+     "populationPercent": 21,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "srr",
+     "populationPercent": 11,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "dyo",
+     "populationPercent": 2.6,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "sav",
+     "populationPercent": 1.5,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "mfv",
+     "populationPercent": 0.77,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "bjt",
+     "populationPercent": 0.61,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "snf",
+     "populationPercent": 0.24,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "knf",
+     "populationPercent": 0.21,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "bsc",
+     "populationPercent": 0.097,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "mey-Latn",
+     "populationPercent": 0.038,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "tnr",
+     "populationPercent": 0.018,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "ff-Adlm",
+     "populationPercent": 0
+    }
+   ]
+  },
+  "SO": {
+   "population": 13017300,
+   "literacyPercent": 37.8,
+   "languages": [
+    {
+     "tag": "so",
+     "populationPercent": 78,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "ar",
+     "populationPercent": 34,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "sw",
+     "populationPercent": 2
+    },
+    {
+     "tag": "om",
+     "populationPercent": 0.42
+    }
+   ]
+  },
+  "SR": {
+   "population": 646758,
+   "literacyPercent": 94.7,
+   "languages": [
+    {
+     "tag": "nl",
+     "populationPercent": 90,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "srn",
+     "populationPercent": 68
+    },
+    {
+     "tag": "zh-Hant",
+     "populationPercent": 1.1
+    },
+    {
+     "tag": "hnj",
+     "populationPercent": 0.36
+    }
+   ]
+  },
+  "SS": {
+   "population": 12703700,
+   "literacyPercent": 27,
+   "languages": [
+    {
+     "tag": "ar",
+     "populationPercent": 27
+    },
+    {
+     "tag": "en",
+     "populationPercent": 27,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "nus",
+     "populationPercent": 5.6
+    }
+   ]
+  },
+  "ST": {
+   "population": 223561,
+   "literacyPercent": 69.5,
+   "languages": [
+    {
+     "tag": "pt",
+     "populationPercent": 85,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "fr",
+     "populationPercent": 20
+    }
+   ]
+  },
+  "SV": {
+   "population": 6628700,
+   "literacyPercent": 84.5,
+   "languages": [
+    {
+     "tag": "es",
+     "populationPercent": 89,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "ccr",
+     "populationPercent": 0.056
+    },
+    {
+     "tag": "ppl",
+     "populationPercent": 0.041
+    },
+    {
+     "tag": "len",
+     "populationPercent": 0.02
+    }
+   ]
+  },
+  "SX": {
+   "population": 46215,
+   "literacyPercent": 99,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 68,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "es",
+     "populationPercent": 11
+    },
+    {
+     "tag": "vic",
+     "populationPercent": 6.7
+    },
+    {
+     "tag": "nl",
+     "populationPercent": 3.4,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "SY": {
+   "population": 23865400,
+   "literacyPercent": 84.1,
+   "languages": [
+    {
+     "tag": "apc",
+     "populationPercent": 85
+    },
+    {
+     "tag": "ar",
+     "populationPercent": 80,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "ku",
+     "populationPercent": 8
+    },
+    {
+     "tag": "fr",
+     "populationPercent": 5.9
+    },
+    {
+     "tag": "hy",
+     "populationPercent": 1.8
+    },
+    {
+     "tag": "syr",
+     "populationPercent": 0.084,
+     "writingPercent": 5
+    }
+   ]
+  },
+  "SZ": {
+   "population": 1138090,
+   "literacyPercent": 87.8,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 80,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "ss",
+     "populationPercent": 58,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "zu",
+     "populationPercent": 6.8
+    },
+    {
+     "tag": "ts",
+     "populationPercent": 1.7
+    }
+   ]
+  },
+  "TA": {
+   "population": 275,
+   "literacyPercent": 99,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 99
+    }
+   ]
+  },
+  "TC": {
+   "population": 60439,
+   "literacyPercent": 98,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 98,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "TD": {
+   "population": 19093600,
+   "literacyPercent": 35.4,
+   "languages": [
+    {
+     "tag": "ar",
+     "populationPercent": 17,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "fr",
+     "populationPercent": 13,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "TF": {
+   "population": 140,
+   "literacyPercent": 99,
+   "languages": [
+    {
+     "tag": "fr",
+     "populationPercent": 100
+    }
+   ]
+  },
+  "TG": {
+   "population": 8917990,
+   "literacyPercent": 60.4,
+   "languages": [
+    {
+     "tag": "fr",
+     "populationPercent": 41,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "ee",
+     "populationPercent": 17
+    },
+    {
+     "tag": "ife",
+     "populationPercent": 1.3
+    },
+    {
+     "tag": "blo",
+     "populationPercent": 0.15
+    }
+   ]
+  },
+  "TH": {
+   "population": 69921000,
+   "literacyPercent": 93.5,
+   "languages": [
+    {
+     "tag": "th",
+     "populationPercent": 80,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 27
+    },
+    {
+     "tag": "tts",
+     "populationPercent": 24,
+     "writingPercent": 5
+    },
+    {
+     "tag": "nod",
+     "populationPercent": 9.6,
+     "writingPercent": 5
+    },
+    {
+     "tag": "sou",
+     "populationPercent": 8,
+     "writingPercent": 5
+    },
+    {
+     "tag": "mfa",
+     "populationPercent": 5
+    },
+    {
+     "tag": "zh-Hant",
+     "populationPercent": 1.8
+    },
+    {
+     "tag": "kxm",
+     "populationPercent": 1.7
+    },
+    {
+     "tag": "kdt",
+     "populationPercent": 0.48
+    },
+    {
+     "tag": "mnw",
+     "populationPercent": 0.17
+    },
+    {
+     "tag": "hnj",
+     "populationPercent": 0.098
+    },
+    {
+     "tag": "shn",
+     "populationPercent": 0.096
+    },
+    {
+     "tag": "mww",
+     "populationPercent": 0.047
+    },
+    {
+     "tag": "lcp",
+     "populationPercent": 0.01
+    },
+    {
+     "tag": "lwl",
+     "populationPercent": 0.01
+    },
+    {
+     "tag": "pi-Thai",
+     "populationPercent": 0
+    }
+   ]
+  },
+  "TJ": {
+   "population": 10394100,
+   "literacyPercent": 99.7,
+   "languages": [
+    {
+     "tag": "tg",
+     "populationPercent": 100,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "ru",
+     "populationPercent": 12
+    },
+    {
+     "tag": "fa",
+     "populationPercent": 0.78
+    },
+    {
+     "tag": "ar",
+     "populationPercent": 0.0096
+    }
+   ]
+  },
+  "TK": {
+   "population": 1647,
+   "literacyPercent": 99.6,
+   "languages": [
+    {
+     "tag": "tkl",
+     "populationPercent": 69,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 38,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "sm",
+     "populationPercent": 20
+    }
+   ]
+  },
+  "TL": {
+   "population": 1506910,
+   "literacyPercent": 58.3,
+   "languages": [
+    {
+     "tag": "pt",
+     "populationPercent": 59,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "tet",
+     "populationPercent": 59,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "TM": {
+   "population": 5744150,
+   "literacyPercent": 99.6,
+   "languages": [
+    {
+     "tag": "tk",
+     "populationPercent": 70,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "ru",
+     "populationPercent": 12
+    },
+    {
+     "tag": "uz",
+     "populationPercent": 9
+    },
+    {
+     "tag": "ku-Cyrl",
+     "populationPercent": 0.4
+    },
+    {
+     "tag": "kaa",
+     "populationPercent": 0.1
+    }
+   ]
+  },
+  "TN": {
+   "population": 12048800,
+   "literacyPercent": 79.1,
+   "languages": [
+    {
+     "tag": "aeb",
+     "populationPercent": 90
+    },
+    {
+     "tag": "ar",
+     "populationPercent": 90,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "fr",
+     "populationPercent": 53,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "TO": {
+   "population": 104889,
+   "literacyPercent": 99,
+   "languages": [
+    {
+     "tag": "to",
+     "populationPercent": 95,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 28,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "TR": {
+   "population": 84119500,
+   "literacyPercent": 94.1,
+   "languages": [
+    {
+     "tag": "tr",
+     "populationPercent": 93,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 17
+    },
+    {
+     "tag": "ku",
+     "populationPercent": 5.5
+    },
+    {
+     "tag": "apc",
+     "populationPercent": 5.2
+    },
+    {
+     "tag": "zza",
+     "populationPercent": 1.4
+    },
+    {
+     "tag": "kbd",
+     "populationPercent": 0.77
+    },
+    {
+     "tag": "az",
+     "populationPercent": 0.74
+    },
+    {
+     "tag": "az-Arab",
+     "populationPercent": 0.65
+    },
+    {
+     "tag": "ar",
+     "populationPercent": 0.56
+    },
+    {
+     "tag": "bgx",
+     "populationPercent": 0.46
+    },
+    {
+     "tag": "bg",
+     "populationPercent": 0.42
+    },
+    {
+     "tag": "ady",
+     "populationPercent": 0.39
+    },
+    {
+     "tag": "kiu",
+     "populationPercent": 0.19
+    },
+    {
+     "tag": "kaa",
+     "populationPercent": 0.1
+    },
+    {
+     "tag": "hy",
+     "populationPercent": 0.056
+    },
+    {
+     "tag": "ka",
+     "populationPercent": 0.056
+    },
+    {
+     "tag": "sr-Latn",
+     "populationPercent": 0.028,
+     "writingPercent": 5
+    },
+    {
+     "tag": "lzz",
+     "populationPercent": 0.025
+    },
+    {
+     "tag": "sq",
+     "populationPercent": 0.021
+    },
+    {
+     "tag": "abq-Latn",
+     "populationPercent": 0.015
+    },
+    {
+     "tag": "pnt-Latn",
+     "populationPercent": 0.0061
+    },
+    {
+     "tag": "ab",
+     "populationPercent": 0.0048
+    },
+    {
+     "tag": "el",
+     "populationPercent": 0.0048
+    },
+    {
+     "tag": "tru",
+     "populationPercent": 0.0036
+    },
+    {
+     "tag": "uz",
+     "populationPercent": 0.0024
+    },
+    {
+     "tag": "ky-Latn",
+     "populationPercent": 0.0014
+    },
+    {
+     "tag": "kk",
+     "populationPercent": 0.0007
+    }
+   ]
+  },
+  "TT": {
+   "population": 1408970,
+   "literacyPercent": 98.8,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 88,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "es",
+     "populationPercent": 0.29
+    }
+   ]
+  },
+  "TV": {
+   "population": 11733,
+   "literacyPercent": 95,
+   "languages": [
+    {
+     "tag": "tvl",
+     "populationPercent": 85,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 9.1,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "TW": {
+   "population": 23595300,
+   "literacyPercent": 96.1,
+   "languages": [
+    {
+     "tag": "zh-Hant",
+     "populationPercent": 95,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "nan-Hant",
+     "populationPercent": 57,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "hak-Hant",
+     "populationPercent": 11,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "trv",
+     "populationPercent": 0.02
+    }
+   ]
+  },
+  "TZ": {
+   "population": 67462100,
+   "literacyPercent": 67.8,
+   "languages": [
+    {
+     "tag": "sw",
+     "populationPercent": 90,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 69,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "suk",
+     "populationPercent": 8.7
+    },
+    {
+     "tag": "nym",
+     "populationPercent": 3.3
+    },
+    {
+     "tag": "kde",
+     "populationPercent": 2.5
+    },
+    {
+     "tag": "bez",
+     "populationPercent": 1.7
+    },
+    {
+     "tag": "ksb",
+     "populationPercent": 1.7
+    },
+    {
+     "tag": "mas",
+     "populationPercent": 1.5
+    },
+    {
+     "tag": "mgy",
+     "populationPercent": 1.4
+    },
+    {
+     "tag": "asa",
+     "populationPercent": 1.2
+    },
+    {
+     "tag": "lag",
+     "populationPercent": 0.87
+    },
+    {
+     "tag": "jmc",
+     "populationPercent": 0.74
+    },
+    {
+     "tag": "rof",
+     "populationPercent": 0.74
+    },
+    {
+     "tag": "vun",
+     "populationPercent": 0.74
+    },
+    {
+     "tag": "rwk",
+     "populationPercent": 0.22
+    },
+    {
+     "tag": "sbp",
+     "populationPercent": 0.2
+    }
+   ]
+  },
+  "UA": {
+   "population": 35661800,
+   "literacyPercent": 99.7,
+   "languages": [
+    {
+     "tag": "uk",
+     "populationPercent": 65,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "ru",
+     "populationPercent": 46,
+     "officialStatus": "de_facto_official"
+    },
+    {
+     "tag": "pl",
+     "populationPercent": 2.4
+    },
+    {
+     "tag": "yi",
+     "populationPercent": 1.3
+    },
+    {
+     "tag": "rue",
+     "populationPercent": 1.2
+    },
+    {
+     "tag": "be",
+     "populationPercent": 0.83
+    },
+    {
+     "tag": "crh",
+     "populationPercent": 0.56
+    },
+    {
+     "tag": "ro",
+     "populationPercent": 0.52
+    },
+    {
+     "tag": "bg",
+     "populationPercent": 0.49
+    },
+    {
+     "tag": "tr",
+     "populationPercent": 0.42
+    },
+    {
+     "tag": "hu",
+     "populationPercent": 0.37
+    },
+    {
+     "tag": "el",
+     "populationPercent": 0.02
+    }
+   ]
+  },
+  "UG": {
+   "population": 49283000,
+   "literacyPercent": 73.2,
+   "languages": [
+    {
+     "tag": "sw",
+     "populationPercent": 75,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "lg",
+     "populationPercent": 13
+    },
+    {
+     "tag": "nyn",
+     "populationPercent": 6.3
+    },
+    {
+     "tag": "cgg",
+     "populationPercent": 5.4
+    },
+    {
+     "tag": "xog",
+     "populationPercent": 5.3
+    },
+    {
+     "tag": "en",
+     "populationPercent": 3.9,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "teo",
+     "populationPercent": 3.9
+    },
+    {
+     "tag": "laj",
+     "populationPercent": 3.8
+    },
+    {
+     "tag": "ach",
+     "populationPercent": 3.7
+    },
+    {
+     "tag": "myx",
+     "populationPercent": 2.9
+    },
+    {
+     "tag": "rw",
+     "populationPercent": 2.1
+    },
+    {
+     "tag": "ttj",
+     "populationPercent": 1.9
+    },
+    {
+     "tag": "hi",
+     "populationPercent": 0.0045
+    }
+   ]
+  },
+  "UM": {
+   "population": 316,
+   "literacyPercent": 99,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 100,
+     "officialStatus": "de_facto_official"
+    }
+   ]
+  },
+  "US": {
+   "population": 341963000,
+   "literacyPercent": 99,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 96,
+     "officialStatus": "de_facto_official"
+    },
+    {
+     "tag": "es",
+     "populationPercent": 9.6,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "zh-Hant",
+     "populationPercent": 0.69
+    },
+    {
+     "tag": "fr",
+     "populationPercent": 0.56
+    },
+    {
+     "tag": "de",
+     "populationPercent": 0.47
+    },
+    {
+     "tag": "fil",
+     "populationPercent": 0.42
+    },
+    {
+     "tag": "it",
+     "populationPercent": 0.34
+    },
+    {
+     "tag": "vi",
+     "populationPercent": 0.34
+    },
+    {
+     "tag": "ko",
+     "populationPercent": 0.3
+    },
+    {
+     "tag": "ru",
+     "populationPercent": 0.24
+    },
+    {
+     "tag": "mww",
+     "populationPercent": 0.068
+    },
+    {
+     "tag": "nv",
+     "populationPercent": 0.05
+    },
+    {
+     "tag": "yi",
+     "populationPercent": 0.049
+    },
+    {
+     "tag": "pdc",
+     "populationPercent": 0.039
+    },
+    {
+     "tag": "hnj",
+     "populationPercent": 0.035
+    },
+    {
+     "tag": "haw",
+     "populationPercent": 0.0089,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "frc",
+     "populationPercent": 0.0084
+    },
+    {
+     "tag": "chr",
+     "populationPercent": 0.0077,
+     "writingPercent": 5
+    },
+    {
+     "tag": "esu",
+     "populationPercent": 0.0063
+    },
+    {
+     "tag": "dak",
+     "populationPercent": 0.0059
+    },
+    {
+     "tag": "cho",
+     "populationPercent": 0.0033
+    },
+    {
+     "tag": "lkt",
+     "populationPercent": 0.0024
+    },
+    {
+     "tag": "ik",
+     "populationPercent": 0.0023,
+     "writingPercent": 5
+    },
+    {
+     "tag": "mus",
+     "populationPercent": 0.0012
+    },
+    {
+     "tag": "oka",
+     "populationPercent": 0.0001
+    },
+    {
+     "tag": "io",
+     "populationPercent": 0
+    },
+    {
+     "tag": "cic",
+     "populationPercent": 0
+    },
+    {
+     "tag": "cad",
+     "populationPercent": 0
+    },
+    {
+     "tag": "jbo",
+     "populationPercent": 0
+    },
+    {
+     "tag": "osa",
+     "populationPercent": 0
+    }
+   ]
+  },
+  "UY": {
+   "population": 3425330,
+   "literacyPercent": 98.1,
+   "languages": [
+    {
+     "tag": "es",
+     "populationPercent": 88,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "UZ": {
+   "population": 36520600,
+   "literacyPercent": 99.4,
+   "languages": [
+    {
+     "tag": "uz",
+     "populationPercent": 85,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "uz-Cyrl",
+     "populationPercent": 15,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "ru",
+     "populationPercent": 14
+    },
+    {
+     "tag": "kaa",
+     "populationPercent": 2.1
+    },
+    {
+     "tag": "tr",
+     "populationPercent": 0.62
+    }
+   ]
+  },
+  "VA": {
+   "population": 1000,
+   "literacyPercent": 100,
+   "languages": [
+    {
+     "tag": "it",
+     "populationPercent": 82,
+     "officialStatus": "de_facto_official"
+    },
+    {
+     "tag": "la",
+     "populationPercent": 82
+    }
+   ]
+  },
+  "VC": {
+   "population": 100647,
+   "literacyPercent": 96,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 96,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "VE": {
+   "population": 31250300,
+   "literacyPercent": 95.5,
+   "languages": [
+    {
+     "tag": "es",
+     "populationPercent": 82,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "yrl",
+     "populationPercent": 0.0064
+    }
+   ]
+  },
+  "VG": {
+   "population": 40102,
+   "literacyPercent": 97.8,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 98,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "VI": {
+   "population": 104377,
+   "literacyPercent": 99,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 75,
+     "officialStatus": "de_facto_official"
+    }
+   ]
+  },
+  "VN": {
+   "population": 105759000,
+   "literacyPercent": 93.4,
+   "languages": [
+    {
+     "tag": "vi",
+     "populationPercent": 86,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "mww",
+     "populationPercent": 1.4
+    },
+    {
+     "tag": "zh-Hant",
+     "populationPercent": 1.1
+    },
+    {
+     "tag": "blt",
+     "populationPercent": 0.69
+    },
+    {
+     "tag": "hnj",
+     "populationPercent": 0.17
+    },
+    {
+     "tag": "cjm",
+     "populationPercent": 0.089
+    }
+   ]
+  },
+  "VU": {
+   "population": 318007,
+   "literacyPercent": 83.2,
+   "languages": [
+    {
+     "tag": "bi",
+     "populationPercent": 90,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 83,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "fr",
+     "populationPercent": 31,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "WF": {
+   "population": 15964,
+   "literacyPercent": 50,
+   "languages": [
+    {
+     "tag": "fr",
+     "populationPercent": 83,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "wls",
+     "populationPercent": 59
+    },
+    {
+     "tag": "fud",
+     "populationPercent": 30
+    }
+   ]
+  },
+  "WS": {
+   "population": 208853,
+   "literacyPercent": 98.8,
+   "languages": [
+    {
+     "tag": "sm",
+     "populationPercent": 100,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 2.1,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "XK": {
+   "population": 1977090,
+   "literacyPercent": 91.9,
+   "languages": [
+    {
+     "tag": "sq",
+     "populationPercent": 92,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "aln",
+     "populationPercent": 74
+    },
+    {
+     "tag": "sr",
+     "populationPercent": 5,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "sr-Latn",
+     "populationPercent": 5,
+     "officialStatus": "official"
+    }
+   ]
+  },
+  "YE": {
+   "population": 32140400,
+   "literacyPercent": 65.3,
+   "languages": [
+    {
+     "tag": "ar",
+     "populationPercent": 74,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 9
+    }
+   ]
+  },
+  "YT": {
+   "population": 194000,
+   "literacyPercent": 80.8,
+   "languages": [
+    {
+     "tag": "swb",
+     "populationPercent": 88
+    },
+    {
+     "tag": "fr",
+     "populationPercent": 63,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "buc",
+     "populationPercent": 23
+    },
+    {
+     "tag": "sw",
+     "populationPercent": 1.4
+    }
+   ]
+  },
+  "ZA": {
+   "population": 60442600,
+   "literacyPercent": 93,
+   "languages": [
+    {
+     "tag": "en",
+     "populationPercent": 31,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "zu",
+     "populationPercent": 24,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "xh",
+     "populationPercent": 18,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "af",
+     "populationPercent": 13,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "nso",
+     "populationPercent": 9.4,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "tn",
+     "populationPercent": 8.2,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "st",
+     "populationPercent": 7.9,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "ts",
+     "populationPercent": 4.4,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "ss",
+     "populationPercent": 2.7,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "ve",
+     "populationPercent": 2.3,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "hi",
+     "populationPercent": 2
+    },
+    {
+     "tag": "nr",
+     "populationPercent": 1.6,
+     "officialStatus": "official_regional"
+    },
+    {
+     "tag": "sw",
+     "populationPercent": 0.0017
+    }
+   ]
+  },
+  "ZM": {
+   "population": 20799100,
+   "literacyPercent": 61.4,
+   "languages": [
+    {
+     "tag": "bem",
+     "populationPercent": 34
+    },
+    {
+     "tag": "ny",
+     "populationPercent": 19
+    },
+    {
+     "tag": "en",
+     "populationPercent": 16,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "toi",
+     "populationPercent": 11
+    },
+    {
+     "tag": "loz",
+     "populationPercent": 5.5
+    },
+    {
+     "tag": "nse",
+     "populationPercent": 3
+    },
+    {
+     "tag": "leb",
+     "populationPercent": 2.8
+    },
+    {
+     "tag": "tum",
+     "populationPercent": 2.6
+    },
+    {
+     "tag": "kqn",
+     "populationPercent": 1.9
+    },
+    {
+     "tag": "lun",
+     "populationPercent": 1.9
+    },
+    {
+     "tag": "lue",
+     "populationPercent": 1.5
+    }
+   ]
+  },
+  "ZW": {
+   "population": 17150400,
+   "literacyPercent": 83.6,
+   "languages": [
+    {
+     "tag": "sn",
+     "populationPercent": 81,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "en",
+     "populationPercent": 42,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "nd",
+     "populationPercent": 12,
+     "officialStatus": "official"
+    },
+    {
+     "tag": "mxc",
+     "populationPercent": 6.5
+    },
+    {
+     "tag": "ndc",
+     "populationPercent": 6.1
+    },
+    {
+     "tag": "kck",
+     "populationPercent": 5.3
+    },
+    {
+     "tag": "ny",
+     "populationPercent": 1.9
+    },
+    {
+     "tag": "ve",
+     "populationPercent": 0.64
+    },
+    {
+     "tag": "tn",
+     "populationPercent": 0.22
+    }
+   ]
+  },
+  "ZZ": {
+   "population": 0,
+   "literacyPercent": 0,
+   "languages": []
+  }
+ }
+}
