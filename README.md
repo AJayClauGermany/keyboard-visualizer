@@ -2,6 +2,8 @@
 
 Where does a character live on someone else's keyboard, and how hard is it to type?
 
+**Use it in the browser: https://ajayclaugermany.github.io/keyboard-visualizer/** (nothing to install).
+
 Keyboard Visualizer maps **physical keys** (positions on the board) to the **logical output** each keyboard layout
 gives them, for ~950 Windows, macOS and Linux layouts in about 300 languages. Give it a list of characters (or paste
 some code) and it shows, for every layout:
@@ -41,6 +43,12 @@ npm run dev
 ```
 
 Other scripts: `npm run build`, `npm run preview`, `npm test` (Vitest), `npm run check` (svelte-check / TypeScript).
+
+## Deployment
+
+`.github/workflows/ci.yml` type-checks, tests and builds every pull request. On every push to `main` it also
+publishes `dist/` to GitHub Pages. One-time setup: **Settings → Pages → Build and deployment → Source: GitHub
+Actions**. The build uses relative asset paths, so it works from the `/keyboard-visualizer/` sub-path (or any other).
 
 ## How it works
 
