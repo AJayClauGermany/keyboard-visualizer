@@ -1,0 +1,742 @@
+{
+ "source": "Debian console-setup debian/1.216, debian/keyboard-configuration.config: default XKB layout per locale (shell case patterns, first match wins)",
+ "url": "https://salsa.debian.org/installer-team/console-setup/-/raw/debian/1.216/debian/keyboard-configuration.config",
+ "retrieved": "2026-12-14",
+ "data": [
+  {
+   "patterns": [
+    "*_AL*"
+   ],
+   "layout": "al",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "*_AZ*"
+   ],
+   "layout": "az",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "*_BD*"
+   ],
+   "layout": "us,bd",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "*_BE*"
+   ],
+   "layout": "be",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "*_BG*"
+   ],
+   "layout": "us,bg",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "*_BR*"
+   ],
+   "layout": "br",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "*_BT*"
+   ],
+   "layout": "us,bt",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "*_BY*"
+   ],
+   "layout": "us,by",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "fr_CA*"
+   ],
+   "layout": "ca",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "*_CA*"
+   ],
+   "layout": "us",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "de_CH*"
+   ],
+   "layout": "ch",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "fr_CH*"
+   ],
+   "layout": "ch",
+   "variant": "fr"
+  },
+  {
+   "patterns": [
+    "*_CH*"
+   ],
+   "layout": "ch",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "*_CZ*"
+   ],
+   "layout": "cz",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "*_DK*"
+   ],
+   "layout": "dk",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "*_EE*"
+   ],
+   "layout": "ee",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "ast_ES*"
+   ],
+   "layout": "es",
+   "variant": "ast"
+  },
+  {
+   "patterns": [
+    "bo_*"
+   ],
+   "layout": "us,cn",
+   "variant": ",tib"
+  },
+  {
+   "patterns": [
+    "ca_ES*"
+   ],
+   "layout": "es",
+   "variant": "cat"
+  },
+  {
+   "patterns": [
+    "*_ES*"
+   ],
+   "layout": "es",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "*_ET*"
+   ],
+   "layout": "us,et",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "se_FI*"
+   ],
+   "layout": "fi",
+   "variant": "smi"
+  },
+  {
+   "patterns": [
+    "*_FI*"
+   ],
+   "layout": "fi",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "*_FR*"
+   ],
+   "layout": "fr",
+   "variant": "latin9"
+  },
+  {
+   "patterns": [
+    "*_GB*"
+   ],
+   "layout": "gb",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "*_GG*"
+   ],
+   "layout": "gb",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "*_HU*"
+   ],
+   "layout": "hu",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "*_IE*"
+   ],
+   "layout": "ie",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "*_IL*"
+   ],
+   "layout": "us,il",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "*_IM*"
+   ],
+   "layout": "gb",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "*_IR*"
+   ],
+   "layout": "us,ir",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "*_IS*"
+   ],
+   "layout": "is",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "*_IT*"
+   ],
+   "layout": "it",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "*_JE*"
+   ],
+   "layout": "gb",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "*_JP*"
+   ],
+   "layout": "jp",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "*_LT*"
+   ],
+   "layout": "lt",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "*_LV*"
+   ],
+   "layout": "lv",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "*_KG*"
+   ],
+   "layout": "us,kg",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "*_KH*"
+   ],
+   "layout": "us,kh",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "*_KR*"
+   ],
+   "layout": "kr",
+   "variant": "kr104"
+  },
+  {
+   "patterns": [
+    "*_KZ*"
+   ],
+   "layout": "us,kz",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "*_LK*"
+   ],
+   "layout": "us,lk",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "*_MA*"
+   ],
+   "layout": "us,ma",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "*_MK*"
+   ],
+   "layout": "us,mk",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "*_NL*"
+   ],
+   "layout": "us",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "*_MM*"
+   ],
+   "layout": "us,mm",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "*_MN*"
+   ],
+   "layout": "us,mn",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "*_MT*"
+   ],
+   "layout": "mt",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "se_NO*"
+   ],
+   "layout": "no",
+   "variant": "smi"
+  },
+  {
+   "patterns": [
+    "*_NO*"
+   ],
+   "layout": "no",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "*_NP*"
+   ],
+   "layout": "us,np",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "*_PH*"
+   ],
+   "layout": "ph",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "*_PL*"
+   ],
+   "layout": "pl",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "*_PT*"
+   ],
+   "layout": "pt",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "*_RO*"
+   ],
+   "layout": "ro",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "*_RU*"
+   ],
+   "layout": "us,ru",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "se_SE*"
+   ],
+   "layout": "se",
+   "variant": "smi"
+  },
+  {
+   "patterns": [
+    "*_SK*"
+   ],
+   "layout": "sk",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "*_SI*"
+   ],
+   "layout": "si",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "tg_*"
+   ],
+   "layout": "us,tj",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "*_TJ*"
+   ],
+   "layout": "us,tj",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "*_TH*"
+   ],
+   "layout": "us,th",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "*_TR*"
+   ],
+   "layout": "tr",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "*_UA*"
+   ],
+   "layout": "us,ua",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "en_US*"
+   ],
+   "layout": "us",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "*_VN*"
+   ],
+   "layout": "vn",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "*_ZA*"
+   ],
+   "layout": "za",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "*_AR*",
+    "*_BO*",
+    "*_CL*",
+    "*_CO*",
+    "*_CR*",
+    "*_DO*",
+    "*_EC*",
+    "*_GT*",
+    "*_HN*",
+    "*_MX*",
+    "*_NI*",
+    "*_PA*",
+    "*_PE*",
+    "es_PR*",
+    "*_PY*",
+    "*_SV*",
+    "es_US*",
+    "*_UY*",
+    "*_VE*"
+   ],
+   "layout": "latam",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "ar_*"
+   ],
+   "layout": "us,ara",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "bn_*"
+   ],
+   "layout": "us,in",
+   "variant": ",ben"
+  },
+  {
+   "patterns": [
+    "bs_*"
+   ],
+   "layout": "ba",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "de_LI*"
+   ],
+   "layout": "ch",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "de_*"
+   ],
+   "layout": "de",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "el_*"
+   ],
+   "layout": "us,gr",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "eo",
+    "eo.*",
+    "eo_*",
+    "eo@*"
+   ],
+   "layout": "epo",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "fr_*"
+   ],
+   "layout": "fr",
+   "variant": "latin9"
+  },
+  {
+   "patterns": [
+    "gu_*"
+   ],
+   "layout": "us,in",
+   "variant": ",guj"
+  },
+  {
+   "patterns": [
+    "hi_*"
+   ],
+   "layout": "us,in",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "hr_*"
+   ],
+   "layout": "hr",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "hy_*"
+   ],
+   "layout": "us,am",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "ka_*"
+   ],
+   "layout": "us,ge",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "kab_*"
+   ],
+   "layout": "dz",
+   "variant": "la"
+  },
+  {
+   "patterns": [
+    "kn_*"
+   ],
+   "layout": "us,in",
+   "variant": ",kan"
+  },
+  {
+   "patterns": [
+    "ku_*"
+   ],
+   "layout": "tr",
+   "variant": "ku"
+  },
+  {
+   "patterns": [
+    "lo_*"
+   ],
+   "layout": "us,la",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "mr_*"
+   ],
+   "layout": "us,in",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "ml_*"
+   ],
+   "layout": "us,in",
+   "variant": ",mal"
+  },
+  {
+   "patterns": [
+    "my_*"
+   ],
+   "layout": "us,mm",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "ne_*"
+   ],
+   "layout": "us,np",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "os_*"
+   ],
+   "layout": "ru",
+   "variant": "os"
+  },
+  {
+   "patterns": [
+    "pa_*"
+   ],
+   "layout": "us,in",
+   "variant": ",guru"
+  },
+  {
+   "patterns": [
+    "si_*"
+   ],
+   "layout": "us,si",
+   "variant": ",sin_phonetic"
+  },
+  {
+   "patterns": [
+    "sr_*"
+   ],
+   "layout": "rs,rs",
+   "variant": "latin,"
+  },
+  {
+   "patterns": [
+    "sv_*"
+   ],
+   "layout": "se",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "ta_*"
+   ],
+   "layout": "us,in",
+   "variant": ",tam"
+  },
+  {
+   "patterns": [
+    "te_*"
+   ],
+   "layout": "us,in",
+   "variant": ",tel"
+  },
+  {
+   "patterns": [
+    "tg_*"
+   ],
+   "layout": "us,tj",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "the_*"
+   ],
+   "layout": "us,np",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "tl_*"
+   ],
+   "layout": "ph",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "ug_*"
+   ],
+   "layout": "us,cn",
+   "variant": ",ug"
+  },
+  {
+   "patterns": [
+    "zh_*"
+   ],
+   "layout": "cn",
+   "variant": ""
+  },
+  {
+   "patterns": [
+    "*"
+   ],
+   "layout": "us",
+   "variant": ""
+  }
+ ]
+}

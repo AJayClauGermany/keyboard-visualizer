@@ -14,7 +14,9 @@
     "test:watch": "vitest",
     "data:cldr": "tsx scripts/import-cldr.ts",
     "data:linux": "python3 scripts/import-xkb.py",
-    "data": "npm run data:cldr && npm run data:linux"
+    "data": "npm run data:cldr && npm run data:linux",
+    "data:usage:fetch": "tsx scripts/usage/fetch-sources.ts",
+    "data:usage": "tsx scripts/usage/build.ts"
   },
   "devDependencies": {
     "@sveltejs/vite-plugin-svelte": "^7.3.3",

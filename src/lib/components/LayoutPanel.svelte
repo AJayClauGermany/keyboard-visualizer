@@ -6,7 +6,8 @@
 
   const LIMIT_OPTIONS: { value: Method; label: string }[] = [
     { value: 'unavailable', label: 'Any (show all layouts)' },
-    { value: 'decomposed', label: 'Typeable somehow' },
+    { value: 'switch', label: 'Typeable, maybe after a layout switch' },
+    { value: 'decomposed', label: 'Typeable somehow (no layout switch)' },
     { value: 'alt-shift', label: 'No dead keys' },
     { value: 'alt', label: 'At most AltGr / Option' },
     { value: 'shift', label: 'At most Shift' },
@@ -15,6 +16,17 @@
 
   let shown = $state(150);
   const list = $derived(app.filtered.slice(0, shown));
+
+  const filteredUsers = $derived(app.filtered.reduce((s, x) => s + app.usersOf(x.layout), 0));
+  const showUsage = $derived(app.usage !== null && (app.weighting === 'usage' || app.sortBy === 'usage'));
+
+  /** Share of the users of all candidate layouts, as a short percentage. */
+  function share(users: number): string {
+    const total = app.candidateUsers;
+    if (!total) return '—';
+    const p = (100 * users) / total;
+    return p >= 10 ? `${p.toFixed(0)}%` : p >= 0.1 ? `${p.toFixed(1)}%` : p > 0 ? '<0.1%' : '0%';
+  }
 </script>
 
 <aside class="panel layouts">
@@ -45,6 +57,16 @@
         {#each LIMIT_OPTIONS as o}<option value={o.value}>{o.label}</option>{/each}
       </select>
     </label>
+    <label class="field">
+      <span class="small muted">Count each layout</span>
+      <select bind:value={app.weighting}>
+        <option value="equal">Equally (one layout, one vote)</option>
+        <option value="usage">By estimated users</option>
+      </select>
+    </label>
+    <label class="check small" title="Non-Latin layouts (Russian, Greek, Hindi, Arabic, …) are installed together with a Latin one, usually US. A character missing from the layout but on its partner counts as 'Layout switch' instead of 'Not on layout'.">
+      <input type="checkbox" bind:checked={app.usePairs} /> Non-Latin layouts may switch to the Latin layout installed with them
+    </label>
     <div class="row">
       <label class="field">
         <span class="small muted">Physical board</span>
@@ -57,6 +79,7 @@
         <span class="small muted">Sort</span>
         <select bind:value={app.sortBy}>
           <option value="ease">Easiest first</option>
+          <option value="usage">Most used first</option>
           <option value="name">Name</option>
         </select>
       </label>
@@ -66,6 +89,12 @@
   <p class="small muted count">
     {app.filtered.length} of {app.candidates.length} layouts
     {#if app.filtered.length < app.candidates.length}(difficulty filter hides {app.candidates.length - app.filtered.length}){/if}
+    {#if showUsage}
+      <br /><span title="Estimated desktop/laptop users of the layouts shown, as a share of the users of all layouts that match platform, language and search"
+        >≈ {share(filteredUsers)} of estimated users</span
+      >
+      · <a href="https://github.com/AJayClauGermany/keyboard-visualizer/blob/main/docs/usage-weighting.md" target="_blank" rel="noreferrer">how estimated</a>
+    {/if}
   </p>
 
   <ul class="list">
@@ -80,6 +109,9 @@
           <span class="name">{s.layout.name}</span>
           <span class="meta small muted">
             {PLATFORM_LABEL[s.layout.platform]} · {s.layout.locale} · {s.compiled.form.toUpperCase()}
+            {#if showUsage}
+              <span title="Estimated share of the users of all layouts matching platform, language and search">· {share(app.usersOf(s.layout))} users</span>
+            {/if}
             <span class="score" title="Characters typeable / total; mean effort of typeable characters">
               {sum.typeable}/{sum.results.length}{#if sum.typeable} · {sum.meanCost.toFixed(1)}{/if}
             </span>
@@ -122,6 +154,11 @@
   .field {
     display: grid;
     gap: 0.15rem;
+  }
+  .check {
+    display: flex;
+    gap: 0.4rem;
+    align-items: start;
   }
   .row {
     display: grid;

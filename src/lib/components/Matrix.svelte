@@ -31,7 +31,9 @@
       {#each rows as s (s.layout.id)}
         <tr class:sel={s.layout.id === app.selectedId}>
           <td class="lname small">
-            {s.layout.name} <span class="muted">· {PLATFORM_LABEL[s.layout.platform]}</span>
+            {s.layout.name} <span class="muted">· {PLATFORM_LABEL[s.layout.platform]}{#if app.weighting === 'usage' && app.candidateUsers}
+                · {((100 * app.usersOf(s.layout)) / app.candidateUsers).toFixed(1)}% users{/if}</span
+            >
           </td>
           {#each s.summary.results as r (r.char)}
             <td class="cell">

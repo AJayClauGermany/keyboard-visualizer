@@ -94,3 +94,23 @@ describe('summaries', () => {
     expect(s.hardest).toBe('direct');
   });
 });
+
+describe('layout switch fallback', () => {
+  const ru = catalog.byId.get('windows/ru')!;
+  const us = compile('windows/en');
+  it('reports characters missing from Russian as missing without a partner', () => {
+    expect(compile('windows/ru').analyze('{').method).toBe('unavailable');
+  });
+  it('switches to the paired US layout when one is given', () => {
+    const r = new CompiledLayout(ru, catalog.deadTables, undefined, us).analyze('{');
+    expect(r.method).toBe('switch');
+    expect(r.best!.via).toBe(us);
+    expect(r.best!.strokes[0]).toMatchObject({ code: 'BracketLeft', level: 1 });
+    expect(r.cost).toBeGreaterThan(us.analyze('{').cost);
+  });
+  it('still prefers the layout itself when it has the character', () => {
+    const r = new CompiledLayout(ru, catalog.deadTables, undefined, us).analyze('ж');
+    expect(r.method).toBe('direct');
+    expect(r.best!.via).toBeUndefined();
+  });
+});

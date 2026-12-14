@@ -1,0 +1,3228 @@
+{
+ "source": "StatCounter Global Stats, 2025 yearly: desktop OS market share and desktop vs mobile vs tablet share of page views, per country (\"ww\" = worldwide)",
+ "license": "CC BY-SA 3.0 (attribution: StatCounter Global Stats, gs.statcounter.com)",
+ "url": "https://gs.statcounter.com/chart.php?device_hidden=desktop&statType_hidden=os_combined&region_hidden=ww&granularity=yearly&fromInt=2025&toInt=2025&fromYear=2025&toYear=2025&csv=1",
+ "retrieved": "2026-12-14",
+ "data": {
+  "ww": {
+   "os": {
+    "Windows": 77.76,
+    "OS X": 12.09,
+    "macOS": 4.33,
+    "Linux": 4.12,
+    "Chrome OS": 1.69,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 58.5,
+    "Desktop": 39.92,
+    "Tablet": 1.58
+   }
+  },
+  "AW": {
+   "os": {
+    "Windows": 73.55,
+    "OS X": 16.32,
+    "macOS": 5.76,
+    "Linux": 2.84,
+    "Chrome OS": 1.53
+   },
+   "platform": {
+    "Mobile": 70.79,
+    "Desktop": 27.76,
+    "Tablet": 1.45
+   }
+  },
+  "AF": {
+   "os": {
+    "Windows": 80.42,
+    "OS X": 15.86,
+    "Linux": 2.67,
+    "macOS": 0.88,
+    "Chrome OS": 0.18
+   },
+   "platform": {
+    "Mobile": 85.39,
+    "Desktop": 14,
+    "Tablet": 0.61
+   }
+  },
+  "AO": {
+   "os": {
+    "Windows": 91.85,
+    "OS X": 4.16,
+    "Linux": 2.18,
+    "macOS": 1.29,
+    "Chrome OS": 0.49,
+    "FreeBSD": 0.03,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 69.64,
+    "Desktop": 29.39,
+    "Tablet": 0.97
+   }
+  },
+  "AL": {
+   "os": {
+    "Windows": 75.68,
+    "OS X": 15.59,
+    "macOS": 5.14,
+    "Linux": 3.2,
+    "Chrome OS": 0.38,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 74.45,
+    "Desktop": 24.95,
+    "Tablet": 0.6
+   }
+  },
+  "AD": {
+   "os": {
+    "Windows": 51.7,
+    "OS X": 39.36,
+    "macOS": 6.11,
+    "Linux": 2.63,
+    "Chrome OS": 0.19,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 52.13,
+    "Desktop": 45.78,
+    "Tablet": 2.09
+   }
+  },
+  "AE": {
+   "os": {
+    "Windows": 68.97,
+    "OS X": 16.16,
+    "macOS": 6.83,
+    "Linux": 6.28,
+    "Chrome OS": 1.76,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 76.57,
+    "Desktop": 22.7,
+    "Tablet": 0.72
+   }
+  },
+  "AR": {
+   "os": {
+    "Windows": 89.45,
+    "OS X": 5.07,
+    "Linux": 3.43,
+    "macOS": 1.95,
+    "Chrome OS": 0.1,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 53.58,
+    "Desktop": 45.94,
+    "Tablet": 0.48
+   }
+  },
+  "AM": {
+   "os": {
+    "Windows": 79.88,
+    "OS X": 14.62,
+    "Linux": 3.23,
+    "macOS": 2.2,
+    "Chrome OS": 0.06,
+    "Other": 0
+   },
+   "platform": {
+    "Desktop": 72.01,
+    "Mobile": 27.5,
+    "Tablet": 0.5
+   }
+  },
+  "AS": {
+   "os": {
+    "OS X": 95.32,
+    "Windows": 2.8,
+    "Chrome OS": 1.29,
+    "macOS": 0.47,
+    "Linux": 0.13
+   },
+   "platform": {
+    "Mobile": 62.59,
+    "Desktop": 35.54,
+    "Tablet": 1.87
+   }
+  },
+  "AG": {
+   "os": {
+    "Windows": 73.52,
+    "OS X": 15.73,
+    "macOS": 7.01,
+    "Linux": 2.06,
+    "Chrome OS": 1.67
+   },
+   "platform": {
+    "Mobile": 59.65,
+    "Desktop": 36.11,
+    "Tablet": 4.23
+   }
+  },
+  "AU": {
+   "os": {
+    "Windows": 64.96,
+    "OS X": 22.31,
+    "macOS": 9.24,
+    "Linux": 2.16,
+    "Chrome OS": 1.32,
+    "Other": 0.01
+   },
+   "platform": {
+    "Mobile": 48.63,
+    "Desktop": 48.01,
+    "Tablet": 3.36
+   }
+  },
+  "AT": {
+   "os": {
+    "Windows": 78.69,
+    "OS X": 12.03,
+    "macOS": 4.78,
+    "Linux": 4.08,
+    "Chrome OS": 0.4,
+    "Other": 0.01
+   },
+   "platform": {
+    "Desktop": 51.85,
+    "Mobile": 46.39,
+    "Tablet": 1.76
+   }
+  },
+  "AZ": {
+   "os": {
+    "Windows": 74.44,
+    "OS X": 17.95,
+    "Linux": 3.93,
+    "macOS": 3.64,
+    "Chrome OS": 0.02,
+    "FreeBSD": 0.02,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 62.48,
+    "Desktop": 36.73,
+    "Tablet": 0.79
+   }
+  },
+  "BI": {
+   "os": {
+    "Windows": 89.61,
+    "OS X": 3.65,
+    "macOS": 3.35,
+    "Linux": 2.83,
+    "Chrome OS": 0.56,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 67.82,
+    "Desktop": 31.35,
+    "Tablet": 0.83
+   }
+  },
+  "BE": {
+   "os": {
+    "Windows": 71.34,
+    "OS X": 20.37,
+    "macOS": 4.27,
+    "Linux": 2.68,
+    "Chrome OS": 1.35,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 49.56,
+    "Desktop": 48.13,
+    "Tablet": 2.31
+   }
+  },
+  "BJ": {
+   "os": {
+    "Windows": 83.19,
+    "OS X": 6.95,
+    "Linux": 5.13,
+    "macOS": 4.11,
+    "Chrome OS": 0.62,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 74.17,
+    "Desktop": 25.12,
+    "Tablet": 0.7
+   }
+  },
+  "BF": {
+   "os": {
+    "Windows": 84.32,
+    "OS X": 6.75,
+    "Linux": 4.6,
+    "macOS": 3.65,
+    "Chrome OS": 0.68,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 74.33,
+    "Desktop": 24.66,
+    "Tablet": 1.01
+   }
+  },
+  "BD": {
+   "os": {
+    "Windows": 85.43,
+    "macOS": 5.31,
+    "OS X": 4.7,
+    "Linux": 4.4,
+    "Chrome OS": 0.17,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 57.98,
+    "Desktop": 41.54,
+    "Tablet": 0.48
+   }
+  },
+  "BG": {
+   "os": {
+    "Windows": 86.7,
+    "Linux": 8.16,
+    "OS X": 3.35,
+    "macOS": 1.57,
+    "Chrome OS": 0.21,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 62.97,
+    "Desktop": 36.13,
+    "Tablet": 0.9
+   }
+  },
+  "BH": {
+   "os": {
+    "Windows": 80.79,
+    "OS X": 9.57,
+    "macOS": 4.54,
+    "Linux": 3.61,
+    "Chrome OS": 1.49,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 69.35,
+    "Desktop": 29.68,
+    "Tablet": 0.97
+   }
+  },
+  "BS": {
+   "os": {
+    "OS X": 79.75,
+    "Windows": 17.14,
+    "macOS": 2.06,
+    "Chrome OS": 0.67,
+    "Linux": 0.38,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 70.72,
+    "Desktop": 27.6,
+    "Tablet": 1.67
+   }
+  },
+  "BA": {
+   "os": {
+    "Windows": 86.86,
+    "Linux": 5.31,
+    "OS X": 5.15,
+    "macOS": 2.08,
+    "Chrome OS": 0.59,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 59.3,
+    "Desktop": 39.25,
+    "Tablet": 1.44
+   }
+  },
+  "BY": {
+   "os": {
+    "Windows": 81.24,
+    "OS X": 11.2,
+    "macOS": 5.18,
+    "Linux": 2.36,
+    "Chrome OS": 0.02,
+    "Other": 0
+   },
+   "platform": {
+    "Desktop": 54.34,
+    "Mobile": 44.82,
+    "Tablet": 0.84
+   }
+  },
+  "BZ": {
+   "os": {
+    "OS X": 48.57,
+    "Windows": 42.72,
+    "macOS": 4.42,
+    "Chrome OS": 2.59,
+    "Linux": 1.69,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 63.78,
+    "Desktop": 33.26,
+    "Tablet": 2.97
+   }
+  },
+  "BM": {
+   "os": {
+    "OS X": 98.31,
+    "Windows": 1.36,
+    "macOS": 0.24,
+    "Chrome OS": 0.08,
+    "Linux": 0.02,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 70.65,
+    "Desktop": 27.57,
+    "Tablet": 1.78
+   }
+  },
+  "BO": {
+   "os": {
+    "Windows": 89.24,
+    "OS X": 4.76,
+    "macOS": 3.05,
+    "Linux": 2.81,
+    "Chrome OS": 0.14,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 60.65,
+    "Desktop": 38.54,
+    "Tablet": 0.81
+   }
+  },
+  "BR": {
+   "os": {
+    "Windows": 86.22,
+    "OS X": 8.73,
+    "macOS": 2.41,
+    "Linux": 2.36,
+    "Chrome OS": 0.27,
+    "Other": 0
+   },
+   "platform": {
+    "Desktop": 52.6,
+    "Mobile": 46.85,
+    "Tablet": 0.55
+   }
+  },
+  "BB": {
+   "os": {
+    "Windows": 62.5,
+    "OS X": 21.56,
+    "macOS": 12.43,
+    "Linux": 2.13,
+    "Chrome OS": 1.39,
+    "Other": 0
+   },
+   "platform": {
+    "Desktop": 50.54,
+    "Mobile": 45.92,
+    "Tablet": 3.54
+   }
+  },
+  "BN": {
+   "os": {
+    "Windows": 79.11,
+    "OS X": 14.49,
+    "Linux": 3.26,
+    "macOS": 2.81,
+    "Chrome OS": 0.32
+   },
+   "platform": {
+    "Mobile": 53.02,
+    "Desktop": 45.4,
+    "Tablet": 1.58
+   }
+  },
+  "BT": {
+   "os": {
+    "Windows": 78.18,
+    "OS X": 11.57,
+    "macOS": 6.62,
+    "Linux": 3.5,
+    "Chrome OS": 0.13
+   },
+   "platform": {
+    "Mobile": 65.04,
+    "Desktop": 34.04,
+    "Tablet": 0.92
+   }
+  },
+  "BW": {
+   "os": {
+    "Windows": 84.3,
+    "OS X": 6.27,
+    "Linux": 5.09,
+    "macOS": 3.81,
+    "Chrome OS": 0.51,
+    "FreeBSD": 0.03
+   },
+   "platform": {
+    "Mobile": 56.8,
+    "Desktop": 42.04,
+    "Tablet": 1.16
+   }
+  },
+  "CF": {
+   "os": {
+    "Windows": 89.63,
+    "Linux": 7.16,
+    "OS X": 1.4,
+    "macOS": 1.24,
+    "Chrome OS": 0.56
+   },
+   "platform": {
+    "Mobile": 85.01,
+    "Desktop": 14.44,
+    "Tablet": 0.54
+   }
+  },
+  "CA": {
+   "os": {
+    "Windows": 65.05,
+    "OS X": 22.93,
+    "macOS": 5.89,
+    "Linux": 3.22,
+    "Chrome OS": 2.91,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 48.8,
+    "Desktop": 47.98,
+    "Tablet": 3.22
+   }
+  },
+  "CH": {
+   "os": {
+    "Windows": 70.66,
+    "OS X": 19.88,
+    "macOS": 5.69,
+    "Linux": 3.48,
+    "Chrome OS": 0.29,
+    "Other": 0
+   },
+   "platform": {
+    "Desktop": 52.24,
+    "Mobile": 45.86,
+    "Tablet": 1.9
+   }
+  },
+  "CL": {
+   "os": {
+    "Windows": 82.91,
+    "OS X": 9.12,
+    "macOS": 5.37,
+    "Linux": 2.26,
+    "Chrome OS": 0.34,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 58.77,
+    "Desktop": 40.63,
+    "Tablet": 0.6
+   }
+  },
+  "CN": {
+   "os": {
+    "Windows": 92.74,
+    "OS X": 4.98,
+    "macOS": 1.51,
+    "Linux": 0.76,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 50.49,
+    "Desktop": 48.37,
+    "Tablet": 1.14
+   }
+  },
+  "CI": {
+   "os": {
+    "Windows": 84.05,
+    "OS X": 7.34,
+    "macOS": 5.28,
+    "Linux": 2.74,
+    "Chrome OS": 0.53,
+    "FreeBSD": 0.05,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 73.76,
+    "Desktop": 25.02,
+    "Tablet": 1.22
+   }
+  },
+  "CM": {
+   "os": {
+    "Windows": 87.82,
+    "Linux": 4.68,
+    "OS X": 3.64,
+    "macOS": 3.01,
+    "Chrome OS": 0.85,
+    "Other": 0.01
+   },
+   "platform": {
+    "Mobile": 81.05,
+    "Desktop": 18.52,
+    "Tablet": 0.43
+   }
+  },
+  "CD": {
+   "os": {
+    "Windows": 82.84,
+    "OS X": 6.66,
+    "Linux": 5.45,
+    "macOS": 4.41,
+    "Chrome OS": 0.64,
+    "Other": 0.01
+   },
+   "platform": {
+    "Mobile": 82.88,
+    "Desktop": 16.7,
+    "Tablet": 0.42
+   }
+  },
+  "CG": {
+   "os": {
+    "Windows": 92.94,
+    "OS X": 2.34,
+    "Linux": 2.01,
+    "macOS": 1.68,
+    "Chrome OS": 1.02,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 66.22,
+    "Desktop": 32.67,
+    "Tablet": 1.1
+   }
+  },
+  "CO": {
+   "os": {
+    "Windows": 86.03,
+    "OS X": 6.61,
+    "macOS": 3.97,
+    "Linux": 3.01,
+    "Chrome OS": 0.38,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 65.15,
+    "Desktop": 34.37,
+    "Tablet": 0.48
+   }
+  },
+  "KM": {
+   "os": {
+    "Windows": 74.93,
+    "OS X": 15.35,
+    "macOS": 4.69,
+    "Linux": 4.53,
+    "Chrome OS": 0.49,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 80.84,
+    "Desktop": 18.53,
+    "Tablet": 0.63
+   }
+  },
+  "CV": {
+   "os": {
+    "Windows": 83,
+    "OS X": 8.58,
+    "macOS": 3.31,
+    "Linux": 2.97,
+    "Chrome OS": 2.15
+   },
+   "platform": {
+    "Mobile": 65.53,
+    "Desktop": 32.63,
+    "Tablet": 1.85
+   }
+  },
+  "CR": {
+   "os": {
+    "Windows": 79.55,
+    "OS X": 10.86,
+    "macOS": 6.46,
+    "Linux": 2.3,
+    "Chrome OS": 0.83,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 53.7,
+    "Desktop": 45.15,
+    "Tablet": 1.15
+   }
+  },
+  "CU": {
+   "os": {
+    "Windows": 88.56,
+    "Linux": 8.45,
+    "OS X": 1.77,
+    "macOS": 0.73,
+    "Chrome OS": 0.51,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 71.97,
+    "Desktop": 27.12,
+    "Tablet": 0.91
+   }
+  },
+  "CW": {
+   "os": {
+    "Windows": 73.15,
+    "OS X": 16.72,
+    "macOS": 6.9,
+    "Linux": 2.03,
+    "Chrome OS": 1.21
+   },
+   "platform": {
+    "Mobile": 63.87,
+    "Desktop": 32.32,
+    "Tablet": 3.81
+   }
+  },
+  "KY": {
+   "os": {
+    "Windows": 69.17,
+    "OS X": 21.1,
+    "macOS": 7.77,
+    "Chrome OS": 1.06,
+    "Linux": 0.9,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 49.55,
+    "Desktop": 47.95,
+    "Tablet": 2.49
+   }
+  },
+  "CY": {
+   "os": {
+    "Windows": 83.99,
+    "OS X": 8.5,
+    "macOS": 3.85,
+    "Linux": 3.51,
+    "Chrome OS": 0.15,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 52.87,
+    "Desktop": 45.8,
+    "Tablet": 1.33
+   }
+  },
+  "CZ": {
+   "os": {
+    "Windows": 85.87,
+    "OS X": 8.43,
+    "Linux": 3.14,
+    "macOS": 2.34,
+    "Chrome OS": 0.22,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 50.57,
+    "Desktop": 47.76,
+    "Tablet": 1.67
+   }
+  },
+  "DE": {
+   "os": {
+    "Windows": 73.65,
+    "OS X": 13.07,
+    "macOS": 6.85,
+    "Linux": 5.03,
+    "Chrome OS": 1.39,
+    "Other": 0
+   },
+   "platform": {
+    "Desktop": 55.46,
+    "Mobile": 42.64,
+    "Tablet": 1.91
+   }
+  },
+  "DJ": {
+   "os": {
+    "Windows": 87.54,
+    "OS X": 6.12,
+    "Linux": 4.2,
+    "macOS": 1.85,
+    "Chrome OS": 0.3,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 80.61,
+    "Desktop": 18.39,
+    "Tablet": 1
+   }
+  },
+  "DM": {
+   "os": {
+    "Windows": 65.91,
+    "OS X": 13.85,
+    "macOS": 11.75,
+    "Chrome OS": 5.96,
+    "Linux": 2.52
+   },
+   "platform": {
+    "Mobile": 50.73,
+    "Desktop": 45.28,
+    "Tablet": 3.99
+   }
+  },
+  "DK": {
+   "os": {
+    "Windows": 69.08,
+    "OS X": 16.62,
+    "macOS": 9.19,
+    "Chrome OS": 3.51,
+    "Linux": 1.59,
+    "Other": 0
+   },
+   "platform": {
+    "Desktop": 61.32,
+    "Mobile": 36.69,
+    "Tablet": 1.99
+   }
+  },
+  "DO": {
+   "os": {
+    "Windows": 79.76,
+    "OS X": 12.17,
+    "macOS": 5.3,
+    "Linux": 1.95,
+    "Chrome OS": 0.82,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 62.54,
+    "Desktop": 35.76,
+    "Tablet": 1.71
+   }
+  },
+  "DZ": {
+   "os": {
+    "Windows": 89.52,
+    "OS X": 4.99,
+    "Linux": 3.4,
+    "macOS": 1.89,
+    "Chrome OS": 0.21,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 65.58,
+    "Desktop": 33.2,
+    "Tablet": 1.23
+   }
+  },
+  "EC": {
+   "os": {
+    "Windows": 85.52,
+    "OS X": 8.78,
+    "macOS": 2.8,
+    "Linux": 2.67,
+    "Chrome OS": 0.23,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 54.45,
+    "Desktop": 45.06,
+    "Tablet": 0.49
+   }
+  },
+  "EG": {
+   "os": {
+    "Windows": 89.7,
+    "Linux": 4.01,
+    "OS X": 3.56,
+    "macOS": 2.61,
+    "Chrome OS": 0.11,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 73.31,
+    "Desktop": 23.99,
+    "Tablet": 2.7
+   }
+  },
+  "ER": {
+   "os": {
+    "Windows": 97.93,
+    "OS X": 0.77,
+    "Linux": 0.6,
+    "macOS": 0.59,
+    "Chrome OS": 0.1
+   },
+   "platform": {
+    "Desktop": 75.32,
+    "Mobile": 23.02,
+    "Tablet": 1.66
+   }
+  },
+  "ES": {
+   "os": {
+    "Windows": 79.05,
+    "OS X": 10.73,
+    "macOS": 4.05,
+    "Linux": 3.86,
+    "Chrome OS": 2.31,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 59.73,
+    "Desktop": 38.48,
+    "Tablet": 1.79
+   }
+  },
+  "EE": {
+   "os": {
+    "Windows": 83.93,
+    "OS X": 8.43,
+    "macOS": 5.09,
+    "Linux": 2.22,
+    "Chrome OS": 0.33,
+    "Other": 0
+   },
+   "platform": {
+    "Desktop": 74.62,
+    "Mobile": 24.56,
+    "Tablet": 0.82
+   }
+  },
+  "ET": {
+   "os": {
+    "Windows": 89.02,
+    "Linux": 4.95,
+    "macOS": 2.59,
+    "OS X": 2.37,
+    "Chrome OS": 1.07,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 72.12,
+    "Desktop": 26.41,
+    "Tablet": 1.46
+   }
+  },
+  "FI": {
+   "os": {
+    "Windows": 74.34,
+    "Linux": 14.93,
+    "OS X": 6.27,
+    "Chrome OS": 2.27,
+    "macOS": 2.19,
+    "Other": 0
+   },
+   "platform": {
+    "Desktop": 61.73,
+    "Mobile": 37.21,
+    "Tablet": 1.06
+   }
+  },
+  "FJ": {
+   "os": {
+    "Windows": 77.56,
+    "OS X": 13.28,
+    "macOS": 4.65,
+    "Linux": 3.7,
+    "Chrome OS": 0.81
+   },
+   "platform": {
+    "Mobile": 64.97,
+    "Desktop": 32.7,
+    "Tablet": 2.32
+   }
+  },
+  "FR": {
+   "os": {
+    "Windows": 76.24,
+    "OS X": 12.92,
+    "macOS": 5.08,
+    "Linux": 5.03,
+    "Chrome OS": 0.73,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 57.1,
+    "Desktop": 40.58,
+    "Tablet": 2.32
+   }
+  },
+  "FO": {
+   "os": {
+    "Windows": 50.18,
+    "OS X": 42.45,
+    "Chrome OS": 3.97,
+    "macOS": 2.57,
+    "Linux": 0.82
+   },
+   "platform": {
+    "Mobile": 57.4,
+    "Desktop": 41.16,
+    "Tablet": 1.44
+   }
+  },
+  "FM": {
+   "os": {
+    "Windows": 81.57,
+    "OS X": 12.04,
+    "Chrome OS": 2.69,
+    "macOS": 2.05,
+    "Linux": 1.65
+   },
+   "platform": {
+    "Mobile": 55.13,
+    "Desktop": 40.15,
+    "Tablet": 4.71
+   }
+  },
+  "GA": {
+   "os": {
+    "Windows": 86.13,
+    "OS X": 5.59,
+    "macOS": 5.03,
+    "Linux": 2.68,
+    "Chrome OS": 0.57,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 72.62,
+    "Desktop": 25.83,
+    "Tablet": 1.55
+   }
+  },
+  "GB": {
+   "os": {
+    "Windows": 67.89,
+    "OS X": 21,
+    "macOS": 6.61,
+    "Linux": 2.28,
+    "Chrome OS": 2.22,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 54.32,
+    "Desktop": 41.02,
+    "Tablet": 4.66
+   }
+  },
+  "GE": {
+   "os": {
+    "Windows": 82.89,
+    "Linux": 6.22,
+    "OS X": 6.12,
+    "macOS": 4.41,
+    "Chrome OS": 0.33,
+    "FreeBSD": 0.03,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 51.59,
+    "Desktop": 45.07,
+    "Tablet": 3.35
+   }
+  },
+  "GH": {
+   "os": {
+    "Windows": 84.61,
+    "OS X": 6.4,
+    "macOS": 3.95,
+    "Chrome OS": 2.58,
+    "Linux": 2.45,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 69.96,
+    "Desktop": 29.09,
+    "Tablet": 0.95
+   }
+  },
+  "GI": {
+   "os": {
+    "Windows": 75.42,
+    "OS X": 15.87,
+    "macOS": 6.25,
+    "Linux": 2.16,
+    "Chrome OS": 0.3
+   },
+   "platform": {
+    "Mobile": 57.32,
+    "Desktop": 40.97,
+    "Tablet": 1.71
+   }
+  },
+  "GN": {
+   "os": {
+    "Windows": 83.04,
+    "OS X": 7.1,
+    "Linux": 5.33,
+    "macOS": 3.72,
+    "Chrome OS": 0.79,
+    "Other": 0.01
+   },
+   "platform": {
+    "Mobile": 86.13,
+    "Desktop": 12.81,
+    "Tablet": 1.06
+   }
+  },
+  "GM": {
+   "os": {
+    "Windows": 78.11,
+    "OS X": 11.23,
+    "macOS": 3.71,
+    "Chrome OS": 3.5,
+    "Linux": 3.44,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 83.89,
+    "Desktop": 14.49,
+    "Tablet": 1.62
+   }
+  },
+  "GW": {
+   "os": {
+    "Windows": 93.03,
+    "Linux": 2.49,
+    "OS X": 2.35,
+    "Chrome OS": 1.24,
+    "macOS": 0.89,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 80.06,
+    "Desktop": 19.27,
+    "Tablet": 0.67
+   }
+  },
+  "GQ": {
+   "os": {
+    "Windows": 98,
+    "OS X": 1.03,
+    "macOS": 0.43,
+    "Linux": 0.42,
+    "Chrome OS": 0.11,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 64.74,
+    "Desktop": 34.57,
+    "Tablet": 0.69
+   }
+  },
+  "GR": {
+   "os": {
+    "Windows": 85.97,
+    "Linux": 6.14,
+    "OS X": 5.71,
+    "macOS": 1.47,
+    "FreeBSD": 0.39,
+    "Chrome OS": 0.33,
+    "Other": 0
+   },
+   "platform": {
+    "Desktop": 57.93,
+    "Mobile": 40.36,
+    "Tablet": 1.71
+   }
+  },
+  "GD": {
+   "os": {
+    "Windows": 64.73,
+    "OS X": 20.36,
+    "macOS": 11.3,
+    "Chrome OS": 1.81,
+    "Linux": 1.79,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 49.72,
+    "Desktop": 47.64,
+    "Tablet": 2.64
+   }
+  },
+  "GL": {
+   "os": {
+    "Windows": 65.08,
+    "OS X": 22.48,
+    "macOS": 7.8,
+    "Linux": 4.29,
+    "Chrome OS": 0.34,
+    "Other": 0.01
+   },
+   "platform": {
+    "Mobile": 54.93,
+    "Desktop": 42.82,
+    "Tablet": 2.25
+   }
+  },
+  "GT": {
+   "os": {
+    "Windows": 83.11,
+    "OS X": 8.51,
+    "macOS": 4.83,
+    "Linux": 3.15,
+    "Chrome OS": 0.4,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 65.85,
+    "Desktop": 33.3,
+    "Tablet": 0.85
+   }
+  },
+  "GU": {
+   "os": {
+    "Windows": 66.16,
+    "OS X": 25.03,
+    "macOS": 5.71,
+    "Linux": 1.7,
+    "Chrome OS": 1.4
+   },
+   "platform": {
+    "Mobile": 54.48,
+    "Desktop": 43.26,
+    "Tablet": 2.26
+   }
+  },
+  "GY": {
+   "os": {
+    "Windows": 75.29,
+    "OS X": 12.81,
+    "macOS": 8.44,
+    "Linux": 1.8,
+    "Chrome OS": 1.67,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 59.39,
+    "Desktop": 38.07,
+    "Tablet": 2.53
+   }
+  },
+  "HK": {
+   "os": {
+    "Windows": 79.25,
+    "OS X": 13.15,
+    "macOS": 4.79,
+    "Linux": 2.78,
+    "Chrome OS": 0.03,
+    "Other": 0
+   },
+   "platform": {
+    "Desktop": 50.95,
+    "Mobile": 46.31,
+    "Tablet": 2.74
+   }
+  },
+  "HN": {
+   "os": {
+    "Windows": 80.6,
+    "OS X": 8.44,
+    "macOS": 5.96,
+    "Linux": 3.4,
+    "Chrome OS": 1.6,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 64.57,
+    "Desktop": 33.96,
+    "Tablet": 1.48
+   }
+  },
+  "HR": {
+   "os": {
+    "Windows": 84.27,
+    "OS X": 6.25,
+    "macOS": 5.29,
+    "Linux": 3.91,
+    "Chrome OS": 0.27,
+    "Other": 0.01
+   },
+   "platform": {
+    "Mobile": 52.03,
+    "Desktop": 46.27,
+    "Tablet": 1.7
+   }
+  },
+  "HT": {
+   "os": {
+    "Windows": 73.83,
+    "OS X": 9.71,
+    "Linux": 6.65,
+    "Chrome OS": 6.08,
+    "macOS": 3.74,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 84,
+    "Desktop": 14.07,
+    "Tablet": 1.93
+   }
+  },
+  "HU": {
+   "os": {
+    "Windows": 88.23,
+    "OS X": 5.37,
+    "Linux": 4.25,
+    "macOS": 1.97,
+    "Chrome OS": 0.18,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 66.55,
+    "Desktop": 31.41,
+    "Tablet": 2.04
+   }
+  },
+  "ID": {
+   "os": {
+    "Windows": 88.19,
+    "OS X": 6.08,
+    "Linux": 3.8,
+    "macOS": 1.69,
+    "Chrome OS": 0.24,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 61.51,
+    "Desktop": 38,
+    "Tablet": 0.49
+   }
+  },
+  "IM": {
+   "os": {
+    "Windows": 59.45,
+    "OS X": 32.17,
+    "macOS": 3.73,
+    "Linux": 3.26,
+    "Chrome OS": 1.39,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 51.84,
+    "Desktop": 41.77,
+    "Tablet": 6.39
+   }
+  },
+  "IN": {
+   "os": {
+    "Windows": 80.86,
+    "Linux": 11.97,
+    "OS X": 4.19,
+    "macOS": 2.52,
+    "Chrome OS": 0.46,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 77.91,
+    "Desktop": 21.55,
+    "Tablet": 0.54
+   }
+  },
+  "IE": {
+   "os": {
+    "Windows": 77.25,
+    "OS X": 14.56,
+    "macOS": 3.67,
+    "Linux": 2.96,
+    "Chrome OS": 1.56,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 63.72,
+    "Desktop": 34.42,
+    "Tablet": 1.86
+   }
+  },
+  "IR": {
+   "os": {
+    "Windows": 95.45,
+    "Linux": 3.63,
+    "OS X": 0.64,
+    "macOS": 0.25,
+    "Chrome OS": 0.02,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 71.58,
+    "Desktop": 28.07,
+    "Tablet": 0.35
+   }
+  },
+  "IQ": {
+   "os": {
+    "Windows": 71.89,
+    "Linux": 13.3,
+    "OS X": 9.36,
+    "macOS": 4.68,
+    "Chrome OS": 0.76,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 75.51,
+    "Desktop": 22.93,
+    "Tablet": 1.56
+   }
+  },
+  "IS": {
+   "os": {
+    "Windows": 63.4,
+    "OS X": 19.49,
+    "macOS": 10.21,
+    "Linux": 4.06,
+    "Chrome OS": 2.84,
+    "Other": 0
+   },
+   "platform": {
+    "Desktop": 59.48,
+    "Mobile": 39.26,
+    "Tablet": 1.26
+   }
+  },
+  "IL": {
+   "os": {
+    "Windows": 83.79,
+    "OS X": 8,
+    "Linux": 4.68,
+    "macOS": 3.39,
+    "Chrome OS": 0.14,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 63.75,
+    "Desktop": 34.53,
+    "Tablet": 1.72
+   }
+  },
+  "IT": {
+   "os": {
+    "Windows": 75.91,
+    "OS X": 13.39,
+    "macOS": 5.72,
+    "Linux": 4.29,
+    "Chrome OS": 0.68,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 53.27,
+    "Desktop": 45.13,
+    "Tablet": 1.6
+   }
+  },
+  "JM": {
+   "os": {
+    "Windows": 68.91,
+    "OS X": 14.74,
+    "macOS": 11.06,
+    "Linux": 3.04,
+    "Chrome OS": 2.25,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 54.99,
+    "Desktop": 41.97,
+    "Tablet": 3.04
+   }
+  },
+  "JO": {
+   "os": {
+    "Windows": 86.33,
+    "OS X": 5.69,
+    "macOS": 3.96,
+    "Linux": 3.85,
+    "Chrome OS": 0.16,
+    "Other": 0.01
+   },
+   "platform": {
+    "Mobile": 79.61,
+    "Desktop": 19.79,
+    "Tablet": 0.6
+   }
+  },
+  "JP": {
+   "os": {
+    "Windows": 79.85,
+    "OS X": 12,
+    "macOS": 5.01,
+    "Linux": 2.43,
+    "Chrome OS": 0.71,
+    "Other": 0
+   },
+   "platform": {
+    "Desktop": 51.47,
+    "Mobile": 46.24,
+    "Tablet": 2.29
+   }
+  },
+  "KZ": {
+   "os": {
+    "Windows": 84.74,
+    "OS X": 8.13,
+    "macOS": 4.31,
+    "Linux": 2.66,
+    "Chrome OS": 0.16,
+    "Other": 0
+   },
+   "platform": {
+    "Desktop": 51.42,
+    "Mobile": 47.68,
+    "Tablet": 0.9
+   }
+  },
+  "KE": {
+   "os": {
+    "Windows": 85.01,
+    "macOS": 5.51,
+    "OS X": 5.06,
+    "Linux": 3.68,
+    "Chrome OS": 0.74,
+    "Other": 0.01
+   },
+   "platform": {
+    "Mobile": 60.57,
+    "Desktop": 38.6,
+    "Tablet": 0.83
+   }
+  },
+  "KG": {
+   "os": {
+    "Windows": 57.02,
+    "OS X": 36.84,
+    "macOS": 3.66,
+    "Linux": 2.4,
+    "Chrome OS": 0.08,
+    "Other": 0
+   },
+   "platform": {
+    "Desktop": 60.18,
+    "Mobile": 38.97,
+    "Tablet": 0.84
+   }
+  },
+  "KH": {
+   "os": {
+    "Windows": 91.52,
+    "OS X": 4.64,
+    "macOS": 2.4,
+    "Linux": 1.32,
+    "Chrome OS": 0.11,
+    "Other": 0
+   },
+   "platform": {
+    "Desktop": 51.14,
+    "Mobile": 48.13,
+    "Tablet": 0.73
+   }
+  },
+  "KI": {
+   "os": {
+    "Windows": 90.56,
+    "OS X": 4.11,
+    "Linux": 2.58,
+    "Chrome OS": 1.61,
+    "macOS": 1.14
+   },
+   "platform": {
+    "Mobile": 56.2,
+    "Desktop": 39.75,
+    "Tablet": 4.05
+   }
+  },
+  "KN": {
+   "os": {
+    "Windows": 66.17,
+    "OS X": 20.89,
+    "macOS": 10.06,
+    "Linux": 1.85,
+    "Chrome OS": 1.03,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 52.88,
+    "Desktop": 42.66,
+    "Tablet": 4.46
+   }
+  },
+  "KR": {
+   "os": {
+    "Windows": 92.06,
+    "OS X": 3.72,
+    "macOS": 2.89,
+    "Linux": 1.23,
+    "Chrome OS": 0.1,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 56.96,
+    "Desktop": 42.29,
+    "Tablet": 0.75
+   }
+  },
+  "KW": {
+   "os": {
+    "Windows": 79.84,
+    "OS X": 12.44,
+    "macOS": 3.69,
+    "Linux": 2.96,
+    "Chrome OS": 1.06,
+    "Other": 0.01
+   },
+   "platform": {
+    "Mobile": 72.94,
+    "Desktop": 26.21,
+    "Tablet": 0.85
+   }
+  },
+  "LA": {
+   "os": {
+    "Windows": 78.98,
+    "OS X": 14.61,
+    "Linux": 4.1,
+    "macOS": 2.27,
+    "Chrome OS": 0.04
+   },
+   "platform": {
+    "Mobile": 66.84,
+    "Desktop": 32.34,
+    "Tablet": 0.82
+   }
+  },
+  "LB": {
+   "os": {
+    "Windows": 81.46,
+    "OS X": 9.29,
+    "macOS": 6.52,
+    "Linux": 2.51,
+    "Chrome OS": 0.22,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 63.23,
+    "Desktop": 35.67,
+    "Tablet": 1.1
+   }
+  },
+  "LR": {
+   "os": {
+    "Windows": 85.48,
+    "OS X": 6.18,
+    "Linux": 2.98,
+    "Chrome OS": 2.72,
+    "macOS": 2.64,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 75.27,
+    "Desktop": 24.13,
+    "Tablet": 0.61
+   }
+  },
+  "LY": {
+   "os": {
+    "Windows": 84.28,
+    "OS X": 5.86,
+    "Linux": 5.25,
+    "macOS": 3.88,
+    "Chrome OS": 0.72,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 80.89,
+    "Desktop": 17.98,
+    "Tablet": 1.13
+   }
+  },
+  "LC": {
+   "os": {
+    "Windows": 66.58,
+    "OS X": 13.24,
+    "macOS": 9.36,
+    "Chrome OS": 9.02,
+    "Linux": 1.8,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 58.31,
+    "Desktop": 39.14,
+    "Tablet": 2.55
+   }
+  },
+  "LI": {
+   "os": {
+    "Windows": 86.12,
+    "OS X": 7.93,
+    "macOS": 4.12,
+    "Linux": 1.8,
+    "Chrome OS": 0.04,
+    "Other": 0
+   },
+   "platform": {
+    "Desktop": 67.42,
+    "Mobile": 31.31,
+    "Tablet": 1.27
+   }
+  },
+  "LK": {
+   "os": {
+    "Windows": 97.14,
+    "OS X": 1.14,
+    "macOS": 0.88,
+    "Linux": 0.71,
+    "Chrome OS": 0.14,
+    "Other": 0
+   },
+   "platform": {
+    "Desktop": 67.32,
+    "Mobile": 32.26,
+    "Tablet": 0.42
+   }
+  },
+  "LS": {
+   "os": {
+    "Windows": 89.96,
+    "Linux": 3.8,
+    "OS X": 3.3,
+    "macOS": 1.93,
+    "Chrome OS": 1.01,
+    "Other": 0.01
+   },
+   "platform": {
+    "Mobile": 66.36,
+    "Desktop": 32.83,
+    "Tablet": 0.81
+   }
+  },
+  "LT": {
+   "os": {
+    "Windows": 86.96,
+    "OS X": 6.2,
+    "macOS": 3.46,
+    "Linux": 3.01,
+    "Chrome OS": 0.37,
+    "Other": 0
+   },
+   "platform": {
+    "Desktop": 58.86,
+    "Mobile": 40.21,
+    "Tablet": 0.94
+   }
+  },
+  "LU": {
+   "os": {
+    "Windows": 54.51,
+    "OS X": 35.41,
+    "Linux": 5.68,
+    "macOS": 4.08,
+    "Chrome OS": 0.31,
+    "Other": 0.01
+   },
+   "platform": {
+    "Desktop": 56.98,
+    "Mobile": 41.52,
+    "Tablet": 1.5
+   }
+  },
+  "LV": {
+   "os": {
+    "Windows": 84.96,
+    "OS X": 7.16,
+    "Linux": 3.81,
+    "macOS": 3.69,
+    "Chrome OS": 0.39,
+    "Other": 0
+   },
+   "platform": {
+    "Desktop": 58.48,
+    "Mobile": 40.27,
+    "Tablet": 1.25
+   }
+  },
+  "MO": {
+   "os": {
+    "Windows": 71.92,
+    "OS X": 21.15,
+    "Linux": 3.43,
+    "macOS": 3.39,
+    "Chrome OS": 0.11,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 60.64,
+    "Desktop": 36.15,
+    "Tablet": 3.21
+   }
+  },
+  "MF": {
+   "os": {
+    "OS X": 48.07,
+    "Windows": 44,
+    "macOS": 5.46,
+    "Linux": 1.64,
+    "Chrome OS": 0.84,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 64.53,
+    "Desktop": 33.32,
+    "Tablet": 2.14
+   }
+  },
+  "MA": {
+   "os": {
+    "Windows": 84.86,
+    "macOS": 6.39,
+    "OS X": 5.57,
+    "Linux": 2.94,
+    "Chrome OS": 0.24,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 52.84,
+    "Desktop": 46.05,
+    "Tablet": 1.11
+   }
+  },
+  "MC": {
+   "os": {
+    "Windows": 67.66,
+    "OS X": 20.67,
+    "macOS": 7.56,
+    "Linux": 3.96,
+    "Chrome OS": 0.15,
+    "Other": 0
+   },
+   "platform": {
+    "Desktop": 64.09,
+    "Mobile": 33.92,
+    "Tablet": 1.98
+   }
+  },
+  "MD": {
+   "os": {
+    "Windows": 85.64,
+    "OS X": 6.37,
+    "macOS": 4.77,
+    "Linux": 3.15,
+    "Chrome OS": 0.07,
+    "Other": 0
+   },
+   "platform": {
+    "Desktop": 49.57,
+    "Mobile": 49.5,
+    "Tablet": 0.93
+   }
+  },
+  "MG": {
+   "os": {
+    "Windows": 89.78,
+    "Linux": 4.3,
+    "OS X": 3.28,
+    "macOS": 2.46,
+    "Chrome OS": 0.18,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 62.39,
+    "Desktop": 36.34,
+    "Tablet": 1.27
+   }
+  },
+  "MV": {
+   "os": {
+    "Windows": 82.21,
+    "OS X": 8.79,
+    "Linux": 5.35,
+    "macOS": 3.57,
+    "Chrome OS": 0.07,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 73.41,
+    "Desktop": 25.93,
+    "Tablet": 0.66
+   }
+  },
+  "MX": {
+   "os": {
+    "Windows": 81.09,
+    "OS X": 9.13,
+    "macOS": 5.94,
+    "Linux": 3.09,
+    "Chrome OS": 0.74,
+    "Other": 0.01
+   },
+   "platform": {
+    "Mobile": 71.55,
+    "Desktop": 27.55,
+    "Tablet": 0.89
+   }
+  },
+  "MH": {
+   "os": {
+    "Windows": 74.26,
+    "OS X": 15.69,
+    "macOS": 8.02,
+    "Linux": 1.32,
+    "Chrome OS": 0.7
+   },
+   "platform": {
+    "Desktop": 56.97,
+    "Mobile": 41.67,
+    "Tablet": 1.35
+   }
+  },
+  "MK": {
+   "os": {
+    "Windows": 89.91,
+    "OS X": 4.09,
+    "Linux": 3.41,
+    "macOS": 2.32,
+    "Chrome OS": 0.28,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 70.06,
+    "Desktop": 29.13,
+    "Tablet": 0.82
+   }
+  },
+  "ML": {
+   "os": {
+    "Windows": 87.47,
+    "OS X": 6.11,
+    "macOS": 3.47,
+    "Linux": 2.54,
+    "Chrome OS": 0.41,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 83.19,
+    "Desktop": 16.01,
+    "Tablet": 0.8
+   }
+  },
+  "MT": {
+   "os": {
+    "Windows": 80.93,
+    "OS X": 9.86,
+    "macOS": 5.84,
+    "Linux": 2.84,
+    "Chrome OS": 0.53,
+    "Other": 0
+   },
+   "platform": {
+    "Desktop": 50.16,
+    "Mobile": 48.03,
+    "Tablet": 1.8
+   }
+  },
+  "MM": {
+   "os": {
+    "Windows": 84.87,
+    "OS X": 6.93,
+    "Linux": 5.61,
+    "macOS": 2.42,
+    "Chrome OS": 0.16,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 75.4,
+    "Desktop": 23.75,
+    "Tablet": 0.85
+   }
+  },
+  "ME": {
+   "os": {
+    "Windows": 82.62,
+    "Linux": 7.31,
+    "OS X": 6.22,
+    "macOS": 3.39,
+    "Chrome OS": 0.46,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 68.06,
+    "Desktop": 30.08,
+    "Tablet": 1.86
+   }
+  },
+  "MN": {
+   "os": {
+    "Windows": 84.48,
+    "OS X": 8.75,
+    "macOS": 4.75,
+    "Linux": 1.43,
+    "Chrome OS": 0.59,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 49.6,
+    "Desktop": 49.45,
+    "Tablet": 0.95
+   }
+  },
+  "MP": {
+   "os": {
+    "Windows": 82.38,
+    "OS X": 8.95,
+    "macOS": 4.13,
+    "Chrome OS": 2.87,
+    "Linux": 1.67
+   },
+   "platform": {
+    "Mobile": 52.72,
+    "Desktop": 45.16,
+    "Tablet": 2.12
+   }
+  },
+  "MZ": {
+   "os": {
+    "Windows": 91.62,
+    "OS X": 3.44,
+    "Linux": 2.69,
+    "macOS": 1.89,
+    "Chrome OS": 0.35,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 77.19,
+    "Desktop": 22,
+    "Tablet": 0.81
+   }
+  },
+  "MR": {
+   "os": {
+    "Windows": 85.29,
+    "OS X": 6.49,
+    "Linux": 4.91,
+    "macOS": 2.55,
+    "Chrome OS": 0.76,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 85.33,
+    "Desktop": 13.91,
+    "Tablet": 0.77
+   }
+  },
+  "MU": {
+   "os": {
+    "Windows": 81.03,
+    "OS X": 9.35,
+    "macOS": 5.72,
+    "Linux": 3.7,
+    "Chrome OS": 0.19,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 69.96,
+    "Desktop": 28.4,
+    "Tablet": 1.64
+   }
+  },
+  "MW": {
+   "os": {
+    "Windows": 88.84,
+    "Linux": 4.4,
+    "OS X": 3.3,
+    "macOS": 2.83,
+    "Chrome OS": 0.63,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 71.4,
+    "Desktop": 27.09,
+    "Tablet": 1.51
+   }
+  },
+  "MY": {
+   "os": {
+    "Windows": 79.14,
+    "OS X": 8.61,
+    "Chrome OS": 6.66,
+    "Linux": 3.45,
+    "macOS": 2.13,
+    "Other": 0
+   },
+   "platform": {
+    "Desktop": 49.66,
+    "Mobile": 49.05,
+    "Tablet": 1.28
+   }
+  },
+  "NA": {
+   "os": {
+    "Windows": 88.13,
+    "OS X": 7.35,
+    "Linux": 2.24,
+    "macOS": 2.04,
+    "Chrome OS": 0.23,
+    "FreeBSD": 0.02,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 63.34,
+    "Desktop": 35.52,
+    "Tablet": 1.14
+   }
+  },
+  "NC": {
+   "os": {
+    "Windows": 75.93,
+    "OS X": 14.86,
+    "macOS": 6.19,
+    "Linux": 2.81,
+    "Chrome OS": 0.2,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 74.26,
+    "Desktop": 22.33,
+    "Tablet": 3.41
+   }
+  },
+  "NE": {
+   "os": {
+    "Windows": 85.17,
+    "macOS": 5.93,
+    "OS X": 4.33,
+    "Linux": 4.3,
+    "Chrome OS": 0.26,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 82.93,
+    "Desktop": 16.7,
+    "Tablet": 0.37
+   }
+  },
+  "NG": {
+   "os": {
+    "Windows": 81.86,
+    "Linux": 8.5,
+    "OS X": 5.24,
+    "macOS": 3.52,
+    "Chrome OS": 0.88,
+    "Other": 0.01
+   },
+   "platform": {
+    "Mobile": 78.21,
+    "Desktop": 21.35,
+    "Tablet": 0.44
+   }
+  },
+  "NI": {
+   "os": {
+    "Windows": 83.87,
+    "OS X": 6.98,
+    "macOS": 5.71,
+    "Linux": 2.97,
+    "Chrome OS": 0.46,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 70.49,
+    "Desktop": 28.63,
+    "Tablet": 0.87
+   }
+  },
+  "NL": {
+   "os": {
+    "Windows": 72.91,
+    "OS X": 13,
+    "macOS": 8.36,
+    "Linux": 3.76,
+    "Chrome OS": 1.96,
+    "Other": 0.01
+   },
+   "platform": {
+    "Mobile": 49.23,
+    "Desktop": 48.74,
+    "Tablet": 2.03
+   }
+  },
+  "NO": {
+   "os": {
+    "Windows": 62.71,
+    "Linux": 17.87,
+    "OS X": 12.7,
+    "macOS": 4.86,
+    "Chrome OS": 1.86,
+    "Other": 0
+   },
+   "platform": {
+    "Desktop": 50.86,
+    "Mobile": 47.38,
+    "Tablet": 1.76
+   }
+  },
+  "NP": {
+   "os": {
+    "Windows": 88.48,
+    "OS X": 4.78,
+    "macOS": 3.61,
+    "Linux": 2.87,
+    "Chrome OS": 0.26,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 73.74,
+    "Desktop": 25.83,
+    "Tablet": 0.43
+   }
+  },
+  "NR": {
+   "os": {
+    "Windows": 74.95,
+    "OS X": 16.78,
+    "macOS": 4.59,
+    "Linux": 3.15,
+    "Chrome OS": 0.54
+   },
+   "platform": {
+    "Mobile": 77.47,
+    "Desktop": 21.13,
+    "Tablet": 1.4
+   }
+  },
+  "NZ": {
+   "os": {
+    "Windows": 66.69,
+    "OS X": 20.38,
+    "macOS": 7.44,
+    "Chrome OS": 3.05,
+    "Linux": 2.43,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 52.83,
+    "Desktop": 44.45,
+    "Tablet": 2.72
+   }
+  },
+  "OM": {
+   "os": {
+    "Windows": 83.91,
+    "OS X": 6.06,
+    "Linux": 4.18,
+    "macOS": 3.18,
+    "Chrome OS": 2.68,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 69.3,
+    "Desktop": 28.75,
+    "Tablet": 1.95
+   }
+  },
+  "PK": {
+   "os": {
+    "Windows": 89.98,
+    "OS X": 3.73,
+    "Linux": 2.54,
+    "macOS": 2.49,
+    "Chrome OS": 1.27,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 67.72,
+    "Desktop": 31.56,
+    "Tablet": 0.72
+   }
+  },
+  "PA": {
+   "os": {
+    "Windows": 67.19,
+    "OS X": 24.4,
+    "macOS": 5.09,
+    "Linux": 2.97,
+    "Chrome OS": 0.33,
+    "Other": 0.01
+   },
+   "platform": {
+    "Mobile": 51.66,
+    "Desktop": 47.26,
+    "Tablet": 1.08
+   }
+  },
+  "PE": {
+   "os": {
+    "Windows": 89.54,
+    "OS X": 5.72,
+    "Linux": 2.43,
+    "macOS": 2.03,
+    "Chrome OS": 0.28,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 52.75,
+    "Desktop": 46.64,
+    "Tablet": 0.61
+   }
+  },
+  "PH": {
+   "os": {
+    "Windows": 81.67,
+    "OS X": 7.9,
+    "Linux": 4.38,
+    "Chrome OS": 3.42,
+    "macOS": 2.63,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 78.1,
+    "Desktop": 20.76,
+    "Tablet": 1.14
+   }
+  },
+  "PW": {
+   "os": {
+    "Windows": 63.85,
+    "OS X": 16.63,
+    "Linux": 7.9,
+    "macOS": 5.83,
+    "Chrome OS": 5.79
+   },
+   "platform": {
+    "Mobile": 69.77,
+    "Desktop": 28.86,
+    "Tablet": 1.37
+   }
+  },
+  "PG": {
+   "os": {
+    "Windows": 90.04,
+    "OS X": 4.62,
+    "Linux": 3.66,
+    "macOS": 1.52,
+    "Chrome OS": 0.16
+   },
+   "platform": {
+    "Mobile": 66.15,
+    "Desktop": 32.59,
+    "Tablet": 1.26
+   }
+  },
+  "PL": {
+   "os": {
+    "Windows": 89.27,
+    "OS X": 4.86,
+    "Linux": 3.19,
+    "macOS": 2.48,
+    "Chrome OS": 0.21,
+    "Other": 0
+   },
+   "platform": {
+    "Desktop": 50.7,
+    "Mobile": 48.8,
+    "Tablet": 0.51
+   }
+  },
+  "PR": {
+   "os": {
+    "Windows": 69.89,
+    "OS X": 19.62,
+    "macOS": 6.14,
+    "Linux": 2.27,
+    "Chrome OS": 2.09,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 61.33,
+    "Desktop": 36.4,
+    "Tablet": 2.26
+   }
+  },
+  "KP": {
+   "os": {
+    "Windows": 96.5,
+    "OS X": 2.52,
+    "Linux": 0.88,
+    "macOS": 0.11
+   },
+   "platform": {
+    "Desktop": 65.77,
+    "Mobile": 33.22,
+    "Tablet": 1.01
+   }
+  },
+  "PT": {
+   "os": {
+    "Windows": 85.51,
+    "OS X": 7.7,
+    "macOS": 3.75,
+    "Linux": 2.13,
+    "Chrome OS": 0.91,
+    "Other": 0
+   },
+   "platform": {
+    "Desktop": 59.48,
+    "Mobile": 39.29,
+    "Tablet": 1.23
+   }
+  },
+  "PY": {
+   "os": {
+    "Windows": 87.41,
+    "OS X": 8.05,
+    "macOS": 2.77,
+    "Linux": 1.72,
+    "Chrome OS": 0.05,
+    "Other": 0
+   },
+   "platform": {
+    "Desktop": 52.76,
+    "Mobile": 46.66,
+    "Tablet": 0.58
+   }
+  },
+  "PS": {
+   "os": {
+    "Windows": 87.43,
+    "OS X": 4.68,
+    "Linux": 4.42,
+    "macOS": 3.4,
+    "Chrome OS": 0.06,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 84.19,
+    "Desktop": 15.35,
+    "Tablet": 0.45
+   }
+  },
+  "PF": {
+   "os": {
+    "Windows": 62.17,
+    "OS X": 27.82,
+    "macOS": 7.7,
+    "Linux": 2.13,
+    "Chrome OS": 0.19
+   },
+   "platform": {
+    "Mobile": 83.33,
+    "Desktop": 14.43,
+    "Tablet": 2.24
+   }
+  },
+  "QA": {
+   "os": {
+    "Windows": 79.6,
+    "OS X": 11.34,
+    "macOS": 4.32,
+    "Linux": 3.85,
+    "Chrome OS": 0.89,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 71.52,
+    "Desktop": 27.56,
+    "Tablet": 0.92
+   }
+  },
+  "RO": {
+   "os": {
+    "Windows": 92.37,
+    "OS X": 3.89,
+    "Linux": 1.89,
+    "macOS": 1.75,
+    "Chrome OS": 0.1,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 51.44,
+    "Desktop": 47.88,
+    "Tablet": 0.69
+   }
+  },
+  "RU": {
+   "os": {
+    "Windows": 89.24,
+    "OS X": 4.92,
+    "Linux": 3.41,
+    "macOS": 2.42,
+    "Other": 0.01
+   },
+   "platform": {
+    "Desktop": 64.43,
+    "Mobile": 34.18,
+    "Tablet": 1.39
+   }
+  },
+  "RW": {
+   "os": {
+    "Windows": 86.29,
+    "OS X": 5.28,
+    "macOS": 4.97,
+    "Linux": 2.42,
+    "Chrome OS": 1.04,
+    "Other": 0
+   },
+   "platform": {
+    "Desktop": 51.51,
+    "Mobile": 47.42,
+    "Tablet": 1.07
+   }
+  },
+  "SA": {
+   "os": {
+    "Windows": 78.08,
+    "OS X": 13.88,
+    "macOS": 4.06,
+    "Linux": 3.76,
+    "Chrome OS": 0.22,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 80.45,
+    "Desktop": 18.82,
+    "Tablet": 0.73
+   }
+  },
+  "SD": {
+   "os": {
+    "Windows": 77.76,
+    "Linux": 19.49,
+    "OS X": 1.65,
+    "macOS": 0.93,
+    "Chrome OS": 0.17,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 79.17,
+    "Desktop": 20.6,
+    "Tablet": 0.23
+   }
+  },
+  "SN": {
+   "os": {
+    "Windows": 85.53,
+    "OS X": 6.95,
+    "macOS": 3.87,
+    "Linux": 2.61,
+    "Chrome OS": 1.03,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 74.84,
+    "Desktop": 24.42,
+    "Tablet": 0.73
+   }
+  },
+  "SG": {
+   "os": {
+    "Windows": 56.8,
+    "OS X": 31.2,
+    "macOS": 6.4,
+    "Linux": 5.46,
+    "Chrome OS": 0.14,
+    "Other": 0
+   },
+   "platform": {
+    "Desktop": 68.37,
+    "Mobile": 31,
+    "Tablet": 0.63
+   }
+  },
+  "SB": {
+   "os": {
+    "Windows": 89.6,
+    "Linux": 4.13,
+    "OS X": 4.02,
+    "macOS": 1.74,
+    "Chrome OS": 0.51
+   },
+   "platform": {
+    "Mobile": 62.68,
+    "Desktop": 36.03,
+    "Tablet": 1.29
+   }
+  },
+  "SL": {
+   "os": {
+    "Windows": 80.58,
+    "OS X": 6.36,
+    "macOS": 5.12,
+    "Linux": 5.09,
+    "Chrome OS": 2.85
+   },
+   "platform": {
+    "Mobile": 75.35,
+    "Desktop": 23.54,
+    "Tablet": 1.12
+   }
+  },
+  "SV": {
+   "os": {
+    "Windows": 87.06,
+    "OS X": 5.02,
+    "Chrome OS": 3.04,
+    "macOS": 2.66,
+    "Linux": 2.22,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 61.63,
+    "Desktop": 37.46,
+    "Tablet": 0.91
+   }
+  },
+  "SM": {
+   "os": {
+    "Windows": 74.38,
+    "OS X": 17.23,
+    "macOS": 6.91,
+    "Linux": 1.43,
+    "Chrome OS": 0.05
+   },
+   "platform": {
+    "Mobile": 51.63,
+    "Desktop": 47.8,
+    "Tablet": 0.57
+   }
+  },
+  "SO": {
+   "os": {
+    "Windows": 84.28,
+    "OS X": 5.84,
+    "Linux": 4.06,
+    "macOS": 3.85,
+    "Chrome OS": 1.97,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 81.63,
+    "Desktop": 17.34,
+    "Tablet": 1.03
+   }
+  },
+  "RS": {
+   "os": {
+    "Windows": 87.65,
+    "Linux": 5,
+    "OS X": 4.9,
+    "macOS": 2.13,
+    "Chrome OS": 0.31,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 57.99,
+    "Desktop": 40.64,
+    "Tablet": 1.37
+   }
+  },
+  "SS": {
+   "os": {
+    "Windows": 86.91,
+    "Linux": 5.06,
+    "OS X": 4.54,
+    "macOS": 2.98,
+    "Chrome OS": 0.51,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 77.02,
+    "Desktop": 22.28,
+    "Tablet": 0.7
+   }
+  },
+  "ST": {
+   "os": {
+    "Windows": 86.05,
+    "OS X": 7.46,
+    "Linux": 3.42,
+    "macOS": 2.53,
+    "Chrome OS": 0.54
+   },
+   "platform": {
+    "Mobile": 53.17,
+    "Desktop": 45.78,
+    "Tablet": 1.05
+   }
+  },
+  "SR": {
+   "os": {
+    "Windows": 81.18,
+    "OS X": 8.82,
+    "macOS": 5.55,
+    "Linux": 2.67,
+    "Chrome OS": 1.78,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 63.09,
+    "Desktop": 35.09,
+    "Tablet": 1.82
+   }
+  },
+  "SK": {
+   "os": {
+    "Windows": 87.18,
+    "OS X": 6.6,
+    "Linux": 3.45,
+    "macOS": 2.56,
+    "Chrome OS": 0.21,
+    "Other": 0.01
+   },
+   "platform": {
+    "Mobile": 52.42,
+    "Desktop": 46.2,
+    "Tablet": 1.38
+   }
+  },
+  "SI": {
+   "os": {
+    "Windows": 87.27,
+    "OS X": 6.72,
+    "Linux": 3.47,
+    "macOS": 2.45,
+    "Chrome OS": 0.08,
+    "Other": 0
+   },
+   "platform": {
+    "Desktop": 54.89,
+    "Mobile": 43.79,
+    "Tablet": 1.32
+   }
+  },
+  "SE": {
+   "os": {
+    "Windows": 68.71,
+    "OS X": 11.91,
+    "Chrome OS": 11.69,
+    "macOS": 5.31,
+    "Linux": 2.37,
+    "Other": 0
+   },
+   "platform": {
+    "Desktop": 49.45,
+    "Mobile": 48.77,
+    "Tablet": 1.78
+   }
+  },
+  "SZ": {
+   "os": {
+    "Windows": 84.87,
+    "OS X": 6.54,
+    "Linux": 5.26,
+    "macOS": 3.1,
+    "Chrome OS": 0.22,
+    "FreeBSD": 0.01
+   },
+   "platform": {
+    "Mobile": 77.45,
+    "Desktop": 21.43,
+    "Tablet": 1.12
+   }
+  },
+  "SX": {
+   "os": {
+    "Windows": 62.59,
+    "OS X": 21.89,
+    "macOS": 12.76,
+    "Chrome OS": 1.47,
+    "Linux": 1.28,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 56.06,
+    "Desktop": 40.4,
+    "Tablet": 3.54
+   }
+  },
+  "SC": {
+   "os": {
+    "Windows": 75.64,
+    "OS X": 9.99,
+    "Linux": 7.95,
+    "macOS": 6.37,
+    "Chrome OS": 0.04,
+    "Other": 0.02
+   },
+   "platform": {
+    "Desktop": 54.46,
+    "Mobile": 44.07,
+    "Tablet": 1.47
+   }
+  },
+  "SY": {
+   "os": {
+    "Windows": 88.47,
+    "Linux": 5.41,
+    "OS X": 2.88,
+    "macOS": 2.85,
+    "Chrome OS": 0.39,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 77.66,
+    "Desktop": 21.46,
+    "Tablet": 0.88
+   }
+  },
+  "TC": {
+   "os": {
+    "Windows": 60.34,
+    "OS X": 21.39,
+    "macOS": 9.18,
+    "Chrome OS": 8.31,
+    "Linux": 0.78
+   },
+   "platform": {
+    "Mobile": 52.88,
+    "Desktop": 43.24,
+    "Tablet": 3.88
+   }
+  },
+  "TD": {
+   "os": {
+    "Windows": 81.5,
+    "OS X": 8.55,
+    "Linux": 8.44,
+    "macOS": 1.34,
+    "Chrome OS": 0.17
+   },
+   "platform": {
+    "Mobile": 86.29,
+    "Desktop": 13.25,
+    "Tablet": 0.46
+   }
+  },
+  "TG": {
+   "os": {
+    "Windows": 92.47,
+    "OS X": 2.48,
+    "Chrome OS": 1.87,
+    "Linux": 1.65,
+    "macOS": 1.53,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 64.11,
+    "Desktop": 34.3,
+    "Tablet": 1.59
+   }
+  },
+  "TH": {
+   "os": {
+    "Windows": 82.82,
+    "OS X": 10.13,
+    "Linux": 4.6,
+    "macOS": 2.36,
+    "Chrome OS": 0.08,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 65.05,
+    "Desktop": 32.34,
+    "Tablet": 2.62
+   }
+  },
+  "TJ": {
+   "os": {
+    "Windows": 82.44,
+    "OS X": 9.96,
+    "macOS": 4.56,
+    "Linux": 2.99,
+    "Chrome OS": 0.05,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 68.38,
+    "Desktop": 31.07,
+    "Tablet": 0.55
+   }
+  },
+  "TM": {
+   "os": {
+    "Windows": 87.28,
+    "Linux": 6.55,
+    "OS X": 4.61,
+    "macOS": 1.57
+   },
+   "platform": {
+    "Desktop": 64.52,
+    "Mobile": 34.21,
+    "Tablet": 1.27
+   }
+  },
+  "TL": {
+   "os": {
+    "Windows": 90.42,
+    "OS X": 4.86,
+    "macOS": 2.45,
+    "Linux": 2.07,
+    "Chrome OS": 0.2
+   },
+   "platform": {
+    "Desktop": 49.91,
+    "Mobile": 49.55,
+    "Tablet": 0.54
+   }
+  },
+  "TO": {
+   "os": {
+    "Windows": 84.51,
+    "OS X": 5.97,
+    "Linux": 5.45,
+    "Chrome OS": 2.26,
+    "macOS": 1.8
+   },
+   "platform": {
+    "Mobile": 64.81,
+    "Desktop": 34.01,
+    "Tablet": 1.18
+   }
+  },
+  "TT": {
+   "os": {
+    "Windows": 69.56,
+    "OS X": 16.35,
+    "macOS": 10.5,
+    "Linux": 2.12,
+    "Chrome OS": 1.46,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 56.01,
+    "Desktop": 41.1,
+    "Tablet": 2.9
+   }
+  },
+  "TN": {
+   "os": {
+    "Windows": 90.17,
+    "OS X": 4.37,
+    "macOS": 2.91,
+    "Linux": 2.4,
+    "Chrome OS": 0.16,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 51.84,
+    "Desktop": 47.43,
+    "Tablet": 0.73
+   }
+  },
+  "TR": {
+   "os": {
+    "Windows": 84.36,
+    "Linux": 7.3,
+    "OS X": 5.74,
+    "macOS": 2.54,
+    "Chrome OS": 0.07,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 73.77,
+    "Desktop": 24.98,
+    "Tablet": 1.26
+   }
+  },
+  "TV": {
+   "os": {
+    "Windows": 69.53,
+    "Linux": 20.85,
+    "OS X": 6.19,
+    "macOS": 2.26,
+    "Chrome OS": 1.17
+   },
+   "platform": {
+    "Mobile": 62.35,
+    "Desktop": 35.69,
+    "Tablet": 1.96
+   }
+  },
+  "TZ": {
+   "os": {
+    "Windows": 86.66,
+    "OS X": 5.15,
+    "macOS": 4.05,
+    "Linux": 3.78,
+    "Chrome OS": 0.35,
+    "FreeBSD": 0.01,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 77.38,
+    "Desktop": 21.85,
+    "Tablet": 0.77
+   }
+  },
+  "UG": {
+   "os": {
+    "Windows": 86.44,
+    "OS X": 5.1,
+    "macOS": 3.98,
+    "Linux": 3.54,
+    "Chrome OS": 0.94,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 70.67,
+    "Desktop": 28.43,
+    "Tablet": 0.9
+   }
+  },
+  "UA": {
+   "os": {
+    "Windows": 87.44,
+    "OS X": 5.53,
+    "macOS": 4.47,
+    "Linux": 2.45,
+    "Chrome OS": 0.11,
+    "Other": 0
+   },
+   "platform": {
+    "Desktop": 64.96,
+    "Mobile": 33.81,
+    "Tablet": 1.22
+   }
+  },
+  "UY": {
+   "os": {
+    "Windows": 85.98,
+    "OS X": 7.13,
+    "macOS": 4.49,
+    "Linux": 2.12,
+    "Chrome OS": 0.29,
+    "Other": 0
+   },
+   "platform": {
+    "Desktop": 55.37,
+    "Mobile": 43.97,
+    "Tablet": 0.66
+   }
+  },
+  "US": {
+   "os": {
+    "Windows": 66.34,
+    "OS X": 18.34,
+    "macOS": 6.52,
+    "Linux": 4.72,
+    "Chrome OS": 4.08,
+    "Other": 0
+   },
+   "platform": {
+    "Desktop": 51.84,
+    "Mobile": 45.82,
+    "Tablet": 2.34
+   }
+  },
+  "UZ": {
+   "os": {
+    "Windows": 80.4,
+    "macOS": 9.46,
+    "OS X": 7.43,
+    "Linux": 2.66,
+    "Chrome OS": 0.05,
+    "Other": 0
+   },
+   "platform": {
+    "Desktop": 51.09,
+    "Mobile": 48.29,
+    "Tablet": 0.62
+   }
+  },
+  "VC": {
+   "os": {
+    "Windows": 61.99,
+    "OS X": 22.11,
+    "macOS": 9.45,
+    "Chrome OS": 4.54,
+    "Linux": 1.91
+   },
+   "platform": {
+    "Mobile": 53.62,
+    "Desktop": 43.22,
+    "Tablet": 3.16
+   }
+  },
+  "VE": {
+   "os": {
+    "Windows": 84.65,
+    "Linux": 5.5,
+    "OS X": 5.05,
+    "macOS": 4.38,
+    "Chrome OS": 0.41,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 77.54,
+    "Desktop": 21.94,
+    "Tablet": 0.53
+   }
+  },
+  "VG": {
+   "os": {
+    "Windows": 82.37,
+    "OS X": 8.21,
+    "Linux": 6.44,
+    "macOS": 2.68,
+    "Chrome OS": 0.26,
+    "Other": 0.04
+   },
+   "platform": {
+    "Desktop": 68.69,
+    "Mobile": 29.5,
+    "Tablet": 1.82
+   }
+  },
+  "VI": {
+   "os": {
+    "Windows": 65.37,
+    "OS X": 23.15,
+    "macOS": 6.83,
+    "Chrome OS": 3.41,
+    "Linux": 1.23,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 50.65,
+    "Desktop": 46.12,
+    "Tablet": 3.23
+   }
+  },
+  "VN": {
+   "os": {
+    "Windows": 93.86,
+    "OS X": 3.54,
+    "Linux": 1.62,
+    "macOS": 0.95,
+    "Chrome OS": 0.03,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 66.22,
+    "Desktop": 32.67,
+    "Tablet": 1.11
+   }
+  },
+  "VU": {
+   "os": {
+    "Windows": 79,
+    "OS X": 12.69,
+    "macOS": 5.59,
+    "Linux": 2.29,
+    "Chrome OS": 0.43
+   },
+   "platform": {
+    "Mobile": 68.11,
+    "Desktop": 29.95,
+    "Tablet": 1.95
+   }
+  },
+  "WS": {
+   "os": {
+    "Windows": 77.01,
+    "OS X": 12.7,
+    "Linux": 4.11,
+    "Chrome OS": 4.11,
+    "macOS": 2.06
+   },
+   "platform": {
+    "Mobile": 60.83,
+    "Desktop": 37.39,
+    "Tablet": 1.77
+   }
+  },
+  "XK": {
+   "os": {
+    "Windows": 87.92,
+    "OS X": 6.06,
+    "macOS": 3.27,
+    "Linux": 2.55,
+    "Chrome OS": 0.2,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 84.87,
+    "Desktop": 14.8,
+    "Tablet": 0.33
+   }
+  },
+  "YE": {
+   "os": {
+    "Windows": 80.77,
+    "Linux": 15.09,
+    "OS X": 2.39,
+    "macOS": 1.58,
+    "Chrome OS": 0.17
+   },
+   "platform": {
+    "Mobile": 75.69,
+    "Desktop": 23.87,
+    "Tablet": 0.44
+   }
+  },
+  "ZA": {
+   "os": {
+    "Windows": 81.48,
+    "OS X": 8.54,
+    "Linux": 5.57,
+    "macOS": 3.93,
+    "Chrome OS": 0.43,
+    "FreeBSD": 0.05,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 74.02,
+    "Desktop": 25.19,
+    "Tablet": 0.79
+   }
+  },
+  "ZM": {
+   "os": {
+    "Windows": 86.23,
+    "Linux": 5.07,
+    "OS X": 4.46,
+    "macOS": 3.44,
+    "Chrome OS": 0.79,
+    "Other": 0.01
+   },
+   "platform": {
+    "Mobile": 76.78,
+    "Desktop": 22.36,
+    "Tablet": 0.86
+   }
+  },
+  "ZW": {
+   "os": {
+    "Windows": 86.89,
+    "OS X": 6.57,
+    "macOS": 3.38,
+    "Linux": 2.54,
+    "Chrome OS": 0.62,
+    "Other": 0
+   },
+   "platform": {
+    "Mobile": 67.08,
+    "Desktop": 31.57,
+    "Tablet": 1.35
+   }
+  }
+ }
+}

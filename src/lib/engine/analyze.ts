@@ -26,9 +26,9 @@ export interface Stroke {
  * How a character is reached, from easiest to hardest. A way's method is the
  * hardest step it needs.
  */
-export type Method = 'direct' | 'shift' | 'alt' | 'alt-shift' | 'dead' | 'decomposed' | 'unavailable';
+export type Method = 'direct' | 'shift' | 'alt' | 'alt-shift' | 'dead' | 'decomposed' | 'switch' | 'unavailable';
 
-export const METHOD_ORDER: Method[] = ['direct', 'shift', 'alt', 'alt-shift', 'dead', 'decomposed', 'unavailable'];
+export const METHOD_ORDER: Method[] = ['direct', 'shift', 'alt', 'alt-shift', 'dead', 'decomposed', 'switch', 'unavailable'];
 
 export function methodLabel(m: Method, platform: Platform): string {
   const alt = platform === 'macos' ? 'Option' : 'AltGr';
@@ -45,6 +45,8 @@ export function methodLabel(m: Method, platform: Platform): string {
       return 'Dead key';
     case 'decomposed':
       return 'Combining';
+    case 'switch':
+      return 'Layout switch';
     case 'unavailable':
       return 'Not on layout';
   }
@@ -55,6 +57,8 @@ export interface Way {
   method: Method;
   /** Total effort; lower is easier. */
   cost: number;
+  /** Set when the strokes are typed on the paired layout, after switching to it. */
+  via?: CompiledLayout;
 }
 
 export interface CharResult {
@@ -77,6 +81,9 @@ export const MODIFIER_COST: Record<Platform, Record<Level, number>> = {
 
 /** Penalty for having to plan a two-press sequence (dead key, then base). */
 export const SEQUENCE_COST = 0.75;
+
+/** Penalty for switching to the paired layout and back (e.g. Win+Space twice). */
+export const SWITCH_COST = 2.5;
 
 /** Unicode code point label, e.g. `U+00E9`. */
 export function codePoints(s: string): string {
@@ -117,9 +124,15 @@ export class CompiledLayout {
   /** result text → [dead id, base text] pairs that produce it */
   private readonly composed = new Map<string, [string, string][]>();
   private readonly cache = new Map<string, CharResult>();
+  /**
+   * Layout to switch to for characters this one cannot type: the Latin layout
+   * installed next to a non-Latin one (e.g. US next to Russian).
+   */
+  readonly fallback?: CompiledLayout;
 
-  constructor(layout: LayoutData, deadTables: Record<string, DeadKeyTable>, form?: PhysicalForm) {
+  constructor(layout: LayoutData, deadTables: Record<string, DeadKeyTable>, form?: PhysicalForm, fallback?: CompiledLayout) {
     this.layout = layout;
+    this.fallback = fallback;
     this.form = form ?? layout.form;
     this.dead = (layout.deadTable && deadTables[layout.deadTable]) || {};
     this.geometry = geometryByCode(getGeometry(this.form, layout.platform));
@@ -198,6 +211,10 @@ export class CompiledLayout {
           ];
         }
       }
+    }
+    if (!ways.length && this.fallback) {
+      const other = this.fallback.analyze(char).best;
+      if (other) ways = [{ strokes: other.strokes, method: 'switch', cost: other.cost + SWITCH_COST, via: this.fallback }];
     }
     const best = ways[0];
     const res: CharResult = {

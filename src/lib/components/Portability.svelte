@@ -10,6 +10,8 @@
 
   let sort = $state<'input' | 'worst'>('input');
 
+  const weighted = $derived(app.weighting === 'usage' && app.usage !== null);
+
   const rows = $derived.by(() => {
     const layouts = app.filtered;
     return app.chars.map((char, i) => {
@@ -19,19 +21,31 @@
         macos: { counts: empty(), total: 0 },
         linux: { counts: empty(), total: 0 },
       };
-      const hardest: { layout: LayoutData; r: CharResult }[] = [];
+      const hardest: { layout: LayoutData; r: CharResult; w: number }[] = [];
+      let total = 0;
       for (const s of layouts) {
         const r = s.compiled.analyze(char);
-        all[r.method]++;
-        per[s.layout.platform].counts[r.method]++;
-        per[s.layout.platform].total++;
-        hardest.push({ layout: s.layout, r });
+        const w = app.weightOf(s.layout);
+        total += w;
+        all[r.method] += w;
+        per[s.layout.platform].counts[r.method] += w;
+        per[s.layout.platform].total += w;
+        hardest.push({ layout: s.layout, r, w });
       }
-      hardest.sort((a, b) => b.r.cost - a.r.cost);
-      const n = layouts.length || 1;
+      if (weighted) {
+        // Under usage weighting, list the layouts that leave the most people with a hard (dead key or worse) method.
+        const hard = METHOD_ORDER.indexOf('dead');
+        const affected = hardest.filter((h) => h.w > 0 && METHOD_ORDER.indexOf(h.r.method) >= hard);
+        affected.sort((a, b) => b.w - a.w);
+        hardest.splice(0, hardest.length, ...affected);
+      } else {
+        hardest.sort((a, b) => b.r.cost - a.r.cost);
+      }
+      const n = total || 1;
       const easy = (all.direct + all.shift) / n;
       const missing = all.unavailable / n;
-      return { char, i, all, per, easy, missing, hardest: hardest.slice(0, 3) };
+      const hard = (all.dead + all.decomposed + all.switch + all.unavailable) / n;
+      return { char, i, all, per, total, easy, missing, hard, hardest: hardest.slice(0, 3) };
     });
   });
 
@@ -40,17 +54,30 @@
   );
 
   const n = $derived(app.filtered.length);
+  const totalWeight = $derived(rows[0]?.total ?? app.filtered.reduce((s, x) => s + app.weightOf(x.layout), 0));
   const universal = $derived(rows.filter((r) => r.easy === 1).length);
   const activePlatforms = $derived(PLATFORMS.filter((p) => app.platforms[p]));
-  const pct = (x: number) => `${Math.round(x * 100)}%`;
+  const fmtUsers = (u: number) => (u >= 1e9 ? `${(u / 1e9).toFixed(2)} billion` : `${(u / 1e6).toFixed(0)} million`);
+  /** Percentages; under usage weighting small shares matter, so keep a decimal below 10 %. */
+  const pct = (x: number) => {
+    if (!weighted) return `${Math.round(x * 100)}%`;
+    const p = x * 100;
+    return p === 0 ? '0%' : p < 0.1 ? '<0.1%' : p < 10 ? `${p.toFixed(1)}%` : `${Math.round(p)}%`;
+  };
 </script>
 
 <div class="head">
   <div>
-    <h2>Portability across {n} layouts</h2>
+    <h2>Portability across {n} layouts{#if weighted}, weighted by users{/if}</h2>
     <p class="small muted">
-      How each character is reached on every layout in the current filter. {universal} of {rows.length} characters need at most
-      Shift on every one of them.
+      {#if weighted}
+        How each character is reached, counting each layout by its estimated users (≈ {fmtUsers(totalWeight)} desktop/laptop
+        users across these layouts; <a href="https://github.com/AJayClauGermany/keyboard-visualizer/blob/main/docs/usage-weighting.md"
+          target="_blank" rel="noreferrer">how this is estimated</a>). Layouts no country defaults to count for very little.
+      {:else}
+        How each character is reached on every layout in the current filter, each layout counted once.
+      {/if}
+      {universal} of {rows.length} characters need at most Shift for {weighted ? 'all of these users' : 'every one of them'}.
     </p>
   </div>
   <label class="small">
@@ -69,10 +96,11 @@
       <tr>
         <th>Char</th>
         <th class="barcol">All layouts</th>
-        <th title="Share of layouts where the character needs no modifier or only Shift">≤ Shift</th>
-        <th title="Share of layouts that cannot type it at all">Missing</th>
+        <th title={`Share of ${weighted ? 'users' : 'layouts'} for whom the character needs no modifier or only Shift`}>≤ Shift</th>
+        <th title={`Share of ${weighted ? 'users' : 'layouts'} who need a dead key, combining marks, a layout switch, or cannot type it at all`}>Hard</th>
+        <th title={`Share of ${weighted ? 'users' : 'layouts'} who cannot type it at all`}>Missing</th>
         {#each activePlatforms as p}<th class="barcol-s">{PLATFORM_LABEL[p]}</th>{/each}
-        <th>Hardest on</th>
+        <th>{weighted ? 'Most users affected' : 'Hardest on'}</th>
       </tr>
     </thead>
     <tbody>
@@ -84,11 +112,12 @@
           class:focused={app.focusChar === r.char}
         >
           <td class="mono big" title={codePoints(r.char)}>{r.char === ' ' ? '␠' : r.char}</td>
-          <td><StackedBar counts={r.all} total={n} height={14} /></td>
+          <td><StackedBar counts={r.all} total={r.total} height={14} {weighted} /></td>
           <td class="num">{pct(r.easy)}</td>
-          <td class="num">{pct(r.all.unavailable / (n || 1))}</td>
+          <td class="num">{pct(r.hard)}</td>
+          <td class="num">{pct(r.missing)}</td>
           {#each activePlatforms as p}
-            <td><StackedBar counts={r.per[p].counts} total={r.per[p].total} height={10} /></td>
+            <td><StackedBar counts={r.per[p].counts} total={r.per[p].total} height={10} {weighted} /></td>
           {/each}
           <td class="small">
             {#each r.hardest as h, i}
@@ -103,8 +132,13 @@
                 }}>{h.layout.name}</button
               >
               <span class="muted"
-                >({h.r.best ? h.r.best.strokes.map((s) => describeStroke(s, h.layout.platform)).join(' → ') : 'missing'})</span
+                >({#if weighted}{pct(h.w / (r.total || 1))}{', '}{/if}{h.r.best
+                  ? (h.r.best.via ? `switch to ${h.r.best.via.layout.name}: ` : '') +
+                    h.r.best.strokes.map((s) => describeStroke(s, h.layout.platform)).join(' → ')
+                  : 'missing'})</span
               >
+            {:else}
+              {#if weighted}<span class="muted">—</span>{/if}
             {/each}
           </td>
         </tr>

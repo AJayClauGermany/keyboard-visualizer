@@ -1,9 +1,12 @@
 import { loadCatalog, type Catalog } from './data/load';
+import { loadUsage, type UsageData } from './data/usage';
 import { CompiledLayout, METHOD_ORDER, splitChars, type Method, type TextSummary } from './engine/analyze';
 import { PLATFORMS, type KeyCode, type LayoutData, type PhysicalForm, type Platform } from './model/types';
 
 export type Tab = 'keyboard' | 'portability' | 'matrix';
-export type SortBy = 'ease' | 'name';
+export type SortBy = 'ease' | 'usage' | 'name';
+/** How layouts count in aggregates: one vote each, or by estimated number of users. */
+export type Weighting = 'equal' | 'usage';
 
 export interface ScoredLayout {
   layout: LayoutData;
@@ -33,6 +36,7 @@ export const DEFAULT_TEXT = '{}[]()<>|\\~`@#$%^&*_=+-/;:\'"';
 
 export class AppState {
   catalog = $state.raw<Catalog | null>(null);
+  usage = $state.raw<UsageData | null>(null);
   error = $state<string | null>(null);
 
   text = $state(DEFAULT_TEXT);
@@ -43,6 +47,9 @@ export class AppState {
   /** Keep only layouts on which every character needs at most this method. */
   maxMethod = $state<Method>('unavailable');
   sortBy = $state<SortBy>('ease');
+  weighting = $state<Weighting>('equal');
+  /** Let non-Latin layouts fall back to the Latin layout installed next to them. */
+  usePairs = $state(false);
   selectedId = $state('windows/en');
   focusChar = $state<string | null>(null);
   focusKey = $state<KeyCode | null>(null);
@@ -52,16 +59,34 @@ export class AppState {
 
   chars = $derived(splitChars(this.text));
 
-  compile(layout: LayoutData): CompiledLayout {
+  compile(layout: LayoutData, withPair = this.usePairs): CompiledLayout {
     const form = this.form === 'auto' ? layout.form : this.form;
-    const key = `${layout.id}|${form}`;
+    const pairId = withPair ? this.usage?.layouts[layout.id]?.pair : undefined;
+    const pair = pairId ? this.catalog!.byId.get(pairId) : undefined;
+    const key = `${layout.id}|${form}|${pair?.id ?? ''}`;
     let c = this.compiledCache.get(key);
     if (!c) {
-      c = new CompiledLayout(layout, this.catalog!.deadTables, form);
+      c = new CompiledLayout(layout, this.catalog!.deadTables, form, pair ? this.compile(pair, false) : undefined);
       this.compiledCache.set(key, c);
     }
     return c;
   }
+
+  /** Estimated users of a layout (0 when unknown). */
+  usersOf(layout: LayoutData): number {
+    return this.usage?.layouts[layout.id]?.users ?? 0;
+  }
+
+  /** A layout's weight in aggregates under the current weighting. */
+  weightOf(layout: LayoutData): number {
+    return this.weighting === 'usage' ? this.usersOf(layout) : 1;
+  }
+
+  /** Estimated users of all layouts that pass the platform / language / search filter. */
+  candidateUsers = $derived.by(() => {
+    void this.usage;
+    return this.candidates.reduce((s, l) => s + this.usersOf(l), 0);
+  });
 
   /** Layouts matching platform / language / search, before the difficulty filter. */
   candidates = $derived.by(() => {
@@ -79,8 +104,10 @@ export class AppState {
   /** Candidates scored against the current characters. */
   scored = $derived.by((): ScoredLayout[] => {
     const chars = this.chars;
-    // Touch `form` so a board change re-scores.
+    // Touch `form` and `usePairs` so a change re-scores.
     void this.form;
+    void this.usePairs;
+    void this.usage;
     return this.candidates.map((layout) => {
       const compiled = this.compile(layout);
       return { layout, compiled, summary: compiled.analyzeAll(chars) };
@@ -94,6 +121,8 @@ export class AppState {
       s.summary.results.every((r) => METHOD_ORDER.indexOf(r.method) <= limit),
     );
     if (this.sortBy === 'name') return list.sort((a, b) => a.layout.name.localeCompare(b.layout.name));
+    if (this.sortBy === 'usage')
+      return list.sort((a, b) => this.usersOf(b.layout) - this.usersOf(a.layout) || a.layout.name.localeCompare(b.layout.name));
     return list.sort(
       (a, b) =>
         b.summary.typeable - a.summary.typeable ||
@@ -119,6 +148,8 @@ export class AppState {
 
   selectedCompiled = $derived.by(() => {
     void this.form;
+    void this.usePairs;
+    void this.usage;
     return this.selected && this.catalog ? this.compile(this.selected) : null;
   });
 
@@ -126,7 +157,7 @@ export class AppState {
 
   async load() {
     try {
-      this.catalog = await loadCatalog([...PLATFORMS]);
+      [this.catalog, this.usage] = await Promise.all([loadCatalog([...PLATFORMS]), loadUsage()]);
       if (!this.catalog.byId.has(this.selectedId)) this.selectedId = this.catalog.layouts[0]?.id ?? '';
     } catch (e) {
       this.error = String(e);
@@ -144,6 +175,9 @@ export class AppState {
     if (this.language) p.set('lang', this.language);
     if (this.form !== 'auto') p.set('form', this.form);
     if (this.maxMethod !== 'unavailable') p.set('max', this.maxMethod);
+    if (this.weighting !== 'equal') p.set('w', this.weighting);
+    if (this.usePairs) p.set('pair', '1');
+    if (this.sortBy !== 'ease') p.set('sort', this.sortBy);
     if (this.tab !== 'keyboard') p.set('tab', this.tab);
     if (this.focusChar) p.set('c', this.focusChar);
     return '#' + p.toString();
@@ -165,6 +199,10 @@ export class AppState {
     if (form === 'ansi' || form === 'iso' || form === 'abnt' || form === 'jis') this.form = form;
     const max = p.get('max') as Method | null;
     if (max && METHOD_ORDER.includes(max)) this.maxMethod = max;
+    this.weighting = p.get('w') === 'usage' ? 'usage' : 'equal';
+    this.usePairs = p.get('pair') === '1';
+    const sort = p.get('sort');
+    this.sortBy = sort === 'usage' || sort === 'name' ? sort : 'ease';
     const tab = p.get('tab');
     if (tab === 'portability' || tab === 'matrix') this.tab = tab;
     this.focusChar = p.get('c');

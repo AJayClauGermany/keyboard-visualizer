@@ -5,11 +5,14 @@
 
   let { way, compiled }: { way: Way; compiled: CompiledLayout } = $props();
 
-  /** What is printed on the key cap on this layout (its unshifted output). */
+  /** The layout the strokes are typed on: this one, or the paired one after a switch. */
+  const on = $derived(way.via ?? compiled);
+
+  /** What is printed on the key cap on that layout (its unshifted output). */
   function capLabel(code: Parameters<typeof physicalName>[0]): string {
-    const o = compiled.layout.keys[code]?.[0];
+    const o = on.layout.keys[code]?.[0];
     if (!o) return physicalName(code);
-    if (isDead(o)) return compiled.dead[o.d]?.label ?? '◌';
+    if (isDead(o)) return on.dead[o.d]?.label ?? '◌';
     if (o === ' ') return 'Space';
     const up = o.toUpperCase();
     return [...up].length === 1 ? up : o;
@@ -17,10 +20,11 @@
 </script>
 
 <span class="way">
+  {#if way.via}<span class="small">switch to <strong>{way.via.layout.name}</strong>, then</span>{/if}
   {#each way.strokes as s, i}
     {#if i > 0}<span class="then muted small">then</span>{/if}
     <span class="stroke" title={`Physical key: ${physicalName(s.code)} (${s.code})`}>
-      {#each levelKeys(s.level, compiled.platform) as m}<kbd class="mod">{m}</kbd><span class="plus">+</span>{/each}<kbd
+      {#each levelKeys(s.level, on.platform) as m}<kbd class="mod">{m}</kbd><span class="plus">+</span>{/each}<kbd
         >{capLabel(s.code)}</kbd
       >
       {#if s.dead}<span class="muted small">(dead {s.output})</span>{/if}

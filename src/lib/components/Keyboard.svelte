@@ -19,6 +19,8 @@
     if (!summary) return m;
     const results = app.focusChar ? summary.results.filter((r) => r.char === app.focusChar) : summary.results;
     for (const r of results) {
+      // Strokes typed after switching layouts belong to the other layout's legends.
+      if (r.best?.via) continue;
       for (const s of r.best?.strokes ?? []) {
         const k = `${s.code}:${s.level}`;
         if (!m.has(k)) m.set(k, r.method);
@@ -32,7 +34,7 @@
     const steps = new Map<KeyCode, number[]>();
     const mods = { shift: false, alt: false };
     const r = app.focusChar ? app.selectedSummary?.results.find((x) => x.char === app.focusChar) : null;
-    r?.best?.strokes.forEach((s, i) => {
+    if (!r?.best?.via) r?.best?.strokes.forEach((s, i) => {
       steps.set(s.code, [...(steps.get(s.code) ?? []), i + 1]);
       if (s.level === 1 || s.level === 3) mods.shift = true;
       if (s.level === 2 || s.level === 3) mods.alt = true;
@@ -187,7 +189,10 @@
 
   {#if focus.result}
     <p class="small focusline">
-      {#if focus.result.best}
+      {#if focus.result.best?.via}
+        <strong class="mono">{focus.result.char}</strong> is not on this layout: switch to
+        <strong>{focus.result.best.via.layout.name}</strong> to type it (see the table below).
+      {:else if focus.result.best}
         <strong class="mono">{focus.result.char}</strong>: numbered keys show the order of presses; highlighted modifiers must be held.
       {:else}
         <strong class="mono">{focus.result.char}</strong> is not on this layout.

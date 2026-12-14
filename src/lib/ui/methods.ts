@@ -18,5 +18,6 @@ export const METHOD_HELP: Record<Method, string> = {
   'alt-shift': 'AltGr/Option + Shift + key',
   dead: 'Two presses: a dead (accent) key, then a base key',
   decomposed: 'Typed as a base letter plus combining marks',
+  switch: 'Not on this layout, but on the Latin layout installed next to it (e.g. US next to Russian): switch layouts, type it, switch back',
   unavailable: 'Not on this layout: needs a Unicode input method, a Compose key, or copy/paste',
 };
