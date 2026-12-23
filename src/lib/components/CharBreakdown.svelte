@@ -1,11 +1,16 @@
 <script lang="ts">
   import { app } from '../state.svelte';
   import { codePoints } from '../engine/analyze';
+  import { GRADE_LABEL, tierOf } from '../ui/tiers';
+  import { grade } from '../engine/effort';
+  import EffortBar from './EffortBar.svelte';
   import MethodPill from './MethodPill.svelte';
   import WayView from './WayView.svelte';
 
   const compiled = $derived(app.selectedCompiled);
   const summary = $derived(app.selectedSummary);
+  /** Bars share one scale so rows can be compared. */
+  const scale = $derived(Math.max(5, summary?.costliest?.cost ?? 0));
   let expanded = $state<string | null>(null);
 </script>
 
@@ -13,7 +18,7 @@
   <h3>How to type each character on {compiled.layout.name}</h3>
   <table>
     <thead>
-      <tr><th>Char</th><th>Code point</th><th>Difficulty</th><th>Effort</th><th>Keys (as printed on this layout)</th></tr>
+      <tr><th>Char</th><th>Code point</th><th>Needs</th><th colspan="2">Effort</th><th>Keys (as printed on this layout)</th></tr>
     </thead>
     <tbody>
       {#each summary.results as r (r.char)}
@@ -23,8 +28,22 @@
         >
           <td class="mono big">{r.char === ' ' ? '␠' : r.char}</td>
           <td class="mono small muted">{codePoints(r.char)}</td>
-          <td><MethodPill method={r.method} platform={compiled.platform} /></td>
-          <td class="num">{Number.isFinite(r.cost) ? r.cost.toFixed(1) : '—'}</td>
+          <td><MethodPill method={r.method} platform={compiled.platform} plain={app.rateBy === 'effort'} /></td>
+          {#if r.best}
+            {@const tier = tierOf(r, 'effort')}
+            <td class="num">
+              <span
+                class:pill={app.rateBy === 'effort'}
+                style:background={app.rateBy === 'effort' ? tier.color : null}
+                style:color={app.rateBy === 'effort' ? tier.ink : null}
+                title="{GRADE_LABEL[grade(r.cost)]}: {tier.help}"
+                >{r.cost.toFixed(1)}</span
+              >
+            </td>
+            <td><EffortBar parts={compiled.explain(r.best)} {scale} /></td>
+          {:else}
+            <td class="num" colspan="2">—</td>
+          {/if}
           <td>
             {#if r.best}
               <WayView way={r.best} {compiled} />
@@ -58,9 +77,13 @@
       {/each}
     </tbody>
   </table>
-  <p class="small muted">
-    Effort = key reach (home row ≈ 1, number row ≈ 2–3, pinky stretches higher) + modifiers (Shift +1, AltGr/Option ≈ +1.5,
-    both ≈ +2.5) + 0.75 for a two-step dead-key sequence.
+  <p class="small muted parts">
+    Effort =
+    <span><i style:background="var(--e-press)"></i> key press (1 on the home row)</span>
+    <span><i style:background="var(--e-reach)"></i> + distance from the home row</span>
+    <span><i style:background="var(--e-modifier)"></i> + modifiers</span>
+    <span><i style:background="var(--e-step)"></i> + dead-key sequence or layout switch.</span>
+    Hover a bar for the numbers; change them under “Adjust effort”.
   </p>
 {/if}
 
@@ -80,6 +103,17 @@
   }
   .num {
     font-variant-numeric: tabular-nums;
+  }
+  .parts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.1rem 0.7rem;
+  }
+  .parts i {
+    display: inline-block;
+    width: 0.7rem;
+    height: 0.7rem;
+    border-radius: 2px;
   }
   .alt {
     margin-left: 0.4rem;

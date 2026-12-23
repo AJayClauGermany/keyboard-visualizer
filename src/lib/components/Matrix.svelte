@@ -2,8 +2,8 @@
   import { app } from '../state.svelte';
   import { describeStroke, methodLabel } from '../engine/analyze';
   import { PLATFORM_LABEL } from '../model/types';
-  import { methodColor, methodInk } from '../ui/methods';
-  import MethodLegend from './MethodLegend.svelte';
+  import { tierOf } from '../ui/tiers';
+  import DifficultyLegend from './DifficultyLegend.svelte';
 
   let limit = $state(100);
   const rows = $derived(app.filtered.slice(0, limit));
@@ -11,9 +11,9 @@
 
 <h2>Layout × character matrix</h2>
 <p class="small muted">
-  Each cell shows how one layout reaches one character. Rows follow the layout list's order. Click a cell to open it on the keyboard.
+  Each cell shows how {app.rateBy === 'effort' ? 'much effort one character takes on one layout' : 'one layout reaches one character'}. Rows follow the layout list's order. Click a cell to open it on the keyboard.
 </p>
-<MethodLegend />
+<DifficultyLegend />
 
 <div class="scroll">
   <table class="matrix">
@@ -36,18 +36,19 @@
             >
           </td>
           {#each s.summary.results as r (r.char)}
+            {@const tier = tierOf(r, app.rateBy)}
             <td class="cell">
               <button
-                style:background={methodColor(r.method)}
-                style:color={methodInk(r.method)}
+                style:background={tier.color}
+                style:color={tier.ink}
                 title={`${r.char} on ${s.layout.name}: ${methodLabel(r.method, s.layout.platform)}${
-                  r.best ? ' — ' + r.best.strokes.map((st) => describeStroke(st, s.layout.platform)).join(' → ') : ''
+                  r.best ? `, effort ${r.cost.toFixed(1)} — ` + r.best.strokes.map((st) => describeStroke(st, s.layout.platform)).join(' → ') : ''
                 }`}
                 onclick={() => {
                   app.selectedId = s.layout.id;
                   app.focusChar = r.char;
                   app.tab = 'keyboard';
-                }}>{r.method === 'unavailable' ? '✕' : ''}</button
+                }}>{r.method === 'unavailable' ? '✕' : app.rateBy === 'effort' ? r.cost.toFixed(1) : ''}</button
               >
             </td>
           {/each}

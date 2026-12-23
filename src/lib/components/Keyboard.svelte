@@ -1,9 +1,10 @@
 <script lang="ts">
   import { app } from '../state.svelte';
-  import { FINGER_LABEL, getGeometry, type KeyGeom } from '../model/geometry';
+  import { FINGER_LABEL, getGeometry, ROWS, type KeyGeom } from '../model/geometry';
   import { isDead, LEVELS, PHYSICAL_FORM_LABEL, PLATFORM_LABEL, type KeyCode, type Level } from '../model/types';
-  import { physicalName, type Method } from '../engine/analyze';
-  import { methodColor, methodInk } from '../ui/methods';
+  import { physicalName, pressesByRow } from '../engine/analyze';
+  import { describeParts, keyEffort, keyParts, mergeParts, modifierCosts, ROW_LABEL, sumByKind } from '../engine/effort';
+  import { tierOf, type Tier } from '../ui/tiers';
 
   const U = 58; // px per key unit
   const PAD = 3;
@@ -14,7 +15,7 @@
 
   /** (code, level) → tier of the character it types, for every character's best way. */
   const usage = $derived.by(() => {
-    const m = new Map<string, Method>();
+    const m = new Map<string, Tier>();
     const summary = app.selectedSummary;
     if (!summary) return m;
     const results = app.focusChar ? summary.results.filter((r) => r.char === app.focusChar) : summary.results;
@@ -23,7 +24,7 @@
       if (r.best?.via) continue;
       for (const s of r.best?.strokes ?? []) {
         const k = `${s.code}:${s.level}`;
-        if (!m.has(k)) m.set(k, r.method);
+        if (!m.has(k)) m.set(k, tierOf(r, app.rateBy));
       }
     }
     return m;
@@ -40,6 +41,38 @@
       if (s.level === 2 || s.level === 3) mods.alt = true;
     });
     return { steps, mods, result: r };
+  });
+
+  /** Extra effort at which the key shading is darkest. */
+  const SHADE_MAX = 2.5;
+  const SHADE_STRONGEST = 55; // % of the shading colour
+  const modCosts = $derived(layout ? modifierCosts(layout.platform, app.weights) : null);
+
+  /** Extra effort of a key compared to a home-row key; for Shift / AltGr / Option, of holding it. */
+  function extraEffort(k: KeyGeom): number {
+    if (k.reach) return Math.max(0, keyEffort(k, app.weights) - 1);
+    return k.role && modCosts ? modCosts[k.role === 'shift' ? 1 : 2] : 0;
+  }
+
+  function shade(k: KeyGeom): string | null {
+    if (!app.shadeKeys) return null;
+    return `${((Math.min(extraEffort(k), SHADE_MAX) / SHADE_MAX) * SHADE_STRONGEST).toFixed(1)}%`;
+  }
+
+  /** Where the presses for all characters land, and what the average effort is made of. */
+  const totals = $derived.by(() => {
+    const s = app.selectedSummary;
+    if (!compiled || !s?.typeable) return null;
+    const presses = pressesByRow(compiled, s.results);
+    const kinds = sumByKind(s.results.flatMap((r) => (r.best ? compiled.explain(r.best) : [])));
+    const n = s.typeable;
+    return {
+      rows: ROWS.filter((r) => presses[r]).map((r) => `${ROW_LABEL[r]} ${presses[r]}`),
+      mean: s.meanCost,
+      key: (kinds.press + kinds.reach) / n,
+      modifier: kinds.modifier / n,
+      step: kinds.step / n,
+    };
   });
 
   // Legend positions within a key: [x, y] as fractions, and text anchor.
@@ -63,7 +96,7 @@
   function keyTitle(k: KeyGeom): string {
     if (!k.code) return k.label ?? '';
     const parts = [`${physicalName(k.code)} key (${k.code})`];
-    if (k.finger) parts.push(`${FINGER_LABEL[k.finger]}, effort ${k.effort}`);
+    if (k.finger) parts.push(`${FINGER_LABEL[k.finger]}, effort ${keyEffort(k, app.weights).toFixed(2)} = ${describeParts(mergeParts(keyParts(k, app.weights)))}`);
     const names = ['base', 'Shift', layout?.platform === 'macos' ? 'Option' : 'AltGr', `${layout?.platform === 'macos' ? 'Option' : 'AltGr'}+Shift`];
     for (const l of LEVELS) {
       const lg = legend(k.code, l);
@@ -127,6 +160,7 @@
         class:active={modActive(k)}
         class:step={!!steps}
         class:selected
+        style:--shade={shade(k)}
         role={k.code ? 'button' : undefined}
         tabindex={k.code ? -1 : undefined}
         onclick={() => k.code && (app.focusKey = app.focusKey === k.code ? null : k.code)}
@@ -153,7 +187,7 @@
                   width="28"
                   height="20"
                   rx="4"
-                  fill={methodColor(tier)}
+                  fill={tier.color}
                 />
               {/if}
               {#if lg.dead}
@@ -172,7 +206,7 @@
                 text-anchor={p.anchor}
                 class="lg l{l}"
                 class:dead={lg.dead}
-                style:fill={tier ? methodInk(tier) : null}>{lg.text}</text
+                style:fill={tier ? tier.ink : null}>{lg.text}</text
               >
             {/if}
           {/each}
@@ -197,6 +231,26 @@
       {:else}
         <strong class="mono">{focus.result.char}</strong> is not on this layout.
       {/if}
+      {#if focus.result.best}
+        <br />Effort <strong>{focus.result.cost.toFixed(1)}</strong> = {describeParts(compiled.explain(focus.result.best))}
+      {/if}
+    </p>
+  {/if}
+
+  <div class="kb-foot small muted">
+    <label><input type="checkbox" bind:checked={app.shadeKeys} /> Shade keys by extra effort over a home-row key</label>
+    {#if app.shadeKeys}
+      <span class="scale">0 <i style:--strongest="{SHADE_STRONGEST}%"></i> +{SHADE_MAX} or more</span>
+    {/if}
+  </div>
+  {#if totals}
+    <p class="small totals">
+      <span class="muted">Key presses for these characters:</span>
+      {totals.rows.join(' · ')}
+      <br />
+      <span class="muted">Average effort:</span>
+      <strong>{totals.mean.toFixed(1)}</strong> = {totals.key.toFixed(1)} reaching keys + {totals.modifier.toFixed(1)} modifiers{#if totals.step >= 0.05}{' '}+ {totals.step.toFixed(1)}
+        extra steps{/if}
     </p>
   {/if}
 {/if}
@@ -224,12 +278,12 @@
     user-select: none;
   }
   .cap {
-    fill: var(--key);
+    fill: color-mix(in srgb, var(--e-reach) var(--shade, 0%), var(--key));
     stroke: var(--key-stroke);
     stroke-width: 1;
   }
   .mod .cap {
-    fill: var(--key-mod);
+    fill: color-mix(in srgb, var(--e-reach) var(--shade, 0%), var(--key-mod));
   }
   .key.text {
     cursor: pointer;
@@ -283,6 +337,27 @@
     fill: #fff;
     font-size: 11px;
     font-weight: 700;
+  }
+  .kb-foot {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.2rem 1rem;
+    margin-top: 0.4rem;
+  }
+  .scale {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+  }
+  .scale i {
+    width: 6rem;
+    height: 0.7rem;
+    border: 1px solid var(--key-stroke);
+    border-radius: 3px;
+    background: linear-gradient(to right, var(--key), color-mix(in srgb, var(--e-reach) var(--strongest), var(--key)));
+  }
+  .totals {
+    margin: 0.3rem 0 0;
   }
   .focusline {
     margin: 0.3rem 0 0;
