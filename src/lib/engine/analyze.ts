@@ -2,7 +2,7 @@
  * The analysis engine: given a layout and a physical board, work out every way
  * to type a character and how much effort each way takes.
  */
-import { codesFor, geometryByCode, getGeometry, type KeyGeom } from '../model/geometry';
+import { codesFor, geometryByCode, getGeometry, ROWS, type KeyGeom, type Row } from '../model/geometry';
 import {
   isDead,
   type DeadKeyTable,
@@ -12,6 +12,19 @@ import {
   type PhysicalForm,
   type Platform,
 } from '../model/types';
+import {
+  DEFAULT_WEIGHTS,
+  grade,
+  GRADE_ORDER,
+  keyEffort,
+  keyParts,
+  mergeParts,
+  modifierCosts,
+  modifierParts,
+  type EffortPart,
+  type EffortWeights,
+  type Grade,
+} from './effort';
 
 /** One key press, with the modifiers needed to reach `level`. */
 export interface Stroke {
@@ -70,21 +83,6 @@ export interface CharResult {
   cost: number;
 }
 
-/** Extra effort for holding modifiers, per platform. */
-export const MODIFIER_COST: Record<Platform, Record<Level, number>> = {
-  // AltGr is a single right-thumb key; Shift is the opposite pinky.
-  windows: { 0: 0, 1: 1.0, 2: 1.5, 3: 2.6 },
-  linux: { 0: 0, 1: 1.0, 2: 1.5, 3: 2.6 },
-  // Option is on both sides of the space bar, so it is slightly easier to chord.
-  macos: { 0: 0, 1: 1.0, 2: 1.3, 3: 2.4 },
-};
-
-/** Penalty for having to plan a two-press sequence (dead key, then base). */
-export const SEQUENCE_COST = 0.75;
-
-/** Penalty for switching to the paired layout and back (e.g. Win+Space twice). */
-export const SWITCH_COST = 2.5;
-
 /** Unicode code point label, e.g. `U+00E9`. */
 export function codePoints(s: string): string {
   return [...s].map((c) => 'U+' + c.codePointAt(0)!.toString(16).toUpperCase().padStart(4, '0')).join(' ');
@@ -111,6 +109,15 @@ function worst(a: Method, b: Method): Method {
   return METHOD_ORDER.indexOf(a) >= METHOD_ORDER.indexOf(b) ? a : b;
 }
 
+/** Cheapest first; equal effort (ignoring rounding noise) goes to fewer presses, then to the easier method. */
+function compareWays(a: Way, b: Way): number {
+  return (
+    Math.round((a.cost - b.cost) * 1e6) ||
+    a.strokes.length - b.strokes.length ||
+    METHOD_ORDER.indexOf(a.method) - METHOD_ORDER.indexOf(b.method)
+  );
+}
+
 /** A layout prepared for fast lookups on a specific physical board. */
 export class CompiledLayout {
   readonly layout: LayoutData;
@@ -123,17 +130,20 @@ export class CompiledLayout {
   private readonly deadStrokes = new Map<string, Stroke[]>();
   /** result text → [dead id, base text] pairs that produce it */
   private readonly composed = new Map<string, [string, string][]>();
-  private readonly cache = new Map<string, CharResult>();
+  private cache = new Map<string, CharResult>();
+  private weights: EffortWeights = DEFAULT_WEIGHTS;
+  private modifiers!: Record<Level, number>;
   /**
    * Layout to switch to for characters this one cannot type: the Latin layout
    * installed next to a non-Latin one (e.g. US next to Russian).
    */
-  readonly fallback?: CompiledLayout;
+  fallback?: CompiledLayout;
 
   constructor(layout: LayoutData, deadTables: Record<string, DeadKeyTable>, form?: PhysicalForm, fallback?: CompiledLayout) {
     this.layout = layout;
     this.fallback = fallback;
     this.form = form ?? layout.form;
+    this.modifiers = modifierCosts(layout.platform, this.weights);
     this.dead = (layout.deadTable && deadTables[layout.deadTable]) || {};
     this.geometry = geometryByCode(getGeometry(this.form, layout.platform));
     const present = codesFor(this.form, layout.platform);
@@ -159,13 +169,42 @@ export class CompiledLayout {
     }
   }
 
+  /** The same layout scored with other weights; shares the lookup tables, so this is cheap. */
+  withWeights(weights: EffortWeights): CompiledLayout {
+    const c: CompiledLayout = Object.assign(Object.create(CompiledLayout.prototype), this);
+    c.weights = weights;
+    c.modifiers = modifierCosts(this.platform, weights);
+    c.cache = new Map();
+    c.fallback = this.fallback?.withWeights(weights);
+    return c;
+  }
+
   get platform(): Platform {
     return this.layout.platform;
   }
 
   strokeCost(s: Stroke): number {
-    const effort = this.geometry.get(s.code)?.effort ?? 2;
-    return effort + MODIFIER_COST[this.platform][s.level];
+    return keyEffort(this.geometry.get(s.code)!, this.weights) + this.modifiers[s.level];
+  }
+
+  /** Where a way's cost comes from; the parts add up to `way.cost`. */
+  explain(way: Way): EffortPart[] {
+    if (way.via) {
+      const step: EffortPart = { kind: 'step', label: 'layout switch', value: this.weights.switch };
+      return mergeParts([...way.via.explain({ ...way, via: undefined }), step]);
+    }
+    const parts = way.strokes.flatMap((s) => [
+      ...keyParts(this.geometry.get(s.code)!, this.weights),
+      ...modifierParts(s.level, this.platform, this.weights),
+    ]);
+    if (way.strokes.length > 1) parts.push({ kind: 'step', label: 'two-step sequence', value: this.weights.sequence });
+    return mergeParts(parts);
+  }
+
+  /** Physical row of each press of a way. */
+  rowsOf(way: Way): Row[] {
+    const on = way.via ?? this;
+    return way.strokes.map((s) => on.geometry.get(s.code)!.reach!.row);
   }
 
   private single(s: Stroke): Way {
@@ -183,12 +222,12 @@ export class CompiledLayout {
           ways.push({
             strokes: [d, b],
             method: 'dead',
-            cost: this.strokeCost(d) + this.strokeCost(b) + SEQUENCE_COST,
+            cost: this.strokeCost(d) + this.strokeCost(b) + this.weights.sequence,
           });
         }
       }
     }
-    return ways.sort((a, b) => a.cost - b.cost || a.strokes.length - b.strokes.length);
+    return ways.sort(compareWays);
   }
 
   /** Analyse one character, falling back to typing its decomposed form (base + combining marks). */
@@ -206,7 +245,7 @@ export class CompiledLayout {
             {
               strokes: ps.flatMap((w) => w.strokes),
               method: ps.reduce<Method>((m, w) => worst(m, w.method), 'decomposed'),
-              cost: ps.reduce((c, w) => c + w.cost, 0) + SEQUENCE_COST,
+              cost: ps.reduce((c, w) => c + w.cost, 0) + this.weights.sequence,
             },
           ];
         }
@@ -214,7 +253,7 @@ export class CompiledLayout {
     }
     if (!ways.length && this.fallback) {
       const other = this.fallback.analyze(char).best;
-      if (other) ways = [{ strokes: other.strokes, method: 'switch', cost: other.cost + SWITCH_COST, via: this.fallback }];
+      if (other) ways = [{ strokes: other.strokes, method: 'switch', cost: other.cost + this.weights.switch, via: this.fallback }];
     }
     const best = ways[0];
     const res: CharResult = {
@@ -245,19 +284,34 @@ export interface TextSummary {
   hardest: Method;
   /** Count of characters per method. */
   byMethod: Record<Method, number>;
+  /** Count of characters per effort grade. */
+  byGrade: Record<Grade, number>;
+  /** The typeable character that takes the most effort. */
+  costliest?: CharResult;
+}
+
+/** Number of presses on each physical row, over the best way of every typeable character. */
+export function pressesByRow(compiled: CompiledLayout, results: CharResult[]): Record<Row, number> {
+  const n = Object.fromEntries(ROWS.map((r) => [r, 0])) as Record<Row, number>;
+  for (const r of results) if (r.best) for (const row of compiled.rowsOf(r.best)) n[row]++;
+  return n;
 }
 
 export function summarize(results: CharResult[]): TextSummary {
   const byMethod = Object.fromEntries(METHOD_ORDER.map((m) => [m, 0])) as Record<Method, number>;
+  const byGrade = Object.fromEntries(GRADE_ORDER.map((g) => [g, 0])) as Record<Grade, number>;
+  let costliest: CharResult | undefined;
   let typeable = 0;
   let total = 0;
   let hardest: Method = 'direct';
   for (const r of results) {
     byMethod[r.method]++;
+    byGrade[grade(r.cost)]++;
     if (r.method !== 'unavailable') {
       typeable++;
       total += r.cost;
       hardest = worst(hardest, r.method);
+      if (!costliest || r.cost > costliest.cost) costliest = r;
     }
   }
   return {
@@ -267,16 +321,9 @@ export function summarize(results: CharResult[]): TextSummary {
     meanCost: typeable ? total / typeable : 0,
     hardest: typeable ? hardest : 'unavailable',
     byMethod,
+    byGrade,
+    costliest,
   };
-}
-
-/** Rough grade for a single character's cost. */
-export function grade(cost: number): 'easy' | 'moderate' | 'hard' | 'very-hard' | 'impossible' {
-  if (!Number.isFinite(cost)) return 'impossible';
-  if (cost < 2) return 'easy';
-  if (cost < 3.2) return 'moderate';
-  if (cost < 4.6) return 'hard';
-  return 'very-hard';
 }
 
 /** Short human text for a modifier level on a platform, e.g. `Shift+AltGr`. */

@@ -8,7 +8,8 @@
   import CharBreakdown from './lib/components/CharBreakdown.svelte';
   import Portability from './lib/components/Portability.svelte';
   import Matrix from './lib/components/Matrix.svelte';
-  import MethodLegend from './lib/components/MethodLegend.svelte';
+  import DifficultyLegend from './lib/components/DifficultyLegend.svelte';
+  import EffortModel from './lib/components/EffortModel.svelte';
 
   const TABS: { id: Tab; label: string }[] = [
     { id: 'keyboard', label: 'Keyboard' },
@@ -59,9 +60,10 @@
             <button class:active={app.tab === t.id} onclick={() => (app.tab = t.id)}>{t.label}</button>
           {/each}
         </nav>
+        <EffortModel />
         {#if app.tab === 'keyboard'}
           <Keyboard />
-          <div class="legend-row"><MethodLegend /></div>
+          <div class="legend-row"><DifficultyLegend /></div>
           <KeyInspector />
           <div class="breakdown"><CharBreakdown /></div>
         {:else if app.tab === 'portability'}

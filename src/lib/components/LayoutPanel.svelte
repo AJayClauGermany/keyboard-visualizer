@@ -2,6 +2,7 @@
   import { app } from '../state.svelte';
   import { methodLabel, type Method } from '../engine/analyze';
   import { PHYSICAL_FORM_LABEL, PHYSICAL_FORMS, PLATFORMS, PLATFORM_LABEL } from '../model/types';
+  import { tierCounts } from '../ui/tiers';
   import StackedBar from './StackedBar.svelte';
 
   const LIMIT_OPTIONS: { value: Method; label: string }[] = [
@@ -78,7 +79,7 @@
       <label class="field">
         <span class="small muted">Sort</span>
         <select bind:value={app.sortBy}>
-          <option value="ease">Easiest first</option>
+          <option value="ease">{app.rateBy === 'effort' ? 'Least effort first' : 'Fewest modifiers first'}</option>
           <option value="usage">Most used first</option>
           <option value="name">Name</option>
         </select>
@@ -116,8 +117,15 @@
               {sum.typeable}/{sum.results.length}{#if sum.typeable} · {sum.meanCost.toFixed(1)}{/if}
             </span>
           </span>
-          <StackedBar counts={sum.byMethod} total={sum.results.length} height={6} />
-          {#if sum.typeable && sum.hardest !== 'direct'}
+          <StackedBar counts={tierCounts(sum, app.rateBy)} total={sum.results.length} height={6} />
+          {#if app.rateBy === 'effort'}
+            {#if sum.costliest}
+              <span class="small muted"
+                >hardest: <span class="mono">{sum.costliest.char === ' ' ? '␠' : sum.costliest.char}</span>
+                {sum.costliest.cost.toFixed(1)}</span
+              >
+            {/if}
+          {:else if sum.typeable && sum.hardest !== 'direct'}
             <span class="small muted">hardest: {methodLabel(sum.hardest, s.layout.platform)}</span>
           {/if}
         </button>

@@ -1,7 +1,9 @@
 import { loadCatalog, type Catalog } from './data/load';
 import { loadUsage, type UsageData } from './data/usage';
 import { CompiledLayout, METHOD_ORDER, splitChars, type Method, type TextSummary } from './engine/analyze';
+import { decodeWeights, DEFAULT_WEIGHTS, encodeWeights, type EffortWeights } from './engine/effort';
 import { PLATFORMS, type KeyCode, type LayoutData, type PhysicalForm, type Platform } from './model/types';
+import type { RateBy } from './ui/tiers';
 
 export type Tab = 'keyboard' | 'portability' | 'matrix';
 export type SortBy = 'ease' | 'usage' | 'name';
@@ -48,6 +50,12 @@ export class AppState {
   maxMethod = $state<Method>('unavailable');
   sortBy = $state<SortBy>('ease');
   weighting = $state<Weighting>('equal');
+  /** What difficulty colours and the 'easiest first' order are based on. */
+  rateBy = $state<RateBy>('effort');
+  /** Weights of the effort model; replaced as a whole on every change. */
+  weights = $state.raw<EffortWeights>({ ...DEFAULT_WEIGHTS });
+  /** Shade key caps by how much harder they are than a home-row key. */
+  shadeKeys = $state(true);
   /** Let non-Latin layouts fall back to the Latin layout installed next to them. */
   usePairs = $state(false);
   selectedId = $state('windows/en');
@@ -55,18 +63,41 @@ export class AppState {
   focusKey = $state<KeyCode | null>(null);
   tab = $state<Tab>('keyboard');
 
+  /** Lookup tables per layout and board; independent of the weights. */
   private compiledCache = new Map<string, CompiledLayout>();
+  /** The same layouts scored with `weightedFor`; rebuilt when the weights change. */
+  private weightedCache = new Map<string, CompiledLayout>();
+  private weightedFor: EffortWeights | null = null;
 
   chars = $derived(splitChars(this.text));
 
-  compile(layout: LayoutData, withPair = this.usePairs): CompiledLayout {
+  compile(layout: LayoutData): CompiledLayout {
+    if (this.weightedFor !== this.weights) {
+      this.weightedCache.clear();
+      this.weightedFor = this.weights;
+    }
+    const base = this.compileBase(layout, this.usePairs);
+    const key = this.cacheKey(layout, base.fallback?.layout);
+    let c = this.weightedCache.get(key);
+    if (!c) {
+      c = base.withWeights(this.weights);
+      this.weightedCache.set(key, c);
+    }
+    return c;
+  }
+
+  private cacheKey(layout: LayoutData, pair?: LayoutData): string {
+    return `${layout.id}|${this.form === 'auto' ? layout.form : this.form}|${pair?.id ?? ''}`;
+  }
+
+  private compileBase(layout: LayoutData, withPair: boolean): CompiledLayout {
     const form = this.form === 'auto' ? layout.form : this.form;
     const pairId = withPair ? this.usage?.layouts[layout.id]?.pair : undefined;
     const pair = pairId ? this.catalog!.byId.get(pairId) : undefined;
-    const key = `${layout.id}|${form}|${pair?.id ?? ''}`;
+    const key = this.cacheKey(layout, pair);
     let c = this.compiledCache.get(key);
     if (!c) {
-      c = new CompiledLayout(layout, this.catalog!.deadTables, form, pair ? this.compile(pair, false) : undefined);
+      c = new CompiledLayout(layout, this.catalog!.deadTables, form, pair ? this.compileBase(pair, false) : undefined);
       this.compiledCache.set(key, c);
     }
     return c;
@@ -104,7 +135,8 @@ export class AppState {
   /** Candidates scored against the current characters. */
   scored = $derived.by((): ScoredLayout[] => {
     const chars = this.chars;
-    // Touch `form` and `usePairs` so a change re-scores.
+    // Touch what `compile` depends on so a change re-scores.
+    void this.weights;
     void this.form;
     void this.usePairs;
     void this.usage;
@@ -126,7 +158,7 @@ export class AppState {
     return list.sort(
       (a, b) =>
         b.summary.typeable - a.summary.typeable ||
-        METHOD_ORDER.indexOf(a.summary.hardest) - METHOD_ORDER.indexOf(b.summary.hardest) ||
+        (this.rateBy === 'method' ? METHOD_ORDER.indexOf(a.summary.hardest) - METHOD_ORDER.indexOf(b.summary.hardest) : 0) ||
         a.summary.totalCost - b.summary.totalCost ||
         a.layout.name.localeCompare(b.layout.name),
     );
@@ -147,6 +179,7 @@ export class AppState {
   selected = $derived(this.catalog?.byId.get(this.selectedId) ?? null);
 
   selectedCompiled = $derived.by(() => {
+    void this.weights;
     void this.form;
     void this.usePairs;
     void this.usage;
@@ -176,6 +209,10 @@ export class AppState {
     if (this.form !== 'auto') p.set('form', this.form);
     if (this.maxMethod !== 'unavailable') p.set('max', this.maxMethod);
     if (this.weighting !== 'equal') p.set('w', this.weighting);
+    if (this.rateBy !== 'effort') p.set('by', this.rateBy);
+    const weights = encodeWeights(this.weights);
+    if (weights) p.set('e', weights);
+    if (!this.shadeKeys) p.set('shade', '0');
     if (this.usePairs) p.set('pair', '1');
     if (this.sortBy !== 'ease') p.set('sort', this.sortBy);
     if (this.tab !== 'keyboard') p.set('tab', this.tab);
@@ -200,6 +237,9 @@ export class AppState {
     const max = p.get('max') as Method | null;
     if (max && METHOD_ORDER.includes(max)) this.maxMethod = max;
     this.weighting = p.get('w') === 'usage' ? 'usage' : 'equal';
+    this.rateBy = p.get('by') === 'method' ? 'method' : 'effort';
+    this.weights = decodeWeights(p.get('e'));
+    this.shadeKeys = p.get('shade') !== '0';
     this.usePairs = p.get('pair') === '1';
     const sort = p.get('sort');
     this.sortBy = sort === 'usage' || sort === 'name' ? sort : 'ease';

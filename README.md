@@ -9,7 +9,7 @@ gives them, for ~950 Windows, macOS and Linux layouts in about 300 languages. Gi
 some code) and it shows, for every layout:
 
 - which key(s) and modifiers produce each character, drawn on the keyboard,
-- how much effort that takes (key reach + modifiers + dead-key sequences),
+- how much effort that takes (distance from the home row + modifiers + dead-key sequences),
 - which layouts cannot type it at all.
 
 The motivating question: *if my programming language uses `⟨`, `|>` or `~`, how hard is that for a programmer on a
@@ -25,6 +25,12 @@ German, French, Brazilian or Japanese keyboard?*
 - **Keyboard view**: all four levels on each keycap (base, Shift, AltGr/Option, AltGr/Option+Shift), dead keys marked,
   the keys and modifiers needed for the focused character numbered in order. Switch the physical board between ANSI,
   ISO, ABNT2 and JIS.
+- **Effort, not just modifiers**: rate difficulty by *Total effort* (how far the key is from the home row plus modifiers
+  and extra steps) or by *Modifiers needed* only; colours, ranking, portability report and matrix follow. Key caps are
+  shaded by how much harder they are than a home-row key, and every score is broken down into its parts.
+- **Adjustable effort**: sliders for the number, top and bottom rows, sideways stretch, weak fingers, each modifier, dead
+  keys and layout switches, with presets such as *Avoid the number row*, *Key reach only* and *Modifiers only*. The same
+  weights apply to every layout and board.
 - **Key inspector**: click a key, or press one on your own keyboard, to see what that physical key produces on every
   layout in the filter.
 - **Portability report**: per character, the distribution of methods across all filtered layouts (overall and per
@@ -62,7 +68,7 @@ Actions**. The build uses relative asset paths, so it works from the `/keyboard-
 
 Keys are identified by their W3C [`KeyboardEvent.code`](https://www.w3.org/TR/uievents-code/) value (`KeyQ`,
 `Digit1`, `IntlBackslash`, …). Those names describe a *position*, not a legend, so they are the physical half of the
-mapping and they let the app match a real key press. Geometry, finger assignment and per-key effort for ANSI, ISO,
+mapping and they let the app match a real key press. Geometry, finger assignment and per-key reach for ANSI, ISO,
 ABNT2 and JIS boards live in `src/lib/model/geometry.ts`.
 
 Apple ISO keyboards swap the codes of the key left of `1` and the key left of `Z` relative to PC keyboards; the
@@ -108,7 +114,7 @@ committed in `scripts/usage/sources/` (`npm run data:usage`; `npm run data:usage
 method, sources and limitations are in [docs/usage-weighting.md](docs/usage-weighting.md), and the resulting numbers
 in [docs/usage-report.md](docs/usage-report.md).
 
-### Difficulty model (`src/lib/engine/analyze.ts`)
+### Difficulty model (`src/lib/engine/analyze.ts`, `effort.ts`)
 
 For each character the engine finds every way to produce it:
 
@@ -116,11 +122,21 @@ For each character the engine finds every way to produce it:
 2. a dead key followed by a base key, or
 3. as a fallback, the decomposed form (base letter + combining marks) typed key by key.
 
-Cost = key effort (home row ≈ 1, number row 2–3, pinky stretches higher) + modifier cost (Shift +1, AltGr +1.5,
-Option +1.3, both ≈ +2.5) + 0.75 for a two-step sequence. With paired layouts on, a character only the partner layout
-has costs its effort there + 2.5 for switching (method *Layout switch*). The cheapest way gives the character's **method** (Direct,
-Shift, AltGr/Option, AltGr/Option+Shift, Dead key, Combining, Layout switch, Not on layout) and its **effort**. These numbers are
-heuristics to rank and compare, not measurements.
+The cost of a way is the sum of its parts. The defaults, all adjustable in the app under *Adjust effort*:
+
+| Part | Default |
+| --- | --- |
+| Key press on the home row | 1 (space bar 0.8) |
+| Row, on top of the press | top +0.25, bottom +0.5, number row +1 |
+| Sideways stretch (centre columns, beyond the right pinky) | +0 to +1.15, depending on the key |
+| Weak finger | ring +0.1, pinky +0.2 |
+| Modifiers | Shift +1, AltGr +1.5, Option +1.3; +0.1 more for two at once |
+| Two-step sequence (dead key, combining marks) | +0.75 |
+| Layout switch (paired layouts) | +2.5 |
+
+The cheapest way gives the character's **effort** and its **method** (Direct, Shift, AltGr/Option, AltGr/Option+Shift,
+Dead key, Combining, Layout switch, Not on layout). Effort is graded *easy* (below 2), *moderate* (below 3.2), *hard*
+(below 4.6) and *very hard*. The numbers are heuristics to rank and compare, not measurements.
 
 ### Out of scope (for now)
 

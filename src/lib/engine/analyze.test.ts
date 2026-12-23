@@ -4,7 +4,8 @@ import macos from '../../data/macos.json';
 import linux from '../../data/linux.json';
 import { buildCatalog } from '../data/load';
 import type { PhysicalForm, PlatformBundle } from '../model/types';
-import { CompiledLayout, describeStroke, splitChars } from './analyze';
+import { CompiledLayout, describeStroke, pressesByRow, splitChars } from './analyze';
+import { DEFAULT_WEIGHTS, EFFORT_PRESETS } from './effort';
 
 const catalog = buildCatalog([windows, macos, linux] as unknown as PlatformBundle[]);
 function compile(id: string, form?: PhysicalForm) {
@@ -112,5 +113,65 @@ describe('layout switch fallback', () => {
     const r = new CompiledLayout(ru, catalog.deadTables, undefined, us).analyze('ж');
     expect(r.method).toBe('direct');
     expect(r.best!.via).toBeUndefined();
+  });
+});
+
+describe('effort weights', () => {
+  const de = compile('windows/de');
+  const total = (c: CompiledLayout, ch: string) => c.explain(c.analyze(ch).best!).reduce((s, p) => s + p.value, 0);
+  const preset = (id: string) => EFFORT_PRESETS.find((p) => p.id === id)!.weights;
+
+  it('scores reach, modifiers and sequences with the default weights', () => {
+    expect(de.analyze('f').cost).toBeCloseTo(1);
+    expect(de.analyze('{').cost).toBeCloseTo(3.6); // 7 key 2.1 + AltGr 1.5
+    expect(de.analyze('é').cost).toBeCloseTo(2.9 + 1.25 + 0.75); // ´ then e
+    expect(compile('macos/en').analyze('é').cost).toBeCloseTo(1.25 + 1.3 + 1.25 + 0.75);
+  });
+
+  it('breaks ties in favour of the easier method', () => {
+    // Ergo-L has @ on Shift+0 and on AltGr+Y, both 3.3.
+    const r = compile('linux/fr-ergol').analyze('@');
+    expect(r.ways[1]!.cost).toBeCloseTo(r.ways[0]!.cost);
+    expect(r.method).toBe('shift');
+  });
+
+  it('explains every score completely', () => {
+    const ru = new CompiledLayout(catalog.byId.get('windows/ru')!, catalog.deadTables, undefined, compile('windows/en'));
+    for (const ch of ['a', '{', '€', 'é']) expect(total(de, ch)).toBeCloseTo(de.analyze(ch).cost);
+    expect(total(ru, '{')).toBeCloseTo(ru.analyze('{').cost);
+    expect(ru.explain(ru.analyze('{').best!).at(-1)).toMatchObject({ kind: 'step', label: 'layout switch' });
+  });
+
+  it('applies custom weights without touching the original', () => {
+    const before = de.analyze('{').cost;
+    const far = de.withWeights({ ...DEFAULT_WEIGHTS, number: 3 });
+    expect(far.analyze('{').cost).toBeCloseTo(before + 2);
+    expect(far.analyze('@').cost).toBeCloseTo(de.analyze('@').cost);
+    expect(de.analyze('{').cost).toBe(before);
+  });
+
+  it('can change which way is the best', () => {
+    // US International has é on AltGr+E and as dead ' then e.
+    const intl = compile('linux/us-intl');
+    expect(intl.analyze('é').method).toBe('alt');
+    expect(intl.withWeights({ ...DEFAULT_WEIGHTS, altgr: 5 }).analyze('é').method).toBe('dead');
+  });
+
+  it('re-scores the paired layout too', () => {
+    const ru = new CompiledLayout(catalog.byId.get('windows/ru')!, catalog.deadTables, undefined, compile('windows/en'));
+    const w = { ...DEFAULT_WEIGHTS, shift: 3, switch: 1 };
+    expect(ru.withWeights(w).analyze('{').cost).toBeCloseTo(compile('windows/en').withWeights(w).analyze('{').cost + 1);
+  });
+
+  it('has presets that isolate reach and modifiers', () => {
+    const mods = de.withWeights(preset('modifiers'));
+    expect(mods.analyze('1').cost).toBeCloseTo(mods.analyze('f').cost);
+    const reach = de.withWeights(preset('reach'));
+    expect(reach.analyze('!').cost).toBeCloseTo(reach.analyze('1').cost);
+  });
+
+  it('counts presses per physical row', () => {
+    const { results } = de.analyzeAll(splitChars('af{é→'));
+    expect(pressesByRow(de, results)).toEqual({ number: 2, top: 1, home: 2, bottom: 0, thumb: 0 });
   });
 });

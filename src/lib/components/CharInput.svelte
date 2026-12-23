@@ -1,7 +1,7 @@
 <script lang="ts">
   import { app } from '../state.svelte';
-  import { codePoints, METHOD_ORDER, methodLabel } from '../engine/analyze';
-  import { methodColor, methodInk } from '../ui/methods';
+  import { codePoints } from '../engine/analyze';
+  import { tierCounts, tierOf, tiersFor } from '../ui/tiers';
 
   const PRESETS: { name: string; text: string }[] = [
     { name: 'ASCII symbols', text: '{}[]()<>|\\~`@#$%^&*_=+-/;:\'"' },
@@ -13,6 +13,7 @@
   ];
 
   const summary = $derived(app.selectedSummary);
+  const counts = $derived(summary ? tierCounts(summary, app.rateBy) : {});
 </script>
 
 <section class="panel">
@@ -33,12 +34,13 @@
   ></textarea>
   <div class="chips">
     {#each summary?.results ?? [] as r (r.char)}
+      {@const tier = tierOf(r, app.rateBy)}
       <button
         class="chip mono"
         class:focused={app.focusChar === r.char}
-        style:background={methodColor(r.method)}
-        style:color={methodInk(r.method)}
-        title={`${codePoints(r.char)} — click to locate on the keyboard`}
+        style:background={tier.color}
+        style:color={tier.ink}
+        title={`${codePoints(r.char)} · ${tier.label}${r.best ? ` · effort ${r.cost.toFixed(1)}` : ''} — click to locate on the keyboard`}
         onclick={() => {
           app.focusChar = app.focusChar === r.char ? null : r.char;
           if (app.tab !== 'keyboard' && app.focusChar) app.tab = 'keyboard';
@@ -49,8 +51,8 @@
   {#if summary && app.selected}
     <p class="small muted stat">
       On <strong>{app.selected.name}</strong>: {summary.typeable} of {summary.results.length} typeable
-      {#each METHOD_ORDER.filter((m) => summary.byMethod[m]) as m}
-        · {summary.byMethod[m]} {m === 'unavailable' ? 'missing' : methodLabel(m, app.selected.platform)}
+      {#each tiersFor(app.rateBy, app.selected.platform).filter((t) => counts[t.id]) as t}
+        {' '}· {counts[t.id]} {t.label.toLowerCase() === 'not on layout' ? 'missing' : app.rateBy === 'effort' ? t.label.toLowerCase() : t.label}
       {/each}
       · click a character to see where it lives.
     </p>

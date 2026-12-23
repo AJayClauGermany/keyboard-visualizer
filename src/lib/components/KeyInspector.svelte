@@ -1,9 +1,13 @@
 <script lang="ts">
   import { app } from '../state.svelte';
   import { physicalName } from '../engine/analyze';
+  import { FINGER_LABEL } from '../model/geometry';
+  import { keyEffort, ROW_LABEL } from '../engine/effort';
   import { isDead, LEVELS, PLATFORM_LABEL, type KeyOutput, type LayoutData } from '../model/types';
 
   const code = $derived(app.focusKey);
+  /** The key on the selected layout's board; absent if that board lacks it. */
+  const geom = $derived(code ? app.selectedCompiled?.geometry.get(code) : undefined);
   let limit = $state(60);
 
   function show(l: LayoutData, o: KeyOutput | undefined): { text: string; dead: boolean } {
@@ -39,6 +43,12 @@
       <h3>Physical key “{physicalName(code)}” <span class="muted small mono">{code}</span> across {rows.length} layouts</h3>
       <button class="small" onclick={() => (app.focusKey = null)}>Close</button>
     </div>
+    {#if geom?.reach && geom.finger}
+      <p class="small muted">
+        {ROW_LABEL[geom.reach.row]}, {FINGER_LABEL[geom.finger]}: effort {keyEffort(geom, app.weights).toFixed(1)} without modifiers (a home-row
+        key is 1)
+      </p>
+    {/if}
     <p class="small muted">
       Unshifted output, most common first:
       {#each baseCounts as [t, n]}<span class="tag mono">{t}</span><span class="n">×{n}</span>{/each}
